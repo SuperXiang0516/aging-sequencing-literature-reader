@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T17:30:32Z",
+  "generated_at": "2026-12-02T22:48:51Z",
   "last_run": {
     "status": "success",
     "selected": 0,
@@ -15,7 +15,7 @@
     "search_error": "",
     "preserved_articles": 8,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-01T17:30:32Z"
+    "finished_at": "2026-12-02T22:48:51Z"
   },
   "processed": [],
   "pending_candidates": []
