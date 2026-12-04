@@ -1,7 +1,324 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:48:51Z",
+  "generated_at": "2026-12-04T02:07:16Z",
   "articles": [
+    {
+      "id": "doi:10.1016/j.gendis.2025.102019",
+      "title": "A large-scale genome-wide and multi-omics investigation into the causality, shared genetic architecture, and gut microbiota feature linking diabetes to iridocyclitis.",
+      "authors": [
+        "Lu A",
+        "Su G",
+        "Li K",
+        "Zhong Z",
+        "Zhang X",
+        "Yang P"
+      ],
+      "journal": "Genes & diseases",
+      "year": "2027",
+      "doi": "10.1016/j.gendis.2025.102019",
+      "pmcid": "PMC13784954",
+      "pmid": "43065430",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1016/j.gendis.2025.102019",
+        "https://europepmc.org/articles/PMC13784954",
+        "https://europepmc.org/articles/PMC13784954?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 16,
+      "relevance_evidence": [
+        "sequencing: metagenom",
+        "multiomics: multi-omics, transcriptom, proteom",
+        "disease_bridge: diabetes"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1",
+          "caption": "Study design. Upper panel: Mendelian randomization (MR) and linkage disequilibrium score regression (LDSC) analyses were performed to estimate causality and genetic correlation between type 1 diabetes (T1D)/ type 2 diabetes (T2D) and iridocyclitis across various cohorts. The studied cohort pairs were linked. Middle panel: Pleiotropic analysis under composite null hypotheses (PLACO) and multi-omics-wide association studies (XWAS) were employed to characterize the shared genetic architecture between diabetes and iridocyclitis. The results from PLACO were interpreted biologically through gene-set enrichment analysis. Multi-trait colocalization was used to explore potential shared gut microbiome features between diabetes and iridocyclitis. At the bottom, a summary evaluation of the multi-omics genome-wide cross-trait analysis is presented. Signals were interrogated across six omics layers and 49 human tissues. Signals appearing across multiple omics layers or tissues were considered to provide stronger evidence supporting a shared genetic basis underlying the relationship between diabetes and iridocyclitis. Lower panel: MR and multivarible MR (MVMR) analyses were used to estimate association between glycemic traits and iridocyclitis.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
+          "local_url": "generated/assets/PMC13784954/fig-01.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-01.webp",
+          "asset_bytes": 408034,
+          "asset_sha256": "3b70f72a01d605478a11c916937849d7003f30ced3ec6f846df69a48ec6be7a9",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2",
+          "caption": "Causal relationship between diabetes and iridocyclitis. (A) MR analysis for the causal effect of type 1 diabetes (T1D, left) and type 2 diabetes (T2D, right) on iridocyclitis using six MR methods (GSMR2, IVW, MR-Egger, Weighted median, MR-PRESSO, MRlap). The heatmap shows causal effect estimates (log odds ratios [i.e., β ]) with 95% confidence intervals (CIs); positive effects are red, and negative effects are blue. Significant P values are marked by stars (∗ P < 0.05, ∗∗ P < 0.01, ∗∗∗ P < 0.001). The total sample sizes and case sample size for exposure (diabetes) and outcome (iridocyclitis) datasets are depicted by triangles and dots, respectively, at the bottom. (B) Scatter plot illustration for genetic-based casual inference from GSMR2 results for T1D (left) and T2D (right) on iridocyclitis. (C) LD Score Regression (LDSC) results between diabetes and iridocyclitis, showing the indicators for genetic correlation estimates (r g ), standard errors (SE), and P values (P).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
+          "local_url": "generated/assets/PMC13784954/fig-02.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-02.webp",
+          "asset_bytes": 199286,
+          "asset_sha256": "e87b81f5b5b58c34ef13948555d0503b7253da5a9c859e4a119c8cfc84323023",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3",
+          "caption": "Cross-trait genetic and pleiotropic analysis between diabetes and iridocyclitis. (A) Pleiotropic analysis under composite null hypothesis (PLACO) Manhattan plot for Type 1 Diabetes (T1D) and Iridocyclitis (IRI). A genome-wide pleiotropy scan using PLACO identified significant genetic loci shared by T1D (Chiou et al) and IRI (FinnGen + UKB). The y-axis represents the –log 10 ( P value) values for pleiotropic associations. SNPs are color-coded based on significance and effect directions in T1D/IRI genome-wide association studies (GWAS). P1 and P2 represent the P values of the SNPs in the type 1 diabetes GWAS and iridocyclitis GWAS, respectively. The MHC region on chromosome 6 exhibits the strongest pleiotropic signal, alongside additional loci annotated with gene names using FUMA v1.5.2. (B) MHC region allele effect comparison between T1D and IRI. (C) Non-MHC region colocalization between T1D and IRI. The x-axis represents posterior probabilities (PPH3 and PPH4) of colocalization, with loci of PPH3+PPH4 over 0.5 highlighted. (D) PLACO Manhattan plot for Type 2 Diabetes (T2D) and IRI. (E) Non-MHC region colocalization between T2D and IRI. Colocalization probabilities for shared loci between T2D and IRI, presented similarly to panel C. (F) Cross-trait genetic comparison between T1D, T2D, and IRI. Summary statistics comparing the degree of shared genetic architecture across T1D-IRI and T2D-IRI pairs. This comparison highlights stronger pleiotropic and genetic overlaps between T1D-IRI than between T2D-IRI.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
+          "local_url": "generated/assets/PMC13784954/fig-03.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-03.webp",
+          "asset_bytes": 276928,
+          "asset_sha256": "706211a84779e90f56fa3c45b68442d4d6b3f4ddb0e1a983b526214ec36638c7",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4",
+          "caption": "Multi-omics-wide association study (XWAS) identifies molecular signatures shared by diabetes and iridocyclitis. (A) XWAS Manhattan plots display genome-wide multi-omics signals for type 1 diabetes (T1D), iridocyclitis (IRI), and type 2 diabetes (T2D). The y-axis represents the –log 10 (FDR) for each probe-trait association, while the x-axis denotes genomic positions across chromosomes. Different types of quantitative trait loci (QTL), including methylation QTL (mQTL), expression QTL (eQTL), splicing QTL (sQTL), and protein QTL (pQTL), are marked with distinct shapes. Cross-trait shared genes are linked and annotated with the number of probe signals in square brackets and the QTL types in angle brackets. (B) Shared XWAS signals (FDR < 0.05) across T1D, IRI, and T2D. The forest plot displays effect sizes (SMR beta values with 95% confidence intervals) for key shared probe signals, with phenotypes color-coded: red for T1D, blue for iridocyclitis, and green for T2D. The right panel provides the QTL type, source tissues, and associated probes for each significant multi-omics QTL probe. (C) Quantification of shared molecular signals across trait pairs. The left panel shows the number of shared signals and consistent signals, while the right panel presents the number of shared genes and consistent genes between T1D-IRI and T2D-IRI. A greater number of shared signals and genes are observed in T1D-IRI, suggesting a stronger molecular link between T1D and iridocyclitis. (D) Venn diagrams summarizing pleiotropic genes with high-level evidence shared by diabetes and iridocyclitis. PRCC, RP11-973H7.1, FUT2, and CCDC88B emerge as key shared pleiotropic genes for T1D-IRI, whereas T2D-IRI lacks such evidence. Tissue source abbreviations: Adipose_S, subcutaneous adipose tissue; Breast_MT, mammary tissue; Cells_CF, cultured fibroblasts; Esophagus_M, esophageal mucosa; Heart_LV, left ventricle; Skin_SELL, sun-exposed lower leg; Skin_NSES, non-sun-exposed suprapubic skin.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
+          "local_url": "generated/assets/PMC13784954/fig-04.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-04.webp",
+          "asset_bytes": 423968,
+          "asset_sha256": "aacf63017c97c9cf2d9ada57a7b8ca43b1d6d797464968ede97409a90afeabfa",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 5",
+          "caption": "Tissue expression analysis and loci plots for multi-trait colocalization with Parabacteroides in the PRCC and RP11-973H7.1 regions. (A) Tissue-specific expression analysis was performed using MAGMA across 53 detailed tissues and 30 general tissues ( https://fuma.ctglab.nl/tutorial#magma ). The bar graphs display –log10 ( P value) of gene expression across various tissues, with significant tissues highlighted in light blue. The small intestine is specifically marked in red, as it is the only significantly enriched tissue outside of the blood/immune system. (B) The left panel shows the PRCC region on chromosome 1, and the right panel shows the RP11-973H7.1 region on chromosome 18, with causal SNPs identified by HyPrColoc (v0.0.2, https://github.com/jrs95/hyprcoloc ) highlighted as purple diamonds. The table at the bottom summarizes the results from the multi-trait colocalization analysis for Parabacteroides across two independent cohorts, reporting source cohort, posterior probabilities (PP), regional probabilities (RP), and SNP-level posterior probabilities (PP.SNP).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
+          "local_url": "generated/assets/PMC13784954/fig-05.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-05.webp",
+          "asset_bytes": 487648,
+          "asset_sha256": "3b2c7a91a469a777f6a4f249c42656af07ae05581a3e64356260aa2ab569a019",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "14.6",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-10-25T11:08:28Z"
+      },
+      "journal_display": "Genes & diseases（IF 14.6；JCR SCI Q1）",
+      "updated_at": "2026-12-04T02:04:10Z",
+      "article": {
+        "title_zh": "从糖尿病到虹膜睫状体炎：大规模多组学孟德尔随机化揭示1型糖尿病的因果关联与共享遗传结构",
+        "lead": "本文基于多个大规模全基因组关联研究（GWAS）汇总数据，系统评估了1型糖尿病（type 1 diabetes，T1D）、2型糖尿病（type 2 diabetes，T2D）与虹膜睫状体炎（iridocyclitis，又称前葡萄膜炎）之间的因果关系与共享遗传结构。作者采用双向孟德尔随机化（Mendelian randomization，MR）与连锁不平衡得分回归（linkage disequilibrium score regression，LDSC）估计因果与遗传相关性，并通过多组学跨性状分析寻找共享分子信号。结果显示T1D与虹膜睫状体炎存在稳健的正向因果关联与显著遗传相关，而T2D未见类似证据；作者进一步优先筛选出PRCC、FUT2等共享多效性基因及Parabacteroides这一共享肠道菌群特征。",
+        "background": "糖尿病是累及糖代谢的常见慢性疾病，可伴随复杂的全身炎症并发症；临床观察提示糖尿病与虹膜睫状体炎可能存在关联，但这一关系长期存在争议且缺乏大规模数据支持。虹膜睫状体炎是欧洲国家最常见的前葡萄膜炎类型，其与糖尿病的共同分子基础尚不清楚。作者希望借助大规模遗传学与多组学数据，从因果推断和共享遗传结构两个层面厘清二者的联系。",
+        "research_question": "本研究要回答的核心问题是：T1D和T2D是否对虹膜睫状体炎具有因果效应，二者是否存在遗传相关；若存在，其在DNA、甲基化、转录、剪接、蛋白和宏基因组等多组学层面共享哪些分子特征；以及在排除糖尿病患者后，无糖尿病的血糖表型与虹膜睫状体炎风险是否相关。",
+        "study_design": "本研究遵循STROBE-MR（STrengthening the Reporting of OBservational Studies in Epidemiology using Mendelian Randomization）报告规范，属于基于汇总统计数据的遗传流行病学研究，而非个体-level队列研究。主分析采用双向MR与LDSC评估因果与遗传相关，随后用复合零假设下的多效性分析（pleiotropic analysis under composite null hypotheses，PLACO）、共定位分析和多组学全基因组关联研究（multi-omics-wide association studies，XWAS）刻画共享遗传结构，最后用单变量与多变量MR评估无糖尿病血糖表型与虹膜睫状体炎的关系。研究经重庆医科大学附属第一医院伦理委员会批准（批件号2021-222）。",
+        "methods": "数据来源方面，作者收集了当时规模最大的糖尿病、虹膜睫状体炎与血糖表型GWAS荟萃分析汇总数据；所有GRCh38/hg38坐标数据先用MungeSumstats（v1.11.10）转换为GRCh37/hg19。T1D主数据来自Chiou等的荟萃分析（18,942例患者、501,638例对照，均为欧洲 ancestry），以FinnGen R10（4320例病例、335,112例对照）作为重复验证队列；T2D主数据来自DIAMANTE联盟（80,154例病例、853,816例对照），以FinnGen R10（65,085例病例、335,112例对照）重复验证。虹膜睫状体炎数据来自FinnGen R10（8016例病例、390,647例对照，表型H7_IRIDOCYCLITIS）与UK Biobank（UKB，来自Pan-UKBB，仅欧洲人群，2304例病例、413,959例对照），以逆方差加权法荟萃后总样本量为814,926。血糖表型来自MRC Integrative Epidemiology Unit数据库，包括空腹血糖（fasting glucose，FG，N=200,622）、空腹胰岛素（fasting insulin，FI，N=151,013）、糖化血红蛋白（HbA1c，N=146,806）与2小时血糖（2-h glucose，2hGlu，N=63,396），且原始GWAS已排除糖尿病患者及使用降糖药物者。多组学数量性状基因座（quantitative trait loci，QTL）数据包括：甲基化QTL（mQTL，Hatton等，N=3701）、剪接QTL（sQTL）与表达QTL（eQTL，GTEx V8，49种组织，N=73–670）、CAGE eQTL（N=2765）、Geuvadis eQTL（N=373）、蛋白QTL（pQTL，deCODE，N=35,559）以及三个独立微生物QTL（mbQTL）研究（N分别为7738、8956、5959）。分析流程上，MR采用六种方法（GSMR2、逆方差加权、MR-Egger、加权中位数、MR-PRESSO、MRlap），GSMR2使用GCTA v1.94.1实现并以HEIDI检验剔除无效工具变量；HLA区域采用FinnGen R10经HIBAG模型填补的数据。PLACO以P<5×10⁻⁸判定全基因组显著多效性位点，并用FUMA v1.5.2进行基因定位与基因集富集；共定位以PPH4>0.5作为共享因果变异证据；XWAS以FDR<0.05判定显著，并排除MHC区域探针及未定位到基因的探针。统计与数据可得性方面，正文未报告具体的工具变量筛选阈值细节与全部软件版本，汇总数据来源见原文补充表S1–S3。",
+        "results": "因果分析显示，T1D对虹膜睫状体炎的六种MR方法效应方向一致为正，且P值随暴露与结局GWAS样本量增大而减小；在T1D（Chiou等）与虹膜睫状体炎（FinnGen+UKB）配对中，GSMR2得到β=0.0817（95% CI 0.07–0.09，P=1.36×10⁻⁴²），对应T1D发病率每增加2倍虹膜睫状体炎OR=1.058（95% CI 1.050–1.064）。反向MR呈不对称结果，提示因果关系并非由反向因果驱动，且未发现可影响结果有效性的水平多效性。T2D无论正向还是反向MR均未观察到显著因果效应（如GSMR2 P=0.639）。LDSC与MR结果一致：T1D与虹膜睫状体炎遗传相关rg=0.2375（P=0.0215），T2D与虹膜睫状体炎无显著遗传相关（P=0.4717）。PLACO在T1D-虹膜睫状体炎中识别出7219个全基因组显著多效性SNP，在T2D-虹膜睫状体炎中识别出1952个；MHC区域信号最强，T1D-虹膜睫状体炎中23个等位基因P<5×10⁻¹⁰，其中15个（65.22%）效应方向一致，A*02:01为两病共同风险等位基因，DQB1*06:02、DRB1*15:01、DRB5*01:01等14个等位基因呈保护效应，另有8个（34.78%）方向相反。非MHC区域中，T1D-虹膜睫状体炎鉴定出35个独立显著SNP（21个lead SNP），定位到14条染色体上的23个多效性基因；6个位点PPH4>0.5，其中PRCC与RP11-973H7.1的PPH4>0.85，FUT2、CCDC88B、BACH2、MIR4464的PPH4>0.5，CLPSL1与AC020743.4的PPH3>0.5。T2D-虹膜睫状体炎仅鉴定出15个多效性位点，且仅RP11-115J16.1与SUGP1呈弱共定位（PPH4略高于0.5）。XWAS在排除MHC区域后，T1D-虹膜睫状体炎得到35个探针信号对应8个共享基因，其中7个基因在多个数据源中可重复，PRCC信号最多（11个），其次为FUT2（7个）与RP11-973H7.1（4个）；结合PLACO与共定位，PRCC、RP11-973H7.1、FUT2、CCDC88B被列为高等级共享多效性基因。T2D-虹膜睫状体炎仅3个探针信号对应3个基因且无可重复信号。组织表达分析提示血液/免疫系统之外，小肠是唯一显著富集组织；多性状共定位在PRCC与RP11-973H7.1区域找到与Parabacteroides相关的共享信号。血糖表型分析中，遗传预测的较高空腹胰岛素与较低2小时血糖与虹膜睫状体炎风险降低相关。",
+        "limitations": "首先，本研究完全基于欧洲 ancestry人群的GWAS汇总数据，结论向其他人群外推需谨慎。其次，MR与共定位均为统计推断，不能替代功能实验验证，PRCC、FUT2等基因与Parabacteroides的致病机制仍待实验证实。第三，多组学QTL数据的样本量差异较大（如GTEx部分组织N低至73），组织覆盖与统计效能不均，可能影响信号检出。第四，正文未报告工具变量筛选的全部阈值细节与部分软件版本，复现性信息需依赖补充材料。第五，血糖表型分析仅涉及无糖尿病人群，不能直接推及糖尿病患者。",
+        "takeaways": "本研究提供了大规模遗传学证据，支持T1D而非T2D对虹膜睫状体炎存在因果效应，并发现二者存在显著遗传相关。多组学整合将PRCC、RP11-973H7.1、FUT2与CCDC88B优先列为T1D与虹膜睫状体炎的共享多效性基因，并提示Parabacteroides可能是连接二者的共享肠道菌群特征。作者据此提出应关注“T1D相关虹膜睫状体炎”这一常被忽视的临床实体，为预防策略提供线索。",
+        "figure_notes": [
+          {
+            "label": "Figure 1",
+            "caption_zh": "研究设计总览：上部为MR与LDSC估计T1D/T2D与虹膜睫状体炎的因果与遗传相关；中部为PLACO与XWAS刻画共享遗传结构，并用基因集富集解释PLACO结果、用多性状共定位探索共享肠道菌群特征；底部为多组学跨性状分析总结，信号在六个组学层面与49种人体组织中检索，跨多个组学层面或组织出现的信号被认为证据更强；下部为MR与多变量MR估计血糖表型与虹膜睫状体炎的关联。",
+            "what_question": "本图要回答的是：整个研究如何分层组织数据与分析，以从因果推断、共享遗传结构和血糖表型三个层面回答糖尿病与虹膜睫状体炎的关系。",
+            "how_to_read": "按上、中、下三部分顺序阅读：上部先看队列配对与MR/LDSC的分工，中部看PLACO、XWAS与共定位如何逐层深入分子层面，底部看多组学证据如何被汇总评价，最后看血糖表型的MR/MVMR分析。",
+            "panel_reading": [
+              {
+                "panel": "上部（MR与LDSC）",
+                "experiment": "对T1D/T2D与虹膜睫状体炎的多组队列配对进行MR与LDSC分析",
+                "comparison": "不同暴露队列（Chiou等、FinnGen）与不同结局队列（FinnGen、UKB、FinnGen+UKB）之间的配对比较",
+                "result": "图中以连线表示所研究的队列配对，用于估计因果效应与遗传相关",
+                "statistics": "正文未报告该面板的具体统计量"
+              },
+              {
+                "panel": "中部（PLACO、XWAS与共定位）",
+                "experiment": "用PLACO与XWAS刻画糖尿病与虹膜睫状体炎的共享遗传结构，并用多性状共定位探索共享肠道菌群特征",
+                "comparison": "T1D-虹膜睫状体炎与T2D-虹膜睫状体炎两对性状之间的比较",
+                "result": "PLACO结果通过基因集富集进行生物学解释，多性状共定位用于探索潜在的共享肠道微生物特征",
+                "statistics": "正文未报告该面板的具体统计量"
+              },
+              {
+                "panel": "底部总结评价",
+                "experiment": "对多组学全基因组跨性状分析进行总结评价，在六个组学层面与49种人体组织中检索信号",
+                "comparison": "跨多个组学层面或组织出现的信号与仅在单一层面出现的信号之间的证据强度比较",
+                "result": "跨多个组学层面或组织出现的信号被认为对糖尿病与虹膜睫状体炎共享遗传基础提供更强证据",
+                "statistics": "正文未报告该面板的具体统计量"
+              },
+              {
+                "panel": "下部（MR与MVMR）",
+                "experiment": "用MR与多变量MR估计血糖表型与虹膜睫状体炎之间的关联",
+                "comparison": "不同血糖表型（FG、FI、HbA1c、2hGlu）之间的比较",
+                "result": "该部分对应正文中遗传预测的较高空腹胰岛素与较低2小时血糖与虹膜睫状体炎风险降低相关的分析",
+                "statistics": "正文未报告该面板的具体统计量"
+              }
+            ],
+            "interpretation": "该图说明研究采用“因果推断—共享遗传结构—血糖表型”三层递进设计，并以跨组学、跨组织的一致性作为证据分级依据。",
+            "evidence": "图注明确列出MR、LDSC、PLACO、XWAS、多性状共定位、基因集富集与MVMR等分析方法及六组学、49种组织的检索范围。",
+            "boundary": "本图为设计示意图，不提供任何效应量或P值；各分析的具体结果需参见后续图与补充表。"
+          },
+          {
+            "label": "Figure 2",
+            "caption_zh": "糖尿病与虹膜睫状体炎的因果关系：（A）用六种MR方法（GSMR2、IVW、MR-Egger、加权中位数、MR-PRESSO、MRlap）估计T1D（左）与T2D（右）对虹膜睫状体炎的因果效应，热图显示log OR（β）及95% CI，红色为正效应、蓝色为负效应，星号表示显著（*P<0.05，P<0.01，*P<0.001），底部三角与圆点分别表示暴露与结局数据的总样本量和病例数；（B）GSMR2结果的散点图；（C）LDSC遗传相关结果，显示rg、标准误与P值。",
+            "what_question": "本图要回答的是：T1D与T2D是否对虹膜睫状体炎具有因果效应，效应方向与强度如何随队列和样本量变化，以及两病之间是否存在遗传相关。",
+            "how_to_read": "先看A左侧T1D热图的颜色与星号分布，再对照底部样本量判断P值变化是否与效能相关；随后看A右侧T2D热图是否缺乏显著信号；再读B的GSMR2散点图确认效应方向；最后看C的LDSC结果判断遗传相关是否与MR一致。",
+            "panel_reading": [
+              {
+                "panel": "A（MR热图）",
+                "experiment": "用六种MR方法估计T1D与T2D对虹膜睫状体炎的因果效应",
+                "comparison": "T1D（左）与T2D（右）之间，以及不同暴露-结局队列配对之间的比较",
+                "result": "T1D所有估计的β均为正值且方向一致，P值随暴露与结局GWAS样本量增大而减小，例如T1D（FinnGen）与虹膜睫状体炎（UKB）配对GSMR2 β=0.0198（95% CI 0–0.04，P=0.0289），而T1D（Chiou等）与虹膜睫状体炎（FinnGen+UKB）配对GSMR2 β=0.0817（95% CI 0.07–0.09，P=1.36×10⁻⁴²）；T2D各方法均无显著因果效应",
+                "statistics": "热图标注β及95% CI并以星号标记显著性；T2D的GSMR2 P=0.639，其余方法结果见补充表S4–S8"
+              },
+              {
+                "panel": "B（GSMR2散点图）",
+                "experiment": "展示T1D（左）与T2D（右）对虹膜睫状体炎的GSMR2遗传因果推断",
+                "comparison": "T1D与T2D两组的散点斜率比较",
+                "result": "T1D呈正向斜率，T2D未见明显方向性效应",
+                "statistics": "正文未报告该面板的具体统计量"
+              },
+              {
+                "panel": "C（LDSC）",
+                "experiment": "用LDSC检验糖尿病与虹膜睫状体炎之间的遗传相关",
+                "comparison": "T1D与虹膜睫状体炎、T2D与虹膜睫状体炎两对性状的比较",
+                "result": "T1D与虹膜睫状体炎存在显著遗传相关（rg=0.2375，P=0.0215），T2D与虹膜睫状体炎无显著遗传相关（P=0.4717）",
+                "statistics": "图中报告rg、标准误与P值，具体标准误数值正文未报告"
+              }
+            ],
+            "interpretation": "MR与LDSC结果相互印证，支持T1D对虹膜睫状体炎的正向因果效应及二者共享遗传基础，而T2D未见此类证据。",
+            "evidence": "六种MR方法方向一致、反向MR呈不对称结果、未发现水平多效性，以及LDSC的显著遗传相关共同构成证据链。",
+            "boundary": "效应量为T1D发病率每增加2倍的OR，不能直接解释为个体绝对风险；MR结果依赖工具变量有效性假设，且数据限于欧洲人群。"
+          },
+          {
+            "label": "Figure 3",
+            "caption_zh": "糖尿病与虹膜睫状体炎的跨性状遗传与多效性分析：（A）T1D与虹膜睫状体炎（IRI）的PLACO曼哈顿图，6号染色体MHC区域信号最强，其余位点用FUMA v1.5.2标注基因名；（B）T1D与IRI的MHC区域等位基因效应比较；（C）T1D与IRI非MHC区域共定位，横轴为PPH3与PPH4，PPH3+PPH4>0.5的位点被突出显示；（D）T2D与IRI的PLACO曼哈顿图；（E）T2D与IRI非MHC区域共定位；（F）T1D、T2D与IRI的跨性状遗传比较，显示T1D-IRI的多效性与遗传重叠强于T2D-IRI。",
+            "what_question": "本图要回答的是：糖尿病与虹膜睫状体炎在DNA层面共享哪些多效性位点，MHC区域等位基因效应是否一致，非MHC位点是否存在共享因果变异的共定位证据，以及T1D-IRI与T2D-IRI的共享程度差异。",
+            "how_to_read": "先读A的曼哈顿图看MHC峰与标注基因，再读B判断MHC等位基因效应方向是否一致，随后读C看非MHC位点的PPH4/PPH3；接着以同样顺序读D与E，最后用F比较两对性状的总体共享程度。",
+            "panel_reading": [
+              {
+                "panel": "A（T1D-IRI PLACO曼哈顿图）",
+                "experiment": "用PLACO对T1D（Chiou等）与IRI（FinnGen+UKB）进行全基因组多效性扫描",
+                "comparison": "不同染色体位点的-log10(P)比较，SNP按在T1D/IRI GWAS中的显著性与效应方向着色",
+                "result": "6号染色体MHC区域多效性信号最强，另有多个位点经FUMA标注基因名；T1D-IRI共识别7219个P<5×10⁻⁸的多效性SNP",
+                "statistics": "纵轴为-log10(P)，全基因组显著阈值为5×10⁻⁸"
+              },
+              {
+                "panel": "B（MHC等位基因效应比较）",
+                "experiment": "比较T1D与IRI在MHC区域187个等位基因的效应方向",
+                "comparison": "效应方向一致与相反的等位基因之间的比较",
+                "result": "23个等位基因P<5×10⁻¹⁰，其中15个（65.22%）方向一致，A*02:01为共同风险等位基因，DQB1*06:02、DRB1*15:01、DRB5*01:01等14个为保护性等位基因；8个（34.78%）方向相反，如DRB3*01:01、A*01:01、C*07:01",
+                "statistics": "显著性阈值为P<5×10⁻¹⁰，具体等位基因统计量见补充表S11"
+              },
+              {
+                "panel": "C（T1D-IRI非MHC共定位）",
+                "experiment": "对T1D与IRI非MHC区域多效性位点进行共定位分析",
+                "comparison": "PPH3（不同因果变异）与PPH4（共享单一因果变异）之间的比较",
+                "result": "6个位点PPH4>0.5，其中PRCC与RP11-973H7.1的PPH4>0.85，FUT2、CCDC88B、BACH2、MIR4464的PPH4>0.5；CLPSL1与AC020743.4的PPH3>0.5",
+                "statistics": "以PPH3+PPH4>0.5突出显示位点，具体后验概率数值见补充表S12"
+              },
+              {
+                "panel": "D（T2D-IRI PLACO曼哈顿图）",
+                "experiment": "用PLACO对T2D与IRI进行全基因组多效性扫描",
+                "comparison": "与A面板T1D-IRI结果的比较",
+                "result": "识别出1952个全基因组显著多效性SNP，FUMA定位到15个多效性遗传位点",
+                "statistics": "全基因组显著阈值为5×10⁻⁸"
+              },
+              {
+                "panel": "E（T2D-IRI非MHC共定位）",
+                "experiment": "对T2D与IRI非MHC区域位点进行共定位分析",
+                "comparison": "与C面板T1D-IRI共定位结果的比较",
+                "result": "仅RP11-115J16.1与SUGP1两个位点呈弱共定位信号，PPH4略高于0.5",
+                "statistics": "以PPH4略高于0.5为判定，具体数值正文未报告"
+              },
+              {
+                "panel": "F（跨性状遗传比较）",
+                "experiment": "汇总比较T1D-IRI与T2D-IRI的共享遗传结构程度",
+                "comparison": "T1D-IRI与T2D-IRI两对性状之间的比较",
+                "result": "T1D-IRI的多效性与遗传重叠强于T2D-IRI",
+                "statistics": "正文未报告该面板的具体统计量"
+              }
+            ],
+            "interpretation": "DNA层面证据表明T1D与虹膜睫状体炎共享大量多效性位点，MHC区域以效应一致为主但存在方向相反的等位基因，非MHC区域存在多个共定位位点；T2D与虹膜睫状体炎的共享证据明显较弱。",
+            "evidence": "PLACO全基因组显著SNP数量、MHC等位基因方向一致性比例、PPH4>0.5的共定位位点数量与强度共同支持上述判断。",
+            "boundary": "共定位PPH4>0.5仅提示共享因果变异的统计证据，不等于功能验证；MHC区域LD结构复杂，等位基因方向相反提示两病关系并非完全一致。"
+          },
+          {
+            "label": "Figure 4",
+            "caption_zh": "多组学全基因组关联研究（XWAS）识别糖尿病与虹膜睫状体炎共享的分子特征：（A）T1D、IRI与T2D的XWAS曼哈顿图，纵轴为-log10(FDR)，横轴为染色体位置，不同形状代表mQTL、eQTL、sQTL与pQTL，跨性状共享基因以连线标注并注明探针信号数与QTL类型；（B）T1D、IRI与T2D共享XWAS信号（FDR<0.05）的森林图，显示关键共享探针的SMR beta及95% CI，右侧列出QTL类型、来源组织与探针；（C）两对性状共享分子信号的定量比较，左为共享信号与方向一致信号数，右为共享基因与方向一致基因数；（D）韦恩图总结具有高等级证据的共享多效性基因。",
+            "what_question": "本图要回答的是：在甲基化、剪接、RNA表达与蛋白层面，T1D-IRI与T2D-IRI分别共享哪些分子信号与基因，哪些基因具有跨数据源可重复的高等级证据。",
+            "how_to_read": "先读A看各性状曼哈顿图中跨性状连线的基因与探针数，再读B核对关键共享探针的效应方向与来源组织，随后读C比较两对性状的信号数量，最后读D确认高等级证据基因名单。",
+            "panel_reading": [
+              {
+                "panel": "A（XWAS曼哈顿图）",
+                "experiment": "对T1D、IRI与T2D进行多组学XWAS，覆盖mQTL、eQTL、sQTL与pQTL",
+                "comparison": "三种性状之间以及不同QTL类型之间的信号比较",
+                "result": "跨性状共享基因以连线标注并注明探针信号数与QTL类型；T1D-IRI共享基因中PRCC信号最多（11个），其次为FUT2（7个）与RP11-973H7.1（4个）",
+                "statistics": "纵轴为-log10(FDR)，显著性阈值为FDR<0.05"
+              },
+              {
+                "panel": "B（共享信号森林图）",
+                "experiment": "展示FDR<0.05的共享XWAS探针信号的SMR beta及95% CI",
+                "comparison": "T1D（红）、IRI（蓝）与T2D（绿）三种表型之间的效应比较",
+                "result": "关键共享探针在T1D与IRI之间呈可比较的效应，右侧标注其QTL类型、来源组织与探针",
+                "statistics": "效应量为SMR beta及95% CI，具体数值正文未报告"
+              },
+              {
+                "panel": "C（共享信号定量比较）",
+                "experiment": "统计T1D-IRI与T2D-IRI的共享信号数、方向一致信号数、共享基因数与方向一致基因数",
+                "comparison": "T1D-IRI与T2D-IRI两对性状之间的比较",
+                "result": "T1D-IRI的共享信号与共享基因数均多于T2D-IRI，提示T1D与虹膜睫状体炎的分子联系更强",
+                "statistics": "正文报告T1D-IRI为35个探针信号对应8个基因（7个可重复），T2D-IRI为3个探针信号对应3个基因（无可重复信号）"
+              },
+              {
+                "panel": "D（韦恩图）",
+                "experiment": "总结具有高等级证据的共享多效性基因",
+                "comparison": "T1D-IRI与T2D-IRI之间的比较",
+                "result": "PRCC、RP11-973H7.1、FUT2与CCDC88B为T1D-IRI的关键共享多效性基因，T2D-IRI缺乏此类证据",
+                "statistics": "正文未报告该面板的具体统计量"
+              }
+            ],
+            "interpretation": "多组学层面证据进一步支持T1D与虹膜睫状体炎共享分子基础，并将PRCC、RP11-973H7.1、FUT2与CCDC88B列为高等级证据基因；T2D-IRI缺乏可重复的分子信号。",
+            "evidence": "XWAS在FDR<0.05下的共享探针数量、跨数据源可重复性，以及与PLACO和共定位结果的一致性共同构成证据。",
+            "boundary": "XWAS信号依赖QTL数据的组织覆盖与样本量，部分组织N低至73；SMR类分析不能完全排除连锁效应，且T2D-IRI信号少也可能与效能有关。"
+          },
+          {
+            "label": "Figure 5",
+            "caption_zh": "组织表达分析及Parabacteroides与PRCC、RP11-973H7.1区域多性状共定位的位点图：（A）用MAGMA在53种详细组织与30种一般组织中进行组织特异性表达分析，柱状图显示各组织-log10(P)，显著组织以浅蓝色标出，小肠以红色特别标注，因其是血液/免疫系统之外唯一显著富集的组织；（B）左为1号染色体PRCC区域、右为18号染色体RP11-973H7.1区域，HyPrColoc（v0.0.2）识别的因果SNP以紫色菱形标出，底部表格总结Parabacteroides在两个独立队列中的多性状共定位结果，报告来源队列、后验概率（PP）、区域概率（RP）与SNP水平后验概率（PP.SNP）。",
+            "what_question": "本图要回答的是：共享多效性基因在哪些组织中表达富集，以及Parabacteroides与PRCC、RP11-973H7.1区域是否存在多性状共定位证据。",
+            "how_to_read": "先读A的柱状图比较各组织-log10(P)，注意小肠的红色标注；再读B左右两个位点图，结合紫色菱形定位因果SNP；最后读底部表格，按来源队列比较PP、RP与PP.SNP。",
+            "panel_reading": [
+              {
+                "panel": "A（组织表达分析）",
+                "experiment": "用MAGMA在53种详细组织与30种一般组织中分析基因表达富集",
+                "comparison": "各组织之间-log10(P)的比较，重点比较血液/免疫系统组织与小肠",
+                "result": "显著组织以浅蓝色标出，小肠以红色标注，是血液/免疫系统之外唯一显著富集的组织",
+                "statistics": "纵轴为-log10(P)，具体数值正文未报告"
+              },
+              {
+                "panel": "B（PRCC与RP11-973H7.1区域共定位位点图）",
+                "experiment": "用HyPrColoc（v0.0.2）在PRCC（1号染色体）与RP11-973H7.1（18号染色体）区域进行多性状共定位，纳入Parabacteroides",
+                "comparison": "两个独立队列之间以及两个基因组区域之间的比较",
+                "result": "因果SNP以紫色菱形标出，底部表格报告Parabacteroides在两个独立队列中的来源队列、PP、RP与PP.SNP",
+                "statistics": "报告PP、RP与PP.SNP，具体数值正文未报告"
+              }
+            ],
+            "interpretation": "组织表达结果提示除免疫系统外小肠可能是连接T1D与虹膜睫状体炎的重要组织，而Parabacteroides与PRCC、RP11-973H7.1区域的多性状共定位为共享肠道菌群特征提供了遗传学线索。",
+            "evidence": "MAGMA组织富集结果与HyPrColoc在两个独立队列中的共定位概率共同支持上述解释。",
+            "boundary": "共定位概率不等于因果关系证明，Parabacteroides的作用仍需微生物组与功能实验验证；组织富集结果受组织样本量与组织覆盖范围限制。"
+          }
+        ]
+      },
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
     {
       "id": "doi:10.1080/0886022x.2026.2745316",
       "title": "Urinary ubiquitin-specific protease 2 (USP2) as a diagnostic biomarker for chronic kidney disease: an integrated multi-omics and network analysis.",

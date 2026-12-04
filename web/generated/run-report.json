@@ -1,22 +1,161 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T22:48:51Z",
+  "generated_at": "2026-12-04T02:07:16Z",
   "last_run": {
     "status": "success",
-    "selected": 0,
-    "published": 0,
-    "candidates": 0,
-    "raw_candidates": 70,
-    "score_rejected": 3,
-    "scope_rejected": 66,
-    "recovery_used": true,
-    "q1_rejected": 4,
+    "selected": 1,
+    "published": 1,
+    "candidates": 1,
+    "raw_candidates": 39,
+    "score_rejected": 0,
+    "scope_rejected": 38,
+    "recovery_used": false,
+    "q1_rejected": 0,
     "skipped_without_pmcid": 0,
     "search_error": "",
-    "preserved_articles": 8,
+    "preserved_articles": 9,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-02T22:48:51Z"
+    "finished_at": "2026-12-04T02:07:16Z"
   },
-  "processed": [],
+  "processed": [
+    {
+      "id": "doi:10.1016/j.gendis.2025.102019",
+      "title": "A large-scale genome-wide and multi-omics investigation into the causality, shared genetic architecture, and gut microbiota feature linking diabetes to iridocyclitis.",
+      "authors": [
+        "Lu A",
+        "Su G",
+        "Li K",
+        "Zhong Z",
+        "Zhang X",
+        "Yang P"
+      ],
+      "journal": "Genes & diseases",
+      "year": "2027",
+      "doi": "10.1016/j.gendis.2025.102019",
+      "pmcid": "PMC13784954",
+      "pmid": "43065430",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1016/j.gendis.2025.102019",
+        "https://europepmc.org/articles/PMC13784954",
+        "https://europepmc.org/articles/PMC13784954?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 16,
+      "relevance_evidence": [
+        "sequencing: metagenom",
+        "multiomics: multi-omics, transcriptom, proteom",
+        "disease_bridge: diabetes"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1",
+          "caption": "Study design. Upper panel: Mendelian randomization (MR) and linkage disequilibrium score regression (LDSC) analyses were performed to estimate causality and genetic correlation between type 1 diabetes (T1D)/ type 2 diabetes (T2D) and iridocyclitis across various cohorts. The studied cohort pairs were linked. Middle panel: Pleiotropic analysis under composite null hypotheses (PLACO) and multi-omics-wide association studies (XWAS) were employed to characterize the shared genetic architecture between diabetes and iridocyclitis. The results from PLACO were interpreted biologically through gene-set enrichment analysis. Multi-trait colocalization was used to explore potential shared gut microbiome features between diabetes and iridocyclitis. At the bottom, a summary evaluation of the multi-omics genome-wide cross-trait analysis is presented. Signals were interrogated across six omics layers and 49 human tissues. Signals appearing across multiple omics layers or tissues were considered to provide stronger evidence supporting a shared genetic basis underlying the relationship between diabetes and iridocyclitis. Lower panel: MR and multivarible MR (MVMR) analyses were used to estimate association between glycemic traits and iridocyclitis.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
+          "local_url": "generated/assets/PMC13784954/fig-01.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-01.webp",
+          "asset_bytes": 408034,
+          "asset_sha256": "3b70f72a01d605478a11c916937849d7003f30ced3ec6f846df69a48ec6be7a9",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2",
+          "caption": "Causal relationship between diabetes and iridocyclitis. (A) MR analysis for the causal effect of type 1 diabetes (T1D, left) and type 2 diabetes (T2D, right) on iridocyclitis using six MR methods (GSMR2, IVW, MR-Egger, Weighted median, MR-PRESSO, MRlap). The heatmap shows causal effect estimates (log odds ratios [i.e., β ]) with 95% confidence intervals (CIs); positive effects are red, and negative effects are blue. Significant P values are marked by stars (∗ P < 0.05, ∗∗ P < 0.01, ∗∗∗ P < 0.001). The total sample sizes and case sample size for exposure (diabetes) and outcome (iridocyclitis) datasets are depicted by triangles and dots, respectively, at the bottom. (B) Scatter plot illustration for genetic-based casual inference from GSMR2 results for T1D (left) and T2D (right) on iridocyclitis. (C) LD Score Regression (LDSC) results between diabetes and iridocyclitis, showing the indicators for genetic correlation estimates (r g ), standard errors (SE), and P values (P).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
+          "local_url": "generated/assets/PMC13784954/fig-02.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-02.webp",
+          "asset_bytes": 199286,
+          "asset_sha256": "e87b81f5b5b58c34ef13948555d0503b7253da5a9c859e4a119c8cfc84323023",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3",
+          "caption": "Cross-trait genetic and pleiotropic analysis between diabetes and iridocyclitis. (A) Pleiotropic analysis under composite null hypothesis (PLACO) Manhattan plot for Type 1 Diabetes (T1D) and Iridocyclitis (IRI). A genome-wide pleiotropy scan using PLACO identified significant genetic loci shared by T1D (Chiou et al) and IRI (FinnGen + UKB). The y-axis represents the –log 10 ( P value) values for pleiotropic associations. SNPs are color-coded based on significance and effect directions in T1D/IRI genome-wide association studies (GWAS). P1 and P2 represent the P values of the SNPs in the type 1 diabetes GWAS and iridocyclitis GWAS, respectively. The MHC region on chromosome 6 exhibits the strongest pleiotropic signal, alongside additional loci annotated with gene names using FUMA v1.5.2. (B) MHC region allele effect comparison between T1D and IRI. (C) Non-MHC region colocalization between T1D and IRI. The x-axis represents posterior probabilities (PPH3 and PPH4) of colocalization, with loci of PPH3+PPH4 over 0.5 highlighted. (D) PLACO Manhattan plot for Type 2 Diabetes (T2D) and IRI. (E) Non-MHC region colocalization between T2D and IRI. Colocalization probabilities for shared loci between T2D and IRI, presented similarly to panel C. (F) Cross-trait genetic comparison between T1D, T2D, and IRI. Summary statistics comparing the degree of shared genetic architecture across T1D-IRI and T2D-IRI pairs. This comparison highlights stronger pleiotropic and genetic overlaps between T1D-IRI than between T2D-IRI.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
+          "local_url": "generated/assets/PMC13784954/fig-03.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-03.webp",
+          "asset_bytes": 276928,
+          "asset_sha256": "706211a84779e90f56fa3c45b68442d4d6b3f4ddb0e1a983b526214ec36638c7",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4",
+          "caption": "Multi-omics-wide association study (XWAS) identifies molecular signatures shared by diabetes and iridocyclitis. (A) XWAS Manhattan plots display genome-wide multi-omics signals for type 1 diabetes (T1D), iridocyclitis (IRI), and type 2 diabetes (T2D). The y-axis represents the –log 10 (FDR) for each probe-trait association, while the x-axis denotes genomic positions across chromosomes. Different types of quantitative trait loci (QTL), including methylation QTL (mQTL), expression QTL (eQTL), splicing QTL (sQTL), and protein QTL (pQTL), are marked with distinct shapes. Cross-trait shared genes are linked and annotated with the number of probe signals in square brackets and the QTL types in angle brackets. (B) Shared XWAS signals (FDR < 0.05) across T1D, IRI, and T2D. The forest plot displays effect sizes (SMR beta values with 95% confidence intervals) for key shared probe signals, with phenotypes color-coded: red for T1D, blue for iridocyclitis, and green for T2D. The right panel provides the QTL type, source tissues, and associated probes for each significant multi-omics QTL probe. (C) Quantification of shared molecular signals across trait pairs. The left panel shows the number of shared signals and consistent signals, while the right panel presents the number of shared genes and consistent genes between T1D-IRI and T2D-IRI. A greater number of shared signals and genes are observed in T1D-IRI, suggesting a stronger molecular link between T1D and iridocyclitis. (D) Venn diagrams summarizing pleiotropic genes with high-level evidence shared by diabetes and iridocyclitis. PRCC, RP11-973H7.1, FUT2, and CCDC88B emerge as key shared pleiotropic genes for T1D-IRI, whereas T2D-IRI lacks such evidence. Tissue source abbreviations: Adipose_S, subcutaneous adipose tissue; Breast_MT, mammary tissue; Cells_CF, cultured fibroblasts; Esophagus_M, esophageal mucosa; Heart_LV, left ventricle; Skin_SELL, sun-exposed lower leg; Skin_NSES, non-sun-exposed suprapubic skin.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
+          "local_url": "generated/assets/PMC13784954/fig-04.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-04.webp",
+          "asset_bytes": 423968,
+          "asset_sha256": "aacf63017c97c9cf2d9ada57a7b8ca43b1d6d797464968ede97409a90afeabfa",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 5",
+          "caption": "Tissue expression analysis and loci plots for multi-trait colocalization with Parabacteroides in the PRCC and RP11-973H7.1 regions. (A) Tissue-specific expression analysis was performed using MAGMA across 53 detailed tissues and 30 general tissues ( https://fuma.ctglab.nl/tutorial#magma ). The bar graphs display –log10 ( P value) of gene expression across various tissues, with significant tissues highlighted in light blue. The small intestine is specifically marked in red, as it is the only significantly enriched tissue outside of the blood/immune system. (B) The left panel shows the PRCC region on chromosome 1, and the right panel shows the RP11-973H7.1 region on chromosome 18, with causal SNPs identified by HyPrColoc (v0.0.2, https://github.com/jrs95/hyprcoloc ) highlighted as purple diamonds. The table at the bottom summarizes the results from the multi-trait colocalization analysis for Parabacteroides across two independent cohorts, reporting source cohort, posterior probabilities (PP), regional probabilities (RP), and SNP-level posterior probabilities (PP.SNP).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
+          "local_url": "generated/assets/PMC13784954/fig-05.webp",
+          "asset_path": "generated/assets/PMC13784954/fig-05.webp",
+          "asset_bytes": 487648,
+          "asset_sha256": "3b2c7a91a469a777f6a4f249c42656af07ae05581a3e64356260aa2ab569a019",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "supplements": [
+        {
+          "label": "Supplementary file 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc1.docx",
+          "description": "Multimedia component 1"
+        },
+        {
+          "label": "Supplementary file 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc2.xlsx",
+          "description": "Multimedia component 2"
+        },
+        {
+          "label": "Supplementary file 3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc1.docx",
+          "description": "Multimedia component 1"
+        },
+        {
+          "label": "Supplementary file 4",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc2.xlsx",
+          "description": "Multimedia component 2"
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "14.6",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-10-25T11:08:28Z"
+      },
+      "journal_display": "Genes & diseases（IF 14.6；JCR SCI Q1）",
+      "updated_at": "2026-12-04T02:04:10Z",
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    }
+  ],
   "pending_candidates": []
 }
