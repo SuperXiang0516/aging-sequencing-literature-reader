@@ -1,115 +1,239 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:07:16Z",
+  "generated_at": "2026-12-05T09:15:14Z",
   "last_run": {
     "status": "success",
-    "selected": 1,
-    "published": 1,
-    "candidates": 1,
-    "raw_candidates": 39,
-    "score_rejected": 0,
-    "scope_rejected": 38,
-    "recovery_used": false,
-    "q1_rejected": 0,
+    "selected": 2,
+    "published": 2,
+    "candidates": 2,
+    "raw_candidates": 72,
+    "score_rejected": 3,
+    "scope_rejected": 66,
+    "recovery_used": true,
+    "q1_rejected": 4,
     "skipped_without_pmcid": 0,
     "search_error": "",
-    "preserved_articles": 9,
+    "preserved_articles": 11,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-04T02:07:16Z"
+    "finished_at": "2026-12-05T09:15:14Z"
   },
   "processed": [
     {
-      "id": "doi:10.1016/j.gendis.2025.102019",
-      "title": "A large-scale genome-wide and multi-omics investigation into the causality, shared genetic architecture, and gut microbiota feature linking diabetes to iridocyclitis.",
+      "id": "doi:10.1002/mas.70020",
+      "title": "Proteomics of Nitrotyrosine: Integrating Mass Spectrometry and Immunodetection in Redox-Driven Pathology.",
       "authors": [
-        "Lu A",
-        "Su G",
-        "Li K",
-        "Zhong Z",
-        "Zhang X",
-        "Yang P"
+        "Petre BA"
       ],
-      "journal": "Genes & diseases",
+      "journal": "Mass spectrometry reviews",
       "year": "2027",
-      "doi": "10.1016/j.gendis.2025.102019",
-      "pmcid": "PMC13784954",
-      "pmid": "43065430",
+      "doi": "10.1002/mas.70020",
+      "pmcid": "PMC13827205",
+      "pmid": "41607000",
       "citation_count": 0,
       "fulltext_urls": [
-        "https://doi.org/10.1016/j.gendis.2025.102019",
-        "https://europepmc.org/articles/PMC13784954",
-        "https://europepmc.org/articles/PMC13784954?pdf=render"
+        "https://doi.org/10.1002/mas.70020",
+        "https://europepmc.org/articles/PMC13827205",
+        "https://europepmc.org/articles/PMC13827205?pdf=render"
       ],
       "source": "Europe PMC",
-      "relevance_score": 16,
+      "relevance_score": 12,
       "relevance_evidence": [
-        "sequencing: metagenom",
-        "multiomics: multi-omics, transcriptom, proteom",
-        "disease_bridge: diabetes"
+        "multiomics: proteom",
+        "tools: workflow",
+        "disease_bridge: cardiovascular"
       ],
       "figures": [
         {
           "label": "Figure 1",
-          "caption": "Study design. Upper panel: Mendelian randomization (MR) and linkage disequilibrium score regression (LDSC) analyses were performed to estimate causality and genetic correlation between type 1 diabetes (T1D)/ type 2 diabetes (T2D) and iridocyclitis across various cohorts. The studied cohort pairs were linked. Middle panel: Pleiotropic analysis under composite null hypotheses (PLACO) and multi-omics-wide association studies (XWAS) were employed to characterize the shared genetic architecture between diabetes and iridocyclitis. The results from PLACO were interpreted biologically through gene-set enrichment analysis. Multi-trait colocalization was used to explore potential shared gut microbiome features between diabetes and iridocyclitis. At the bottom, a summary evaluation of the multi-omics genome-wide cross-trait analysis is presented. Signals were interrogated across six omics layers and 49 human tissues. Signals appearing across multiple omics layers or tissues were considered to provide stronger evidence supporting a shared genetic basis underlying the relationship between diabetes and iridocyclitis. Lower panel: MR and multivarible MR (MVMR) analyses were used to estimate association between glycemic traits and iridocyclitis.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr1.webp",
-          "local_url": "generated/assets/PMC13784954/fig-01.webp",
-          "asset_path": "generated/assets/PMC13784954/fig-01.webp",
-          "asset_bytes": 408034,
-          "asset_sha256": "3b70f72a01d605478a11c916937849d7003f30ced3ec6f846df69a48ec6be7a9",
+          "caption": "Scopus‐based bibliometric analysis of publications indexed between 1996 and 2026 using the keywords “Peroxynitrite” (blue) and “3‐nitrotyrosine” (orange). The graphs reflect the evolution of scientific interest in these two interconnected topics, highlighting trends in publication volume over nearly three decades. Created by the author using Scopus search results. Published with permission from Elsevier B.V. [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g001.webp",
+          "local_url": "generated/assets/PMC13827205/fig-01.webp",
+          "asset_path": "generated/assets/PMC13827205/fig-01.webp",
+          "asset_bytes": 18838,
+          "asset_sha256": "17fd481ad55d201cfcf3e83339a809d8091a6a8733b068ec4cc0dc96214d410a",
           "asset_status": "downloaded",
           "asset_error": ""
         },
         {
           "label": "Figure 2",
-          "caption": "Causal relationship between diabetes and iridocyclitis. (A) MR analysis for the causal effect of type 1 diabetes (T1D, left) and type 2 diabetes (T2D, right) on iridocyclitis using six MR methods (GSMR2, IVW, MR-Egger, Weighted median, MR-PRESSO, MRlap). The heatmap shows causal effect estimates (log odds ratios [i.e., β ]) with 95% confidence intervals (CIs); positive effects are red, and negative effects are blue. Significant P values are marked by stars (∗ P < 0.05, ∗∗ P < 0.01, ∗∗∗ P < 0.001). The total sample sizes and case sample size for exposure (diabetes) and outcome (iridocyclitis) datasets are depicted by triangles and dots, respectively, at the bottom. (B) Scatter plot illustration for genetic-based casual inference from GSMR2 results for T1D (left) and T2D (right) on iridocyclitis. (C) LD Score Regression (LDSC) results between diabetes and iridocyclitis, showing the indicators for genetic correlation estimates (r g ), standard errors (SE), and P values (P).",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr2.webp",
-          "local_url": "generated/assets/PMC13784954/fig-02.webp",
-          "asset_path": "generated/assets/PMC13784954/fig-02.webp",
-          "asset_bytes": 199286,
-          "asset_sha256": "e87b81f5b5b58c34ef13948555d0503b7253da5a9c859e4a119c8cfc84323023",
+          "caption": "Nano‐ESI‐FTICR mass spectrum of the nitrated PCS peptide. The inset shows the isotopic distribution of the singly charged ion [M + H] +, obtained by deconvolution of the most abundant triply charged ion [M + 3H]³⁺, along with the structural model of the peptide generated using HyperChem program. [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g005.webp",
+          "local_url": "generated/assets/PMC13827205/fig-02.webp",
+          "asset_path": "generated/assets/PMC13827205/fig-02.webp",
+          "asset_bytes": 35270,
+          "asset_sha256": "e89398f5d3dd5ecb362a3c2d3f3727e644810b2f0aacaefe06381858bd0b8f4b",
           "asset_status": "downloaded",
           "asset_error": ""
         },
         {
           "label": "Figure 3",
-          "caption": "Cross-trait genetic and pleiotropic analysis between diabetes and iridocyclitis. (A) Pleiotropic analysis under composite null hypothesis (PLACO) Manhattan plot for Type 1 Diabetes (T1D) and Iridocyclitis (IRI). A genome-wide pleiotropy scan using PLACO identified significant genetic loci shared by T1D (Chiou et al) and IRI (FinnGen + UKB). The y-axis represents the –log 10 ( P value) values for pleiotropic associations. SNPs are color-coded based on significance and effect directions in T1D/IRI genome-wide association studies (GWAS). P1 and P2 represent the P values of the SNPs in the type 1 diabetes GWAS and iridocyclitis GWAS, respectively. The MHC region on chromosome 6 exhibits the strongest pleiotropic signal, alongside additional loci annotated with gene names using FUMA v1.5.2. (B) MHC region allele effect comparison between T1D and IRI. (C) Non-MHC region colocalization between T1D and IRI. The x-axis represents posterior probabilities (PPH3 and PPH4) of colocalization, with loci of PPH3+PPH4 over 0.5 highlighted. (D) PLACO Manhattan plot for Type 2 Diabetes (T2D) and IRI. (E) Non-MHC region colocalization between T2D and IRI. Colocalization probabilities for shared loci between T2D and IRI, presented similarly to panel C. (F) Cross-trait genetic comparison between T1D, T2D, and IRI. Summary statistics comparing the degree of shared genetic architecture across T1D-IRI and T2D-IRI pairs. This comparison highlights stronger pleiotropic and genetic overlaps between T1D-IRI than between T2D-IRI.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr3.webp",
-          "local_url": "generated/assets/PMC13784954/fig-03.webp",
-          "asset_path": "generated/assets/PMC13784954/fig-03.webp",
-          "asset_bytes": 276928,
-          "asset_sha256": "706211a84779e90f56fa3c45b68442d4d6b3f4ddb0e1a983b526214ec36638c7",
+          "caption": "ESI‐Ion Trap Spectrum of the Synthetic PCS Peptide. (A) The ESI spectrum displays doubly, triply, and quadruply charged peptide ions. (B) CID mass spectrum of the doubly protonated precursor ion at m/z 896.8. Observed b and y fragment ions are indicated in blue and red, respectively. (C) Enlargement of the low‐mass region of the CID spectrum reveals the immonium ion specific to nitrotyrosine. The inset shows the partial chemical structure of the nitrated PCS peptide and the formation of immonium ions. [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g002.webp",
+          "local_url": "generated/assets/PMC13827205/fig-03.webp",
+          "asset_path": "generated/assets/PMC13827205/fig-03.webp",
+          "asset_bytes": 56038,
+          "asset_sha256": "7abe391ba142a63adbe28352df0c5712e8c58c55783efdd8817eb970a54cf8b5",
           "asset_status": "downloaded",
           "asset_error": ""
         },
         {
           "label": "Figure 4",
-          "caption": "Multi-omics-wide association study (XWAS) identifies molecular signatures shared by diabetes and iridocyclitis. (A) XWAS Manhattan plots display genome-wide multi-omics signals for type 1 diabetes (T1D), iridocyclitis (IRI), and type 2 diabetes (T2D). The y-axis represents the –log 10 (FDR) for each probe-trait association, while the x-axis denotes genomic positions across chromosomes. Different types of quantitative trait loci (QTL), including methylation QTL (mQTL), expression QTL (eQTL), splicing QTL (sQTL), and protein QTL (pQTL), are marked with distinct shapes. Cross-trait shared genes are linked and annotated with the number of probe signals in square brackets and the QTL types in angle brackets. (B) Shared XWAS signals (FDR < 0.05) across T1D, IRI, and T2D. The forest plot displays effect sizes (SMR beta values with 95% confidence intervals) for key shared probe signals, with phenotypes color-coded: red for T1D, blue for iridocyclitis, and green for T2D. The right panel provides the QTL type, source tissues, and associated probes for each significant multi-omics QTL probe. (C) Quantification of shared molecular signals across trait pairs. The left panel shows the number of shared signals and consistent signals, while the right panel presents the number of shared genes and consistent genes between T1D-IRI and T2D-IRI. A greater number of shared signals and genes are observed in T1D-IRI, suggesting a stronger molecular link between T1D and iridocyclitis. (D) Venn diagrams summarizing pleiotropic genes with high-level evidence shared by diabetes and iridocyclitis. PRCC, RP11-973H7.1, FUT2, and CCDC88B emerge as key shared pleiotropic genes for T1D-IRI, whereas T2D-IRI lacks such evidence. Tissue source abbreviations: Adipose_S, subcutaneous adipose tissue; Breast_MT, mammary tissue; Cells_CF, cultured fibroblasts; Esophagus_M, esophageal mucosa; Heart_LV, left ventricle; Skin_SELL, sun-exposed lower leg; Skin_NSES, non-sun-exposed suprapubic skin.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr4.webp",
-          "local_url": "generated/assets/PMC13784954/fig-04.webp",
-          "asset_path": "generated/assets/PMC13784954/fig-04.webp",
-          "asset_bytes": 423968,
-          "asset_sha256": "aacf63017c97c9cf2d9ada57a7b8ca43b1d6d797464968ede97409a90afeabfa",
+          "caption": "Analytical RP‐HPLC chromatograms and MALDI‐ToF mass spectra of the non‐nitrated (A) and nitrated (B) PCS 419–432 peptide. HPLC detection was performed at 365 nm, specific for nitrotyrosine, and at 220 nm for the unmodified peptide.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g004.webp",
+          "local_url": "generated/assets/PMC13827205/fig-04.webp",
+          "asset_path": "generated/assets/PMC13827205/fig-04.webp",
+          "asset_bytes": 29042,
+          "asset_sha256": "bef1f7d21675e4f4640f01b80e1deb609d0cf67f2cc3127075ee3fa545d8c401",
           "asset_status": "downloaded",
           "asset_error": ""
         },
         {
           "label": "Figure 5",
-          "caption": "Tissue expression analysis and loci plots for multi-trait colocalization with Parabacteroides in the PRCC and RP11-973H7.1 regions. (A) Tissue-specific expression analysis was performed using MAGMA across 53 detailed tissues and 30 general tissues ( https://fuma.ctglab.nl/tutorial#magma ). The bar graphs display –log10 ( P value) of gene expression across various tissues, with significant tissues highlighted in light blue. The small intestine is specifically marked in red, as it is the only significantly enriched tissue outside of the blood/immune system. (B) The left panel shows the PRCC region on chromosome 1, and the right panel shows the RP11-973H7.1 region on chromosome 18, with causal SNPs identified by HyPrColoc (v0.0.2, https://github.com/jrs95/hyprcoloc ) highlighted as purple diamonds. The table at the bottom summarizes the results from the multi-trait colocalization analysis for Parabacteroides across two independent cohorts, reporting source cohort, posterior probabilities (PP), regional probabilities (RP), and SNP-level posterior probabilities (PP.SNP).",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784954.1/gr5.webp",
-          "local_url": "generated/assets/PMC13784954/fig-05.webp",
-          "asset_path": "generated/assets/PMC13784954/fig-05.webp",
-          "asset_bytes": 487648,
-          "asset_sha256": "3b2c7a91a469a777f6a4f249c42656af07ae05581a3e64356260aa2ab569a019",
+          "caption": "Molecular modeling and structure of eosinophil‐derived neurotoxin (EDN). (A) Ribbon diagram showing all four tyrosine residues, with nitrated Tyr33 in yellow. (B) Solvent‐accessible surface (SAS) highlighting exposed tyrosines: Tyr 33 (yellow), Tyr 98 and Tyr 123 (red), and hydroxyl groups (green). Modeling performed in BallView 1.1.1 using the X‐ray crystal structure of EDN (PDB: 1GQV). Figure adapted with permission from Petre et al. J. Am. Soc. Mass Spectrom. (2012) (Petre et al. 2012 ). Copyright 2012 American Chemical Society. [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13827205.1/MAS-46-124-g003.webp",
+          "local_url": "generated/assets/PMC13827205/fig-05.webp",
+          "asset_path": "generated/assets/PMC13827205/fig-05.webp",
+          "asset_bytes": 39580,
+          "asset_sha256": "293ee69ec599ce654dd2fbddd1bc0a34845bc4f09fbae0abfafa53c95038588c",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "supplements": [],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "6.0",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-05T09:12:12Z"
+      },
+      "journal_display": "Mass spectrometry reviews（IF 6.0；JCR SCI Q1）",
+      "updated_at": "2026-12-05T09:12:26Z",
+      "ai_status": "success",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    {
+      "id": "doi:10.1016/j.isci.2026.118249",
+      "title": "Single-cell multiomic analysis of the hypothalamus identifies obesity associated cell-type specific regulatory elements.",
+      "authors": [
+        "Chan CSY",
+        "Nguyen HP",
+        "Baek S",
+        "Cintrón DL",
+        "Sheng RR",
+        "Harshman L",
+        "Nobuhara M",
+        "Ushiki A",
+        "Biellak C",
+        "An K",
+        "Gordon GM",
+        "Mifsud F",
+        "Blake AD",
+        "Diamant A",
+        "Lee I",
+        "Huang E",
+        "Hemberg M",
+        "Vaisse C",
+        "Ahituv N"
+      ],
+      "journal": "iScience",
+      "year": "2026",
+      "doi": "10.1016/j.isci.2026.118249",
+      "pmcid": "PMC13815213",
+      "pmid": "43107022",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1016/j.isci.2026.118249",
+        "https://europepmc.org/articles/PMC13815213",
+        "https://europepmc.org/articles/PMC13815213?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 12,
+      "relevance_evidence": [
+        "sequencing: single-cell",
+        "disease_bridge: obesity"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1",
+          "caption": "Multiome single-cell RNA and ATAC atlas of adult mouse hypothalamus (A) Schematic showing the preparation of mouse and human hypothalamus of three male and three female samples and 10× multiomic library prep. (B) Uniform manifold approximation and projection (UMAP) of integrated dataset. RNA and ATAC modalities were integrated using weighted nearest neighbor (WNN) analysis. Cells are colored by cell type annotations derived from the HypoMap reference. (C) Expression levels of gene markers for neuronal cell types. (D) scATAC peaks to gene linkage plots of genes Pomc, Cartpt, and Npy with genome tracks of neuronal cell clusters. Gene expression for each cell type are shown on the right. The linked scATAC peaks to gene promoters are highlighted in blue.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr1.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr1.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr1.webp",
+          "local_url": "generated/assets/PMC13815213/fig-01.webp",
+          "asset_path": "generated/assets/PMC13815213/fig-01.webp",
+          "asset_bytes": 211672,
+          "asset_sha256": "8ec9b1a951a47f8a5fa199fc87376ef4ca3c85384332da45523c3e75c7fc74c6",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2",
+          "caption": "Multiome single-cell RNA and ATAC atlas of adult human hypothalamus (A) Uniform manifold approximation and projection (UMAP) of single-cell RNA, ATAC, and integrative data of human hypothalamus samples. (B) Dot plots of gene markers used to identify cell clusters. (C) Heatmap of differentially expressed genes. (D) Differentially accessible peaks across cell populations. (E and F) scATAC peaks to gene linkage plots for RBFOX3 and (F) PDGFRA in GABAergic and glutamatergic neurons, OPCs, astrocytes, and oligodendrocytes. Gene expression violin plots are shown on the right. The linked scATAC peaks are highlighted with the blue vertical bar.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr2.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr2.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr2.webp",
+          "local_url": "generated/assets/PMC13815213/fig-02.webp",
+          "asset_path": "generated/assets/PMC13815213/fig-02.webp",
+          "asset_bytes": 179660,
+          "asset_sha256": "d378a516ffd003279ee66189b911976f550e2465ff8b1800afee273e6a2b4643",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3",
+          "caption": "Motif enrichment analyses identify cell-type specific regulatory pathways (A and B) Heatmap of the top differentially active motifs across cell populations in the mouse (A) and human (B) hypothalamus. (C and D) Scatterplot of difference in strength centrality percentile rank between glutamatergic and GABAergic nodes in mouse (C) and human (D) hypothalamus. For (C and D), separate Pando gene regulatory networks were inferred for glutamatergic and GABAergic neurons. Each point represents a gene/node present in the inferred networks. The x axis shows the glutamatergic strength-centrality percentile and the y axis shows the GABAergic strength-centrality percentile. Genes in the lower-right region are more central in the glutamatergic network, whereas genes in the upper-left region are more central in the GABAergic network. Point color indicates the difference in percentile rank between networks, calculated as glutamatergic minus GABAergic strength-centrality percentile.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr3.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr3.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr3.webp",
+          "local_url": "generated/assets/PMC13815213/fig-03.webp",
+          "asset_path": "generated/assets/PMC13815213/fig-03.webp",
+          "asset_bytes": 139106,
+          "asset_sha256": "e29efaae14c69fa572a696a601e4fb820d83d487fc46d86c681b2d7f9d5b8b36",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4",
+          "caption": "Sex-differentially expressed genes and regulatory activity (A) Expression of neuropeptides in GABAergic and glutamatergic neurons. (B) Genome tracks of sex-differentially expressed genes with sex-differential scATAC peaks at their promoters, including CNTNAP2 in GABAergic neurons, BTBD11 in GABAergic neurons, and OLIG2 in oligodendrocyte progenitor cells. (C) Linkage plots showing human sex-specific scATAC peaks linked to sex-differentially expressed genes, including OLIG1 in oligodendrocyte progenitor cells, NR2F2 in GABAergic neurons, and MIAT in astrocytes. The linked scATAC peaks are highlighted with the blue vertical bar. (D) Linkage plots showing mouse sex-specific scATAC peaks linked to sex-differentially expressed genes, including Tac2, Cartpt, and Sst in glutamatergic cells. The linked scATAC peaks are highlighted with the blue vertical bar.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr4.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr4.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr4.webp",
+          "local_url": "generated/assets/PMC13815213/fig-04.webp",
+          "asset_path": "generated/assets/PMC13815213/fig-04.webp",
+          "asset_bytes": 162394,
+          "asset_sha256": "c026c0817334a2429ec9c2ec01f4ee17b034875a799cadf1b8c0918e1715617c",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 5",
+          "caption": "Multiome single cell sequencing data prioritizes functional noncoding polymorphisms in the human hypothalamus (A) Schematic of cluster-specific scATAC peaks analyses used to prioritize obesity-associated SNPs. (B) Luciferase assays in mouse hypothalamus Pomc neuronal cells for sequences that overlap obesity-associated SNPs (mean ± SD, n = 6 technical replicates, two-sided Student’s t test). Sequences were derived from the cell types listed above the bars. pGL4.13 (Promega) with an SV40 early enhancer was used as a positive control and the pGL4.23 empty vector as a negative control. (C) Luciferase assays in mouse hypothalamus Pomc neuronal cells for sequences with the reference or obesity-associated SNPs (mean ± SD, n = 6 technical replicates, two-sided Student’s t test). pGL4.13 (Promega) with an SV40 early enhancer was used as a positive control and the pGL4.23 empty vector as a negative control. (D) Genomic snapshot of MC4R locus showing SNP rs17782313 and its TFBS inference of GATA-family. (E) RT-qPCR of MC4R (left) in iPSC differentiated neurons and control ( n = 3 biological replicates) and two MC4R enhancer knockout cell line (right; n = 6 biological replicates) (mean ± SD, two-sided Student’s t test). ⁎⁎⁎ p value ≤0.001. (F) Genomic snapshot of FTO locus showing also the IRX3 and IRX5 genes and the FTO enhancer with logo plots showing TFBS inference of the FOXP-family motif due to the obesity-associated SNP, rs8043757. (G) RT-qPCR of FTO, IRX3, and IRX5 in human astrocytes treated with CRISPRi and different gRNA targeting the FTO enhancer ( N = 4 biological replicates per gRNA and control). (mean ± SD, two-sided Student’s t test). ⁎ p value ≤0.05; ⁎⁎⁎ p value ≤0.001.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr5.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr5.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13815213.1/gr5.webp",
+          "local_url": "generated/assets/PMC13815213/fig-05.webp",
+          "asset_path": "generated/assets/PMC13815213/fig-05.webp",
+          "asset_bytes": 164876,
+          "asset_sha256": "d16a01df1589341105e28a4f9295dbe94d06c2cfff14e4fb743cc8fe3aec9c63",
           "asset_status": "downloaded",
           "asset_error": ""
         }
@@ -117,39 +241,74 @@
       "supplements": [
         {
           "label": "Supplementary file 1",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc1.docx",
-          "description": "Multimedia component 1"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc1.pdf",
+          "description": "Document S1. Figures S1–S9, Tables S3, S8, and S9"
         },
         {
           "label": "Supplementary file 2",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc2.xlsx",
-          "description": "Multimedia component 2"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc2.xlsx",
+          "description": "Table S1. Differentially expressed genes between clusters in mouse hypothalamus"
         },
         {
           "label": "Supplementary file 3",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc1.docx",
-          "description": "Multimedia component 1"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc3.xlsx",
+          "description": "Table S2. Differentially accessible regions between clusters in mouse hypothalamus"
         },
         {
           "label": "Supplementary file 4",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13784954/bin/mmc2.xlsx",
-          "description": "Multimedia component 2"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc4.xlsx",
+          "description": "Table S4. Differentially expressed genes between clusters in human hypothalamus"
+        },
+        {
+          "label": "Supplementary file 5",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc5.xlsx",
+          "description": "Table S5. Differentially accessible regions between clusters in human hypothalamus"
+        },
+        {
+          "label": "Supplementary file 6",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc6.xlsx",
+          "description": "Table S6. Differentially active motifs between clusters in mouse hypothalamus"
+        },
+        {
+          "label": "Supplementary file 7",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc7.xlsx",
+          "description": "Table S7. Differentially active motifs between clusters in human hypothalamus"
+        },
+        {
+          "label": "Supplementary file 8",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc8.xlsx",
+          "description": "Table S10. HypoMap label transfer for mouse data across levels"
+        },
+        {
+          "label": "Supplementary file 9",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc9.xlsx",
+          "description": "Table S11. HypoMap label transfer for human data across levels"
+        },
+        {
+          "label": "Supplementary file 10",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc10.xlsx",
+          "description": "Table S12. Mouse sample composition and cell counts for sex-differential comparisons"
+        },
+        {
+          "label": "Supplementary file 11",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13815213/bin/mmc11.xlsx",
+          "description": "Table S13. Human donor/sample composition and cell counts for sex-differential comparisons"
         }
       ],
       "fulltext_ok": true,
       "asset_errors": [],
       "assets_required": true,
       "metrics": {
-        "impact_factor": "14.6",
+        "impact_factor": "4.5",
         "jcr": "SCI Q1",
         "jcr_quartile": "Q1",
         "jcr_q1": true,
         "status": "matched",
         "source": "EasyScholar",
-        "retrieved_at": "2026-10-25T11:08:28Z"
+        "retrieved_at": "2026-12-05T09:12:13Z"
       },
-      "journal_display": "Genes & diseases（IF 14.6；JCR SCI Q1）",
-      "updated_at": "2026-12-04T02:04:10Z",
+      "journal_display": "iScience（IF 4.5；JCR SCI Q1）",
+      "updated_at": "2026-12-05T09:13:20Z",
       "ai_status": "success_retried_gate_repair",
       "ai_error": "",
       "publishable": true,
