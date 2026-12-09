@@ -4510,23 +4510,32 @@
       "status": "matched",
       "source": "EasyScholar",
       "retrieved_at": "2026-12-06T08:57:11Z"
+    },
+    "alzheimer's & dementia : the journal of the alzheimer's association": {
+      "impact_factor": "",
+      "jcr": "",
+      "jcr_quartile": "",
+      "jcr_q1": false,
+      "status": "not_found",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-09T12:55:09Z"
     }
   },
-  "updated_at": "2026-12-08T11:55:47Z",
+  "updated_at": "2026-12-09T12:55:09Z",
   "last_run": {
     "status": "success",
     "selected": 0,
     "published": 0,
     "candidates": 0,
-    "raw_candidates": 71,
-    "score_rejected": 3,
-    "scope_rejected": 66,
+    "raw_candidates": 73,
+    "score_rejected": 5,
+    "scope_rejected": 67,
     "recovery_used": true,
-    "q1_rejected": 5,
+    "q1_rejected": 6,
     "skipped_without_pmcid": 0,
     "search_error": "",
     "preserved_articles": 10,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-08T11:55:47Z"
+    "finished_at": "2026-12-09T12:55:09Z"
   }
 }
