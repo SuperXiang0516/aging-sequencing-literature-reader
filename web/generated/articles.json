@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:55:09Z",
+  "generated_at": "2026-12-10T15:35:00Z",
   "articles": [
     {
       "id": "doi:10.1016/j.gendis.2025.102019",
@@ -310,6 +310,431 @@
             "interpretation": "组织表达结果提示除免疫系统外小肠可能是连接T1D与虹膜睫状体炎的重要组织，而Parabacteroides与PRCC、RP11-973H7.1区域的多性状共定位为共享肠道菌群特征提供了遗传学线索。",
             "evidence": "MAGMA组织富集结果与HyPrColoc在两个独立队列中的共定位概率共同支持上述解释。",
             "boundary": "共定位概率不等于因果关系证明，Parabacteroides的作用仍需微生物组与功能实验验证；组织富集结果受组织样本量与组织覆盖范围限制。"
+          }
+        ]
+      },
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    {
+      "id": "doi:10.1080/19490976.2026.2773899",
+      "title": "<i>Akkermansia muciniphila</i> modulates age-associated T-cell homeostasis through taurine-associated metabolic and trafficking pathways.",
+      "authors": [
+        "Zhang Y",
+        "Xia T",
+        "Chen G",
+        "Chang M",
+        "Lu Z",
+        "Xu G",
+        "Zhao Q",
+        "Shen P",
+        "Wang N",
+        "Huang G",
+        "Ni Z",
+        "Zhou W",
+        "Gao Y"
+      ],
+      "journal": "Gut microbes",
+      "year": "2026",
+      "doi": "10.1080/19490976.2026.2773899",
+      "pmcid": "PMC13850266",
+      "pmid": "43152607",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1080/19490976.2026.2773899",
+        "https://europepmc.org/articles/PMC13850266",
+        "https://europepmc.org/articles/PMC13850266?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 17,
+      "relevance_evidence": [
+        "aging: aging, age-associated, lifespan",
+        "sequencing: metagenom, rna sequencing, single-cell",
+        "multiomics: multi-omics, metabolom"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1.",
+          "caption": "Age-associated gut microbiota remodeling and Akkermansia muciniphila abundance across the human lifespan. (A) Geographic distribution of fecal metagenomic samples included in this study, covering multiple regions across Asia, including China, Japan, and Singapore. (B) PCA based on α -diversity indices showing a clear separation among different age groups, indicating significant age-associated alterations in gut microbial structure. Statistical analysis of diversity differences among groups is shown on the right (ANOVA, P < 2.2 × 10 −16 ). (C) PCoA based on Bray–Curtis dissimilarity illustrating differences in gut microbial community composition across eight age groups. Each dot represents an individual sample, with colors indicating different age groups. Ellipses represent the 95% confidence regions for each group. Differences in microbial community composition were assessed using permutational multivariate analysis of variance (PERMANOVA; R 2 = 0.0906, P = 0.0001). (D) Comparison of α -diversity indices across different age groups, including ACE, Chao1, Shannon, and Simpson indices, reflecting dynamic changes in microbial richness and evenness throughout the lifespan. (E) Stacked bar plot showing the relative abundance of dominant microbial taxa across different age groups, illustrating age-associated variations in gut microbial community composition. (F) Representative microbial species exhibiting significant enrichment across different age stages. The left panel shows taxa enriched during early life stages (from infancy to adolescence), whereas the right panel displays taxa enriched during middle-aged, elderly, and longevity stages, reflecting characteristic age-associated microbial alterations. (G) Top 10 microbial species ranked by Levin’s niche breadth (B’), reflecting differences in environmental adaptability among microbial taxa. (H) Distribution of microbial niche breadth across species, revealing the overall ecological stability and diversity characteristics of the gut microbiota. (I) Relative abundance of Akkermansia muciniphila across eight age groups, including newborns (0 years), early childhood (5–10 years), adolescence (10–20 years), young adulthood (20–35 years), middle age (35–50 years), late middle age (50–70 years), elderly (70–90 years), and centenarians (>100 years). Data are presented as mean ± standard error of the mean (SEM). Statistical differences between age groups were assessed using two-sided Mann–Whitney U tests, with P values adjusted for multiple comparisons using the Benjamini–Hochberg false discovery rate (BH-FDR) method. Statistical significance was defined as *FDR < 0.05, **FDR < 0.01, and ***FDR < 0.001. All 28 pairwise comparisons were included in the FDR correction.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0001_C.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0001_C.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0001_C.webp",
+          "local_url": "generated/assets/PMC13850266/fig-01.webp",
+          "asset_path": "generated/assets/PMC13850266/fig-01.webp",
+          "asset_bytes": 182268,
+          "asset_sha256": "81cd88458e57afa78a0e136a5d194d827e0c193bb4145652ece3be42af7b93ce",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2.",
+          "caption": "Validation of age-associated changes in the gut microbiota in male C57BL/6J mice. (A) PCA based on α-diversity indices showing clear separation patterns among mice at different ages (10 d, 1 m, 2 m, 6 m, 12 m, 18 m, and 24 m), indicating significant age-associated alterations in gut microbial structure. Statistical analysis of intergroup differences is shown on the right (Kruskal–Wallis test, P = 0.001). (B) PLS-DA based on species-level relative abundance demonstrating distinct clustering patterns among different age groups, suggesting significant age-dependent differences in gut microbial composition. (C) PCoA based on Bray–Curtis dissimilarity illustrating age-associated differences in gut microbial community composition in mice at seven developmental and aging time points (10 days and 1, 2, 6, 12, 18, and 24 months). Each dot represents an individual mouse, with colors indicating different age groups. Ellipses represent the 95% confidence regions for each group. Differences in microbial community composition were assessed using permutational multivariate analysis of variance (PERMANOVA; R² = 0.599, P < 0.001). (D) Stacked bar plot showing the relative abundance of dominant microbial taxa across different age stages, illustrating the systematic remodeling of gut microbiota composition during aging. (E) Comparison of α-diversity indices, including ACE, Chao1, Shannon, and Simpson indices, reflecting dynamic changes in microbial richness and evenness across different age stages. (F) Distribution of representative microbial taxa showing significant age-associated alterations, highlighting characteristic enrichment patterns of specific taxa during aging. (G) Co-occurrence network analysis of the gut microbiota, revealing microbial interaction patterns and their dynamic remodeling throughout the aging process. (H) Relative abundance of Akkermansia muciniphila in the gut microbiota of mice at seven developmental and aging time points (10 days and 1, 2, 6, 12, 18, and 24 months). Data are presented as mean ± standard error of the mean (SEM; n = 5 per group). Statistical differences between age groups were assessed using two-sided Mann–Whitney U tests, with P values adjusted for multiple comparisons using the Benjamini–Hochberg false discovery rate (BH-FDR) method. Statistical significance was defined as *FDR < 0.05, **FDR < 0.01, and ***FDR < 0.001. All 21 pairwise comparisons were included in the FDR correction.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0002_C.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0002_C.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0002_C.webp",
+          "local_url": "generated/assets/PMC13850266/fig-02.webp",
+          "asset_path": "generated/assets/PMC13850266/fig-02.webp",
+          "asset_bytes": 121174,
+          "asset_sha256": "53cab96ef89829613f01af1941b66a3ba64b752690b95820ee431a47ba079fcd",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3.",
+          "caption": "Exploratory single-cell transcriptomic profiling reveals age- and A. muciniphila-associated changes in peripheral immune cells of male SAMP8 mice. (A) Schematic illustration of the A. muciniphila intervention strategy. Mice were enrolled at 4 months of age and subjected to continuous oral gavage with A. muciniphila for 2, 4, or 6 months. Age-matched PBS-treated control groups (4M, 6M, 8M, and 10M) were included to evaluate the effects of A. muciniphila across different aging stages. (B) UMAP visualization of peripheral blood single-cell transcriptomic profiles. Distinct immune cell populations were clearly separated, including Naive T cells, Memory CD4⁺ T cells, Memory CD8⁺ T cells, NK cells, B cells, Pre-B cells, APC B cells, Granulocytes, Classical monocytes, Myeloid DCs, and Mast cells. The lower panel showing descriptive differences in cell composition across pooled libraries. (C) Dot plot of canonical marker gene expression across immune cell populations. Color intensity represents average expression levels, whereas dot size indicates the proportion of expressing cells, validating the accuracy of cell type annotation. (D) Ridge plots showing the distribution of Immune Aging-Associated Signature Scores across peripheral blood immune cell populations. Scores were calculated using UCell based on eight immune aging-related Hallmark gene sets. Each dot represents an individual cell, and higher scores indicate greater enrichment of immune aging-associated inflammatory and stress-related transcriptional signatures. (E) Functional enrichment analysis of differentially expressed genes. Significantly enriched pathways included T-cell activation, lymphocyte differentiation, oxidative phosphorylation, cell migration, and energy metabolism, suggesting that A. muciniphila exerts its effects through coordinated regulation of immune function and metabolic status. The UMAP plot on the right illustrates the spatial distribution of distinct immune cell populations. (F) Single-cell transcriptomic heatmap showing transcriptional reprogramming across immune cell populations following A. muciniphila intervention. Overall, A. muciniphila treatment reduced the expression of inflammation- and stress-associated genes while enhancing the expression of genes involved in immune homeostasis and metabolic maintenance.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0003_C.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0003_C.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0003_C.webp",
+          "local_url": "generated/assets/PMC13850266/fig-03.webp",
+          "asset_path": "generated/assets/PMC13850266/fig-03.webp",
+          "asset_bytes": 240674,
+          "asset_sha256": "c7a3d6bec534deb2f40e925726db3810441f70c2ec738f5d3d6110346da97e87",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4.",
+          "caption": "Single-cell transcriptomic profiling reveals age-associated CD4⁺ T-cell remodeling and KLF2–S1PR1-related transcriptional changes following A. muciniphila intervention. (A) Single-cell transcriptomic characterization and annotation of T-cell-enriched populations in mouse peripheral blood. T-cell-enriched populations were extracted from the single-cell RNA-sequencing dataset, reclustered, and visualized using uniform manifold approximation and projection (UMAP). Based on the expression of canonical lineage and functional markers, six major cell populations were annotated: CD4⁺ T cells, CD8⁺ T cells, regulatory T cells, cytotoxic T cells, NK-like lymphocytes, and myeloid cells. Different colors indicate distinct cell populations, and each dot represents an individual cell. (B) Gene expression patterns and Gene Ontology enrichment analysis of differentially expressed genes in T-cell-enriched populations. The top five marker genes ranked by average log₂ fold change were selected from each annotated cell population and subjected to expression pattern clustering and visualization using ClusterGVis. Genes were organized into six expression modules (C1–C6) according to their relative expression patterns across cell populations. Heatmap colors indicate relative gene expression levels, with red representing higher expression and blue representing lower expression. Line plots on the left illustrate the average expression trends of each gene module, while representative Gene Ontology biological process enrichment terms are displayed on the right. (C) UMAP visualization of the secondary subclustering and refined annotation of CD4⁺ T cells extracted from the initial T-cell population. Six distinct subpopulations were identified based on canonical marker gene expression, including Naive CD4 T cells, Memory CD4 T cells, Regulatory T cells, KLRG1⁺ Effector CD4 T cells, IFN-responsive CD4 T cells, and Cytotoxic CD4 T cells. Each dot represents an individual cell, with colors indicating different subpopulations. (D) Dot plot showing the expression of representative marker genes across six CD4⁺ T-cell subpopulations identified by secondary clustering. Dot size indicates the percentage of cells expressing each gene, while color intensity represents the average scaled expression level. (E) Relative proportions of CD4⁺ T-cell subpopulations across different age groups and Akkermansia muciniphila (AKK)-treated mice. Stacked bar plots illustrate the distribution of CD4⁺ T-cell subsets, with each color representing a distinct subpopulation. Proportions were calculated as the percentage of each subpopulation among total annotated CD4⁺ T cells within each group. (F) Proportions of Naive CD4⁺ T cells among total CD4⁺ T cells across different age groups and Akkermansia muciniphila (AKK)-treated mice. Percentages indicate the relative abundance of Naive CD4⁺ T cells within each group, based on single-cell RNA sequencing analysis. (G) Identification of genes exhibiting age-associated expression changes that were reversed following Akkermansia muciniphila (AKK) treatment in Naive CD4⁺ T cells. A total of 145 genes were downregulated during aging and upregulated following AKK treatment, whereas 30 genes showed the opposite pattern. (H) Dot plot showing Klf2 and S1pr1 expression in Naive CD4⁺ T cells across different age groups and AKK-treated mice. Dot size represents the percentage of cells expressing each gene, while color indicates the average scaled expression level. (I) Schematic illustration of the KLF2 - S1PR1 axis in regulating T-cell migration and homeostasis. KLF2 functions as a key transcription factor that upregulates S1PR1 expression, thereby promoting T-cell egress from lymphoid organs into peripheral circulation and maintaining stable levels of naïve T cells in peripheral blood. (J) Functional signature scoring of CD4⁺ T cells across different ages and AKK intervention conditions. Violin plots showing KLF2–S1PR1-associated, effector, exhaustion-associated, and tissue-resident memory (TRM)-associated signature scores in CD4⁺ T cells from 4-, 6-, 8-, and 10-month-old control mice and the corresponding Akkermansia muciniphila (AKK)-treated groups. Signature scores were calculated from single-cell RNA-sequencing data using the AddModuleScore function in Seurat. Violin plots represent the distribution of individual-cell scores, with embedded boxplots indicating the median and interquartile range. These scores provide a descriptive assessment of functional transcriptional signatures across experimental groups.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0004_C.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0004_C.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0004_C.webp",
+          "local_url": "generated/assets/PMC13850266/fig-04.webp",
+          "asset_path": "generated/assets/PMC13850266/fig-04.webp",
+          "asset_bytes": 223008,
+          "asset_sha256": "dead8aaffa4c6501ed60a5da3e93579c42bf2f0c4b726e2e00eb6c53e4808d9b",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 5.",
+          "caption": "Multi-omics profiling reveals metabolic remodeling associated with A. muciniphila and its extracellular vesicles, highlighting hepatic taurine metabolism. (A) Schematic overview of AKK culture-associated and in vivo untargeted metabolomics analyzes. Left: Samples from Akkermansia muciniphila (AKK) cultures and control medium were collected for untargeted metabolomic profiling. Right: Eight-week-old male C57BL/6J mice received broad-spectrum antibiotic treatment for 7 days, followed by 5 consecutive days of oral gavage with PBS, live AKK, or heat-killed AKK (HK-AKK). Serum and fecal samples were subsequently collected for untargeted metabolomic analysis to characterize treatment-associated metabolic profiles. (B) Metabolomic analysis of bacterial culture supernatants. Principal component analysis (PCA) demonstrated clear separation between the A. muciniphila group and the control group, indicating that A. muciniphila markedly altered its metabolite profiles. The boxplot on the right shows the distribution of PC1 values ( n = 3 per group). (C) Volcano plot of differential metabolites between AKK culture medium and control medium. Untargeted metabolomic profiling was performed to identify differential metabolites between Akkermansia muciniphila (AKK) culture medium and control medium. Differential metabolites were defined using thresholds of |log₂ fold change| > 1 and a false discovery rate (FDR) < 0.05. The x-axis represents log₂ fold change, and the y-axis represents −log₁₀(FDR). Red dots indicate significantly upregulated metabolites, whereas gray dots represent metabolites that did not meet the significance criteria. (D) Principal component analysis of fecal metabolic profiles following AKK intervention. PCA showing the distribution of fecal metabolic profiles among the antibiotic-treated control (ABX), ABX plus live A. muciniphila (ABX-AKK), and ABX plus heat-killed AKK (ABX-HA-AKK) groups. PC1 and PC2 explained 44.64% and 17.64% of the total variance, respectively ( n = 4 per group). (E) Differential metabolite analysis of fecal samples following AKK intervention. Volcano plot showing differential fecal metabolites between the ABX-AKK and ABX groups. Differential metabolites were defined by |log₂ fold change| > 1 and FDR < 0.05. Red, blue-purple, and gray dots indicate significantly upregulated, significantly downregulated, and nonsignificant metabolites, respectively. (F) Principal component analysis of serum metabolic profiles following AKK intervention. PCA showing the distribution of serum metabolic profiles among the ABX, ABX-AKK, and ABX-HA-AKK groups. PC1 and PC2 explained 32.2% and 16.0% of the total variance, respectively ( n = 4 per group). (G) Differential metabolite analysis of serum samples following AKK intervention. Volcano plot showing differential serum metabolites between the ABX-AKK and ABX groups, highlighting the significant upregulation of taurine in the ABX-AKK group. Differential metabolites were defined by |log₂ fold change| > 1 and FDR < 0.05. Red, blue-purple, and gray dots indicate significantly upregulated, significantly downregulated, and nonsignificant metabolites, respectively. (H) Comparison of fecal and serum metabolite abundance following AKK intervention. Bar plots showing the relative metabolite abundance in fecal (left) and serum (right) samples from the antibiotic-treated control (ABX), ABX plus heat-killed A. muciniphila (ABX-HA-AKK), and ABX plus live AKK (ABX-AKK) groups, expressed as log₂-normalized peak areas. Serum metabolite abundance was significantly higher in the ABX-AKK group than in the ABX and ABX-HA-AKK groups, whereas no apparent differences were observed in fecal samples. Data are presented as mean ± SEM of log2-transformed metabolite abundance, with individual points representing biological replicates. Statistical significance was determined using the limma linear modeling framework with empirical Bayes moderation, followed by Benjamini–Hochberg FDR correction within each contrast. **FDR < 0.01. (I) Schematic overview of the multi-omics strategy used for comprehensive characterization of A. muciniphila-derived extracellular vesicles (EVs), including proteomics, untargeted metabolomics, and lipidomics. (J) Ranking of metabolites identified in A. muciniphila EVs based on mean abundance. Acetylcysteine was identified as a relatively abundant metabolite. (K) Composition of the major proteins (upper panel) and lipid species (lower panel) identified in A. muciniphila EVs by proteomic and lipidomic analyzes, respectively. (L) Representative in vivo fluorescence imaging showing the biodistribution of DiD-labeled AKK-derived EVs following oral administration. (M) Targeted metabolomic analysis of hepatic taurine levels in the Control, AKK, and AKK-EV groups. Data are presented as mean ± SEM, with individual points representing independent biological replicates ( n = 3 per group). Statistical comparisons were performed using two-sided Welch's t-tests for four prespecified comparisons (AKK vs NC and EV vs NC within each age group), with P values adjusted using the Holm method. Statistical significance was defined as *adjusted P < 0.05. (N) Immunofluorescence characterization of human liver organoids. Representative images showing the expression of ALB, AFP, ASGR1, EPCAM, HNF4A, and KI67. Nuclei were stained with DAPI (blue). (O-P) Representative immunofluorescence images and quantitative analysis of hepatic CDO1 expression in liver organoids from the control (CONN) and NAC-treated groups. Data are presented as mean ± SEM, with individual points representing independent biological replicates ( n = 3 per group). Statistical significance between the CONN and NAC groups was assessed using a two-sided Welch's t-test. ** P < 0.01. (Q) Targeted metabolomic analysis of taurine in NAC-treated human liver organoids. Data are presented as mean ± SEM, with individual points representing independent biological replicates ( n = 5 per group). Statistical significance between the CONN and NAC groups was assessed using a two-sided Welch's t-test. *** P < 0.001.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0005_C.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0005_C.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0005_C.webp",
+          "local_url": "generated/assets/PMC13850266/fig-05.webp",
+          "asset_path": "generated/assets/PMC13850266/fig-05.webp",
+          "asset_bytes": 190168,
+          "asset_sha256": "a94f2ae4d08a14474271a14886ae6d5b40b016d1459f0dbcabb9e2463be622a5",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 6.",
+          "caption": "A. muciniphila and taurine regulate aging-associated T-cell homeostasis through a metabolic–immune axis. (A) Schematic illustration of the experimental design. Male C57BL/6J mice aged 5, 15, and 20 months were treated with saline (Control), A. muciniphila (AKK), or taurine for 1 week. Peripheral blood was collected after treatment, followed by red blood cell lysis, antibody staining, and flow cytometric analysis. (B) ELISA quantification of the indicated analyte in control (CONN), AKK-treated, and taurine-treated (TAU) mice at 5, 15, and 20 months of age. Data are presented as mean ± standard error of the mean (SEM; n = 3 per group), with individual points representing independent biological replicates. Statistical comparisons were performed using two-sided Welch's t-tests for nine prespecified comparisons, including three comparisons among control groups of different ages and six treatment comparisons (AKK vs CONN and TAU vs CONN within each age group), followed by Holm adjustment for multiple comparisons. Statistical significance was defined as adjusted P < 0.05, adjusted P < 0.01, and adjusted P < 0.001. (C) Flow cytometric quantification of naïve CD4⁺ T-cell proportions in control (CONN), AKK-treated, and taurine-treated (TAU) mice at 5, 15, and 20 months of age. Data are presented as mean ± SEM ( n = 6 per group), with individual points representing independent biological replicates. Statistical comparisons were performed using two-sided Welch's t-tests for nine prespecified comparisons, including three comparisons among control groups of different ages and six treatment comparisons (AKK vs CONN and TAU vs CONN within each age group), followed by Holm adjustment for multiple comparisons. Statistical significance was defined as adjusted * P < 0.05, adjusted ** P < 0.01, and adjusted *** P < 0.001. (D) Effects of A. muciniphila (AKK), extracellular vesicles (EVs), and β -alanine ( β -Ala) treatment on the proportion of peripheral naïve CD4⁺ T cells in aged male C57BL/6J mice (20 months old). Mice were assigned to six groups: Aged, EVs, β -Ala, EVs+ β -Ala, AKK, and AKK+ β -Ala. The proportion of naïve CD4⁺ T cells among total CD4⁺ T cells was determined by flow cytometry after 7 days of intervention. Data are presented as mean ± SEM ( n = 6 biologically independent mice per group), with individual points representing individual mice. Seven prespecified pairwise comparisons were performed using two-sided Welch's t-tests, followed by Holm adjustment for multiple comparisons within the panel. Statistical significance was defined as adjusted * P < 0.05, adjusted ** P < 0.01, and adjusted *** P < 0.001. (E) Serum taurine concentrations in aged mice following AKK, EVs, and/or β -Ala treatment. Data are presented as mean ± SEM ( n = 3 per group). Statistical comparisons were performed using two-sided Welch's t-tests with Holm adjustment for seven prespecified comparisons. Statistical significance was defined as adjusted * P < 0.05, adjusted ** P < 0.01, and adjusted *** P < 0.001. (F-H) Transwell migration assays of Jurkat T cells under two experimental conditions. (G) Effects of KLF2 knockdown on taurine-associated T-cell migration. Cells were assigned to four groups: shCtrl, shCtrl+Taurine, shKLF2, and shKLF2+Taurine. (H) Effects of SIRT1 and FOXO1 inhibition on taurine-associated T-cell migration. Cells were assigned to four groups: Conn, Taurine, Taurine+EX-527 (10 μM), and Taurine+AS1842856 (0.5 μM). Data are presented as mean ± SEM ( n = 3 independent biological replicates per group), with individual points representing independent biological replicates. Statistical comparisons were performed using two-sided Welch's t-tests for prespecified pairwise comparisons, followed by Holm adjustment for multiple comparisons within each panel. Statistical significance was defined as adjusted P < 0.05, adjusted P < 0.01, and adjusted P < 0.001. (I,J) Western blot analysis of T-cell-associated signaling pathway proteins in Jurkat T cells (E6-1). Taurine treatment reduced FOXO1 acetylation levels (Ac-FOXO1), promoted FOXO1 nuclear translocation, and subsequently upregulated the expression of KLF2 and its downstream target S1PR1. These effects were markedly attenuated by EX-527 (a SIRT1 inhibitor, 10 μM) and AS1842856 (a FOXO1 inhibitor, 0.5 μM). ACTIN and Lamin B1 were used as cytoplasmic and nuclear protein loading controls, respectively. Data are presented as mean ± SEM ( n = 3 independent biological replicates per group). Statistical comparisons were performed using two-sided Welch's t-tests for five prespecified pairwise comparisons, followed by Holm adjustment for multiple comparisons. Statistical significance was defined as adjusted * P < 0.05, adjusted ** P < 0.01, and adjusted *** P < 0.001. (K,L) Western blot analysis of T-cell-associated signaling pathway proteins in primary naïve CD4⁺ T cells isolated from the spleens of young and aged male C57BL/6J mice, with or without taurine treatment (10 mM). Protein levels of SIRT1, total FOXO1, cytoplasmic FOXO1, nuclear FOXO1, KLF2, and S1PR1 were assessed. ACTIN and Lamin B1 were used as loading controls for cytoplasmic and nuclear proteins, respectively. Taurine treatment increased nuclear FOXO1, KLF2, and S1PR1 expression in aged naïve CD4⁺ T cells, indicating partial restoration of the age-associated alterations in the SIRT1–FOXO1–KLF2–S1PR1 signaling axis. Data are presented as mean ± SEM ( n = 3 independent pooled biological samples per group, each comprising naïve CD4⁺ T cells isolated from 10 mice; 30 mice per group in total). Statistical comparisons were performed using two-sided Welch's t-tests with Holm adjustment for multiple comparisons. Statistical significance was defined as adjusted * P < 0.05. (M) Proposed mechanistic model. A. muciniphila may contribute to taurine remodeling and modulation of the SIRT1–FOXO1–KLF2–S1PR1 signaling pathway, potentially supporting CD4⁺ T-cell homeostasis during aging.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0006_C.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0006_C.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13850266.1/KGMI_A_2773899_F0006_C.webp",
+          "local_url": "generated/assets/PMC13850266/fig-06.webp",
+          "asset_path": "generated/assets/PMC13850266/fig-06.webp",
+          "asset_bytes": 207932,
+          "asset_sha256": "6b96f46ff66a0ccd0f8425a91793638633f9bd52dbbba7a2f2671620ceeac3c1",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "15.3",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-10-28T06:55:09Z"
+      },
+      "journal_display": "Gut microbes（IF 15.3；JCR SCI Q1）",
+      "updated_at": "2026-12-10T15:33:09Z",
+      "article": {
+        "title_zh": "Akkermansia muciniphila通过牛磺酸相关代谢与迁移通路调节衰老相关T细胞稳态",
+        "lead": "本文整合16个亚洲人群肠道宏基因组队列（共2,230人）、小鼠全生命周期绝对定量宏基因组、微生物干预、单细胞转录组、多组学、肝脏类器官与功能实验，探讨Akkermansia muciniphila（A. muciniphila，嗜黏蛋白阿克曼菌）与衰老相关T细胞稳态的关系。研究提示A. muciniphila丰度呈年龄相关模式，其干预与老年小鼠循环naïve CD4⁺ T细胞比例升高、循环牛磺酸增加相关，并涉及FOXO1-KLF2-S1PR1相关信号。作者将这些观察整合为“微生物群—代谢物—免疫”的潜在调控关系，但多数证据为关联性或探索性，因果链仍需进一步验证。",
+        "background": "衰老伴随免疫重塑，T细胞稳态逐步失衡，但肠道共生菌在其中的作用尚不清楚。A. muciniphila是备受关注的黏液降解共生菌，既往多与代谢和屏障功能相关，其在衰老免疫中的角色缺乏跨物种、跨层次的系统证据。作者据此提出，A. muciniphila可能通过代谢物影响宿主T细胞迁移与稳态，并以牛磺酸及KLF2-S1PR1通路作为候选机制。",
+        "research_question": "本研究要回答的核心问题是：A. muciniphila丰度是否随年龄变化，其干预能否改变衰老小鼠的naïve CD4⁺ T细胞稳态，以及这一效应是否通过牛磺酸相关的FOXO1-KLF2-S1PR1信号与细胞迁移通路介导。作者同时试图在人群队列与小鼠模型之间建立跨物种的一致性证据。",
+        "study_design": "研究采用多层次的观察与干预结合设计：先整合16个亚洲人群公开粪便宏基因组队列（2,230人）并按八个年龄段分层，另取1,348名中国健康参与者做亚组回归分析；再对7个年龄点（10天及1、2、6、12、18、24月龄）雄性小鼠做绝对定量宏基因组；随后在SAMP8小鼠中开展A. muciniphila长期灌胃干预并结合单细胞转录组与多组学分析。机制层面使用肝脏类器官、Jurkat细胞、老年小鼠原代naïve CD4⁺ T细胞及β-丙氨酸干预进行功能验证。整体为关联分析与实验验证相结合的探索性设计。",
+        "methods": "人群部分：整合中国、日本、新加坡等16项公开粪便宏基因组研究共2,230人，仅保留原研究定义为健康对照者，排除严重代谢病、感染、恶性肿瘤或元数据不全者；所有数据用统一流程重处理，包括fastp质控与接头修剪、KneadData联合Bowtie2去宿主、Kraken2分类、Bracken物种丰度估计，以及基于ChocoPhlAn和UniRef数据库的HUMAnN3功能谱分析。中国亚组1,348名无抗生素使用记录的健康者按年龄分层（因无百岁老人，最高组为70–90岁），以20–35岁为参照，对A. muciniphila相对丰度做反正弦平方根变换，构建依次校正性别、BMI和研究来源的线性回归模型，并进行成人亚组与留一来源敏感性分析。小鼠部分：各年龄组雄性小鼠每组n=5，来自多个窝仔以降低母源与窝效应，断奶后分两笼饲养；新鲜粪便无菌采集后液氮速冻并−80°C保存，采用AccuMetaG®绝对定量宏基因组策略，加入已知拷贝数内标，Covaris ME220片段化至约400 bp，建库后Illumina平台2×150 bp测序，通过内标标准曲线计算基因拷贝数/g。干预实验使用雄性SAMP8小鼠，4月龄起连续灌胃A. muciniphila（ATCC BAA-835，FT培养基37°C厌氧培养72 h，PBS洗涤重悬并调整至1×10⁹ CFU/mL），分别干预2、4、6个月并设年龄匹配PBS对照。下游包括外周血单细胞RNA测序、代谢组学、肝脏类器官、Jurkat细胞与老年小鼠原代naïve CD4⁺ T细胞实验，以及β-丙氨酸处理。统计方法包括ANOVA、Kruskal–Wallis检验、PERMANOVA、双侧Mann–Whitney U检验配合Benjamini–Hochberg FDR校正（人群图1为28对比较，小鼠图2为21对比较），显著性阈值FDR<0.05。数据可得性正文未报告。",
+        "results": "人群队列显示年龄相关菌群重塑：α多样性PCA按年龄组分离（ANOVA P<2.2×10⁻¹⁶），Bray–Curtis PCoA显示组间群落组成差异显著但重叠明显（PERMANOVA R²=0.0906，P=0.0001），ACE、Chao1、Shannon、Simpson指数随年龄变化，老年组ACE与Chao1相对较低。A. muciniphila相对丰度在新生儿最低，儿童与青少年期较高，青年期明显下降，中老年波动，百岁老人最高；中国亚组线性回归中70–90岁组与丰度正相关，完全校正模型回归系数0.0468（95% CI 0.0197–0.0740，P=7.64×10⁻⁴）。小鼠绝对定量宏基因组显示年龄组样本分布差异显著（Kruskal–Wallis P=0.001），群落组成差异明显（PERMANOVA R²=0.599，P<0.001），10日龄α多样性较低、1月龄明显升高后波动。单细胞分析提示naïve CD4⁺ T细胞及KLF2-S1PR1相关转录程序改变，独立流式验证显示A. muciniphila干预后老年小鼠循环naïve CD4⁺ T细胞比例升高。代谢组学显示干预后循环牛磺酸增加，其细胞外囊泡（EVs）与N-乙酰半胱氨酸（NAC）相关，NAC处理提高肝脏类器官CDO1蛋白丰度与胞内牛磺酸水平。Jurkat细胞中牛磺酸降低FOXO1乙酰化、促进其核内积聚并增强KLF2-S1PR1相关信号，还增强S1P定向迁移，该效应可被KLF2敲低或SIRT1/FOXO1抑制减弱；老年小鼠原代naïve CD4⁺ T细胞支持FOXO1核定位与KLF2-S1PR1信号变化。β-丙氨酸处理降低老年小鼠循环牛磺酸，并减弱A. muciniphila与EV干预相关的naïve CD4⁺ T细胞比例升高。",
+        "limitations": "首先，人群部分为公开数据二次整合，尽管统一流程重处理，样本制备与测序平台差异仍无法完全消除，且中国亚组缺少百岁老人，年龄分层被迫调整。其次，A. muciniphila丰度与年龄的关联为横断面观察，不能推断因果，回归系数效应量较小。第三，单细胞分析基于混合样本，作者自称探索性，细胞比例变化需独立流式验证，而流式结果正文仅作定性描述，具体数值正文未报告。第四，机制证据主要来自Jurkat细胞、类器官与药理学抑制，牛磺酸—FOXO1—KLF2—S1PR1链条多为相关性或体外实验支持，体内因果性仍有限。第五，β-丙氨酸为间接耗竭牛磺酸的手段，其特异性及对微生物群的其他影响未在材料中说明。",
+        "takeaways": "本研究提供了跨物种证据，提示A. muciniphila丰度随年龄呈非线性变化，并在部分老年人群中相对升高。干预实验与多组学分析将A. muciniphila与循环牛磺酸升高、naïve CD4⁺ T细胞比例增加及FOXO1-KLF2-S1PR1相关信号联系起来。作者据此提出“微生物群—代谢物—免疫”调控关系，但该模型目前属于假说生成层面，因果方向、关键代谢物来源及人体可转化性仍需干预性研究验证。",
+        "figure_notes": [
+          {
+            "label": "Figure 1",
+            "caption_zh": "图1展示亚洲人群全生命周期肠道菌群重塑及Akkermansia muciniphila相对丰度随年龄的变化，包括地理分布、α多样性PCA、Bray–Curtis PCoA、多样性指数、优势菌堆叠图、年龄富集物种、生态位宽度及A. muciniphila丰度。",
+            "what_question": "该图要回答：亚洲人群肠道菌群结构是否随年龄改变，以及A. muciniphila相对丰度在八个年龄段间如何分布。",
+            "how_to_read": "先看A了解样本地理来源，再按B、C判断整体群落结构是否按年龄分离，随后用D、E、F、G、H理解多样性与物种组成变化，最后聚焦I中A. muciniphila的年龄分布及FDR校正后的组间差异。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "展示纳入的粪便宏基因组样本地理分布。",
+                "comparison": "覆盖中国、日本、新加坡等亚洲地区。",
+                "result": "样本来自多个亚洲地区。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "基于α多样性指标的PCA。",
+                "comparison": "八个年龄组间比较。",
+                "result": "年龄组间明显分离。",
+                "statistics": "ANOVA，P<2.2×10⁻¹⁶。"
+              },
+              {
+                "panel": "C",
+                "experiment": "基于Bray–Curtis距离的PCoA。",
+                "comparison": "八个年龄组间群落组成比较。",
+                "result": "组间组成差异显著但存在明显重叠。",
+                "statistics": "PERMANOVA，R²=0.0906，P=0.0001。"
+              },
+              {
+                "panel": "D",
+                "experiment": "比较ACE、Chao1、Shannon、Simpson指数。",
+                "comparison": "八个年龄组间比较。",
+                "result": "多样性随年龄动态变化，老年组ACE与Chao1相对较低。",
+                "statistics": "正文未报告具体检验统计量。"
+              },
+              {
+                "panel": "E",
+                "experiment": "优势菌相对丰度堆叠图。",
+                "comparison": "八个年龄组间比较。",
+                "result": "优势菌组成随年龄呈现差异。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "F",
+                "experiment": "LEfSe鉴定年龄阶段富集物种。",
+                "comparison": "早期生命阶段与中老年至长寿阶段对比。",
+                "result": "不同生命阶段具有特征性富集物种。",
+                "statistics": "Kruskal–Wallis检验P<0.05，LDA评分>3。"
+              },
+              {
+                "panel": "G",
+                "experiment": "按Levin生态位宽度排序前10物种。",
+                "comparison": "物种间生态位宽度比较。",
+                "result": "部分物种生态位更宽。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "H",
+                "experiment": "物种生态位宽度分布密度图。",
+                "comparison": "整体物种间比较。",
+                "result": "展示菌群整体生态稳定性与多样性特征。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "I",
+                "experiment": "比较八个年龄段A. muciniphila相对丰度。",
+                "comparison": "新生儿至百岁老人共八个年龄组，28对比较。",
+                "result": "新生儿最低，儿童青少年较高，青年期下降，中老年波动，百岁老人最高。",
+                "statistics": "双侧Mann–Whitney U检验，BH-FDR校正，*FDR<0.05、FDR<0.01、*FDR<0.001。"
+              }
+            ],
+            "interpretation": "该图支持年龄相关菌群重塑及A. muciniphila丰度的非线性年龄模式，并提示部分老年人群丰度较高。",
+            "evidence": "α多样性与群落组成均显示年龄组差异，A. muciniphila丰度在百岁老人最高且与多组存在显著差异。",
+            "boundary": "为横断面关联分析，群落组成年龄解释度约9.06%，组间重叠明显，不能推断因果或方向性。"
+          },
+          {
+            "label": "Figure 2",
+            "caption_zh": "图2在小鼠七个年龄点验证年龄相关肠道菌群变化，包括α多样性PCA、PLS-DA、Bray–Curtis PCoA、优势菌堆叠图、多样性指数、年龄相关菌群分布、共现网络及A. muciniphila相对丰度。",
+            "what_question": "该图要回答：小鼠肠道菌群是否随年龄重塑，以及A. muciniphila丰度在小鼠全生命周期中呈何种模式。",
+            "how_to_read": "先看A、B、C判断样本整体分布与群落组成是否随年龄变化，再看D、E、F理解组成与多样性动态，G看菌群互作网络，最后H聚焦A. muciniphila丰度。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "基于α多样性指标的PCA。",
+                "comparison": "七个年龄组间比较。",
+                "result": "年龄组间样本分布差异显著但部分重叠。",
+                "statistics": "Kruskal–Wallis检验，P=0.001。"
+              },
+              {
+                "panel": "B",
+                "experiment": "基于物种相对丰度的PLS-DA。",
+                "comparison": "七个年龄组间比较。",
+                "result": "呈现分离趋势但仍存在重叠。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "基于Bray–Curtis距离的PCoA。",
+                "comparison": "七个年龄组间群落组成比较。",
+                "result": "组间群落组成差异显著。",
+                "statistics": "PERMANOVA，R²=0.599，P<0.001。"
+              },
+              {
+                "panel": "D",
+                "experiment": "优势菌相对丰度堆叠图。",
+                "comparison": "七个年龄阶段间比较。",
+                "result": "菌群组成随衰老系统性重塑。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "比较ACE、Chao1、Shannon、Simpson指数。",
+                "comparison": "七个年龄阶段间比较。",
+                "result": "10日龄多样性较低，1月龄明显升高，之后波动。",
+                "statistics": "正文未报告具体检验统计量。"
+              },
+              {
+                "panel": "F",
+                "experiment": "展示年龄相关代表性菌群分布。",
+                "comparison": "七个年龄阶段间比较。",
+                "result": "特定菌群呈年龄相关富集模式。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "G",
+                "experiment": "肠道菌群共现网络分析。",
+                "comparison": "衰老过程中网络动态比较。",
+                "result": "展示菌群互作模式随衰老重塑。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "H",
+                "experiment": "比较七个年龄点A. muciniphila相对丰度。",
+                "comparison": "10天及1、2、6、12、18、24月龄，21对比较。",
+                "result": "A. muciniphila丰度呈年龄相关变化。",
+                "statistics": "双侧Mann–Whitney U检验，BH-FDR校正，每组n=5，*FDR<0.05、FDR<0.01、*FDR<0.001。"
+              }
+            ],
+            "interpretation": "该图在小鼠中验证了年龄相关菌群重塑，并提示A. muciniphila丰度随年龄呈非线性变化。",
+            "evidence": "群落组成年龄解释度较高（R²=0.599），α多样性与菌群组成均显示年龄相关差异。",
+            "boundary": "每组样本量较小（n=5），为横断面设计，不能反映个体纵向轨迹或因果效应。"
+          },
+          {
+            "label": "Figure 3",
+            "caption_zh": "图3展示A. muciniphila干预策略及外周血单细胞转录组概览，包括UMAP细胞分群、标志基因点图、免疫衰老评分、差异基因功能富集及转录重编程热图。",
+            "what_question": "该图要回答：A. muciniphila长期干预如何改变衰老小鼠外周免疫细胞组成与转录状态。",
+            "how_to_read": "先看A了解干预时间线与对照设置，再看B、C确认细胞分群与注释可靠性，随后D评估免疫衰老评分，E、F理解差异基因功能与转录重编程方向。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "展示A. muciniphila干预策略示意。",
+                "comparison": "4月龄起连续灌胃2、4、6个月，与4M、6M、8M、10M PBS对照比较。",
+                "result": "建立跨衰老阶段的干预与对照框架。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "外周血单细胞转录组UMAP可视化。",
+                "comparison": "不同免疫细胞群间比较。",
+                "result": "区分naïve T细胞、记忆CD4⁺/CD8⁺ T细胞、NK细胞、B细胞、粒细胞、经典单核细胞、髓系DC及肥大细胞等群体。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "经典标志基因表达点图。",
+                "comparison": "各细胞群间比较。",
+                "result": "标志基因表达支持细胞类型注释准确性。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "基于八个免疫衰老相关Hallmark基因集的UCell评分。",
+                "comparison": "各免疫细胞群间比较。",
+                "result": "展示免疫衰老相关炎症与应激转录特征的分布。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "差异表达基因功能富集分析。",
+                "comparison": "干预与对照间比较。",
+                "result": "富集于T细胞活化、淋巴细胞分化、氧化磷酸化、细胞迁移与能量代谢等通路。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "F",
+                "experiment": "单细胞转录组热图展示转录重编程。",
+                "comparison": "干预与对照间比较。",
+                "result": "干预降低炎症与应激相关基因表达，增强免疫稳态与代谢维持相关基因表达。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图提示A. muciniphila干预与外周免疫细胞转录状态改变相关，涉及免疫活化、代谢与迁移通路。",
+            "evidence": "细胞分群与标志基因注释可靠，功能富集与热图方向一致地指向炎症/应激下调及稳态/代谢基因上调。",
+            "boundary": "单细胞分析基于混合样本，作者定位为探索性，细胞比例变化需独立验证，具体统计量正文未报告。"
+          },
+          {
+            "label": "Figure 4",
+            "caption_zh": "图4聚焦T细胞富集群体的单细胞转录组重塑，包括T细胞再聚类注释、差异基因表达模式与GO富集模块，以及A. muciniphila干预相关的KLF2–S1PR1转录变化。",
+            "what_question": "该图要回答：衰老及A. muciniphila干预下CD4⁺ T细胞群体发生何种转录重塑，是否涉及KLF2–S1PR1相关程序。",
+            "how_to_read": "先看A确认T细胞富集群体的再聚类与六类注释，再看B中C1–C6表达模块及GO富集理解各群体差异基因功能，最后结合正文关注KLF2–S1PR1相关转录变化。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "提取T细胞富集群体再聚类并UMAP可视化。",
+                "comparison": "六个注释细胞群间比较。",
+                "result": "注释出CD4⁺ T细胞、CD8⁺ T细胞、调节性T细胞、细胞毒性T细胞、NK样淋巴细胞与髓系细胞。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "各群体前五个标志基因表达模式聚类与GO富集。",
+                "comparison": "六个表达模块C1–C6间比较。",
+                "result": "展示各T细胞群体差异基因的表达模式与功能富集。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图提示A. muciniphila干预与T细胞群体转录重塑相关，并涉及KLF2–S1PR1相关程序。",
+            "evidence": "再聚类注释明确了T细胞亚群构成，差异基因模块与GO富集提供功能线索。",
+            "boundary": "图注信息有限，KLF2–S1PR1变化的具体统计量与效应大小正文未报告，属探索性发现。"
+          },
+          {
+            "label": "Figure 5",
+            "caption_zh": "图5围绕A. muciniphila干预相关的代谢与信号机制，展示循环牛磺酸变化、EV相关NAC、肝脏类器官CDO1与胞内牛磺酸、Jurkat细胞中FOXO1乙酰化与核定位、KLF2-S1PR1信号及S1P定向迁移等结果。",
+            "what_question": "该图要回答：A. muciniphila干预是否通过牛磺酸及FOXO1-KLF2-S1PR1轴影响T细胞迁移相关信号。",
+            "how_to_read": "先看代谢组学部分确认循环牛磺酸升高及EV与NAC的关联，再看肝脏类器官中NAC对CDO1蛋白与胞内牛磺酸的影响，随后在Jurkat细胞中按FOXO1乙酰化—核定位—KLF2-S1PR1信号—S1P迁移的顺序阅读，并结合KLF2敲低与SIRT1/FOXO1抑制判断通路依赖性。",
+            "panel_reading": [
+              {
+                "panel": "代谢组学与EV相关结果",
+                "experiment": "A. muciniphila干预后检测循环代谢物，并分析其EVs与NAC的关联。",
+                "comparison": "干预组与对照组比较。",
+                "result": "循环牛磺酸升高，EVs与NAC相关。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "肝脏类器官结果",
+                "experiment": "NAC处理肝脏类器官，检测CDO1蛋白丰度与胞内牛磺酸水平。",
+                "comparison": "NAC处理与未处理比较。",
+                "result": "NAC提高CDO1蛋白丰度与胞内牛磺酸水平。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "Jurkat细胞信号结果",
+                "experiment": "牛磺酸处理Jurkat细胞，检测FOXO1乙酰化、核内积聚、KLF2-S1PR1信号与S1P定向迁移，并行KLF2敲低及SIRT1/FOXO1抑制。",
+                "comparison": "牛磺酸处理与对照及抑制条件比较。",
+                "result": "牛磺酸降低FOXO1乙酰化、促进核内积聚、增强KLF2-S1PR1信号与S1P迁移，效应可被KLF2敲低或SIRT1/FOXO1抑制减弱。",
+                "statistics": "正文未报告具体统计量。"
+              }
+            ],
+            "interpretation": "该图将A. muciniphila干预与循环牛磺酸升高及FOXO1-KLF2-S1PR1依赖的迁移信号联系起来，提示EV相关代谢物可能参与宿主牛磺酸调节。",
+            "evidence": "代谢组学、类器官与Jurkat细胞功能实验在方向上相互支持，抑制与敲低实验提示通路依赖性。",
+            "boundary": "机制证据主要来自体外细胞与类器官，EV与NAC的关联为提示性，体内因果性与具体效应量正文未报告。"
+          },
+          {
+            "label": "Figure 6",
+            "caption_zh": "图6展示老年小鼠原代naïve CD4⁺ T细胞中牛磺酸相关的FOXO1核定位与KLF2-S1PR1信号变化，以及β-丙氨酸处理降低循环牛磺酸并减弱A. muciniphila与EV干预相关的naïve CD4⁺ T细胞比例升高。",
+            "what_question": "该图要回答：牛磺酸在体内是否介导A. muciniphila与EV干预对老年小鼠naïve CD4⁺ T细胞稳态的影响。",
+            "how_to_read": "先看老年小鼠原代naïve CD4⁺ T细胞中FOXO1核定位与KLF2-S1PR1信号的变化，确认体外机制的体内细胞对应；再看β-丙氨酸处理组循环牛磺酸水平与naïve CD4⁺ T细胞比例，比较单独A. muciniphila或EV干预与联合β-丙氨酸的差异，从而判断牛磺酸耗竭是否削弱干预效应。",
+            "panel_reading": [
+              {
+                "panel": "老年小鼠原代naïve CD4⁺ T细胞结果",
+                "experiment": "检测牛磺酸相关的FOXO1核定位与KLF2-S1PR1信号。",
+                "comparison": "处理与对照条件比较。",
+                "result": "支持牛磺酸相关FOXO1核定位与KLF2-S1PR1信号变化。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "β-丙氨酸体内干预结果",
+                "experiment": "老年小鼠β-丙氨酸处理，检测循环牛磺酸与naïve CD4⁺ T细胞比例。",
+                "comparison": "A. muciniphila或EV干预与联合β-丙氨酸比较。",
+                "result": "β-丙氨酸降低循环牛磺酸，并减弱干预相关的naïve CD4⁺ T细胞比例升高。",
+                "statistics": "正文未报告具体统计量。"
+              }
+            ],
+            "interpretation": "该图提示牛磺酸可能是A. muciniphila与EV干预影响老年小鼠naïve CD4⁺ T细胞比例的介导因素。",
+            "evidence": "原代naïve CD4⁺ T细胞信号变化与β-丙氨酸耗竭实验在方向上一致，支持牛磺酸的介导作用。",
+            "boundary": "β-丙氨酸为间接耗竭手段，特异性有限，具体细胞比例与统计量正文未报告，因果链仍需更直接验证。"
           }
         ]
       },
