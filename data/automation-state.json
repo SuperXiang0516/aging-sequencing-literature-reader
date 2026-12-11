@@ -4969,23 +4969,32 @@
       "status": "matched",
       "source": "EasyScholar",
       "retrieved_at": "2026-12-10T15:27:28Z"
+    },
+    "international wound journal": {
+      "impact_factor": "2.1",
+      "jcr": "SCI Q2",
+      "jcr_quartile": "Q2",
+      "jcr_q1": false,
+      "status": "matched",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-11T16:32:36Z"
     }
   },
-  "updated_at": "2026-12-10T15:35:00Z",
+  "updated_at": "2026-12-11T16:32:36Z",
   "last_run": {
-    "status": "success",
-    "selected": 2,
-    "published": 1,
-    "candidates": 2,
-    "raw_candidates": 72,
-    "score_rejected": 3,
-    "scope_rejected": 66,
-    "recovery_used": true,
-    "q1_rejected": 4,
+    "status": "fallback_ncbi",
+    "selected": 0,
+    "published": 0,
+    "candidates": 0,
+    "raw_candidates": 40,
+    "score_rejected": 0,
+    "scope_rejected": 39,
+    "recovery_used": false,
+    "q1_rejected": 1,
     "skipped_without_pmcid": 0,
-    "search_error": "",
+    "search_error": "Europe PMC: The read operation timed out",
     "preserved_articles": 11,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-10T15:35:00Z"
+    "finished_at": "2026-12-11T16:32:36Z"
   }
 }
