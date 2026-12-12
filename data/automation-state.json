@@ -4180,6 +4180,1759 @@
       "publishable": true,
       "gate_reasons": [],
       "status": "published"
+    },
+    "doi:10.1111/pce.70968": {
+      "id": "doi:10.1111/pce.70968",
+      "title": "Inflorescence Photosynthesis Determines Resource Allocation, Seed Production and Senescence in an Agricultural Weed.",
+      "authors": [
+        "Soualiou S",
+        "Cornejo LG",
+        "Ikoyi I",
+        "Henriques R",
+        "Wingler A"
+      ],
+      "journal": "Plant, cell & environment",
+      "year": "2027",
+      "doi": "10.1111/pce.70968",
+      "pmcid": "PMC13855107",
+      "pmid": "42870711",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1111/pce.70968",
+        "https://europepmc.org/articles/PMC13855107",
+        "https://europepmc.org/articles/PMC13855107?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 17,
+      "relevance_evidence": [
+        "aging: senescence, lifespan",
+        "sequencing: rna sequencing",
+        "multiomics: transcriptom"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1",
+          "caption": "Photosynthetic gas exchange parameters of Avena fatua flag leaves and panicles. Gas exchange measurements were performed at a PPFD of 1000 μmol m −2 s −1. A, net CO 2 assimilation rate (A); gs, stomatal conductance (B); PWUE, photosynthetic water use efficiency (photosynthesis/transpiration) (C). Data are means ± SE of seven plants ( n = 7). ****indicates significant differences at p < 0.0001 (Student's unpaired two‐tailed t ‐test), while ns indicates no significant differences.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g001.webp",
+          "local_url": "generated/assets/PMC13855107/fig-01.webp",
+          "asset_path": "generated/assets/PMC13855107/fig-01.webp",
+          "asset_bytes": 21240,
+          "asset_sha256": "074f637bbd3275594fb99657d0c28c3f2b9a2a56225158a28c5a62fa64007553",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2",
+          "caption": "PCA biplot showing the clustering of gene transcripts. Symbols of the same colour represent the same organ, with replicates from three independent experiments. [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g002.webp",
+          "local_url": "generated/assets/PMC13855107/fig-02.webp",
+          "asset_path": "generated/assets/PMC13855107/fig-02.webp",
+          "asset_bytes": 19156,
+          "asset_sha256": "1a12cd242d881c07f4278beed3b3f0e4b61a49d0d754a87721fcec90404550e1",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3",
+          "caption": "Expression of differentially expressed genes for photosynthetic proteins in different organs compared to the flag leaf. See Table S3 for statistics. Heatmap and hierarchical clustering of differentially expressed genes (A). Colours indicate log 2 of fold change values, with up‐regulated genes in red and down‐regulated genes in blue. Rubisco small subunit ( RBCS1; TRINITY_DN1048_c0_g1_i7), (B); NADH dehydrogenase subunit K/NADH‐plastoquinone oxidoreductase subunit K (TRINITY_DN13593_c2_g1_i1), (C); Photosystem II CP47 reaction centre protein (TRINITY_DN22937_c0_g1_i6), (D); Chlorophyll a‐b binding protein (TRINITY_DN1704_c1_g1_i4), (E); Chlorophyll a‐b binding protein (TRINITY_DN14089_c0_g1_i4), (F); Chlorophyll a‐b binding protein (TRINITY_DN112951_c0_g1_i1), (G). Data are log 2 of fold change values relative to the flag leaf. Asterisks indicate significant differential expression (*FDR < 0.05; **FDR < 0.01; ***FDR < 0.001; ****FDR < 0.0001) based on data from three independent experiments. [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g006.webp",
+          "local_url": "generated/assets/PMC13855107/fig-03.webp",
+          "asset_path": "generated/assets/PMC13855107/fig-03.webp",
+          "asset_bytes": 116728,
+          "asset_sha256": "11c9489d727ea440eed2a642a8d9f4a91c245b0632db22ac544990a07234d176",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4",
+          "caption": "Effect of source‐sink manipulation on the photosynthetic performance of the flag leaf of Avena fatua, monitored over 2 weeks: one week after treatment (upper panels) and 2 weeks after treatment (lower panels). A, net photosynthetic rate measured at a PPFD of 1000 μmol m −2 s −1 (A,D); gs, stomatal conductance (B,E); Ci, intercellular CO 2 concentration (C,F). Data are means ± SE of four independent plants ( n = 4). Different letters indicate statistically significant differences among the treatments (one‐way ANOVA, Tukey's test, p < 0.05 and ns, not significant). [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g004.webp",
+          "local_url": "generated/assets/PMC13855107/fig-04.webp",
+          "asset_path": "generated/assets/PMC13855107/fig-04.webp",
+          "asset_bytes": 25250,
+          "asset_sha256": "e1c3d52ac774145da45c5748ed8bc2137f2963434558d60783a399e3cdc240b9",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 5",
+          "caption": "Effect of source‐sink manipulation on senescence and dry matter accumulation in Avena fatua plants. Two weeks after imposing the treatment, plant stems were counted to determine the senescence rate, and at maturity, dry weight of the same stems was determined. Number of stems (A); dry weight of internodes (B). Data are means ± SE of four independent plants ( n = 4). Different letters indicate statistically significant differences among the treatments (one‐way ANOVA, Tukey's test, p < 0.05 and ns, not significant). [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g005.webp",
+          "local_url": "generated/assets/PMC13855107/fig-05.webp",
+          "asset_path": "generated/assets/PMC13855107/fig-05.webp",
+          "asset_bytes": 18570,
+          "asset_sha256": "a6594343d18d65351d1042a198a8498dbc5826d1ee768fe3b5ef2dfbb3d9376e",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 6",
+          "caption": "Effect of source‐sink manipulation on seed yield, and yield components and composition of Avena fatua. Plants were defoliated, inflorescences shaded, or awns removed (see Figure S1B ). At maturity, seeds were harvested from at least four tillers per plant in each treatment to determine yield, related components and composition. Seed number per panicle (A); Seed weight per panicle (B); 100 seed weight (C); contribution to seed weight per panicle (D); seed starch content (E); seed protein content (F). The estimated contribution in percentage (%) of each source‐sink manipulation treatment relative to control was calculated using the average values. Data are means ± SE of four independent plants ( n = 4), except for seed starch and protein content, which were determined from three independent plants (n = 3). Different letters indicate statistically significant differences among the treatments (one‐way ANOVA, Tukey's test, p < 0.05 and ns, not significant). [Color figure can be viewed at wileyonlinelibrary.com ]",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13855107.1/PCE-50-673-g003.webp",
+          "local_url": "generated/assets/PMC13855107/fig-06.webp",
+          "asset_path": "generated/assets/PMC13855107/fig-06.webp",
+          "asset_bytes": 44106,
+          "asset_sha256": "3db3caa744fb7c9d971e81356cbcfa3cc17fa7828eabe6798642a6a3614be2f0",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "6.9",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-12T15:39:58Z"
+      },
+      "journal_display": "Plant, cell & environment（IF 6.9；JCR SCI Q1）",
+      "updated_at": "2026-12-12T15:40:36Z",
+      "article": {
+        "title_zh": "花序光合决定资源分配、种子生产与衰老：农业杂草野燕麦的源库研究",
+        "lead": "野燕麦（Avena fatua）如何在高营养生长与高繁殖输出之间避免权衡？本研究把花序本身当作一个光合源来检验：花序具有可观的光合速率与光系统II活性，其器官转录组与叶片、茎明显不同；遮阴花序只缩小种子、不减少种子数，而去芒与遮阴又反过来提高叶片光合、延缓茎衰老并降低种子蛋白含量。",
+        "background": "农业杂草通常同时具备快速营养生长和高繁殖输出，这两者在资源有限时理论上存在权衡。叶片是经典的光合源，但禾本科植物的穗部（花序）包含芒、内外稃、颖片等结构，可能自身进行光合作用并为籽粒灌浆提供同化物。若花序光合确实贡献于种子形成，那么花序与叶片之间可能存在源库反馈：削弱花序这一库/源会改变叶片光合寿命与衰老进程。作者以常见野燕麦为材料，系统比较花序与旗叶的光合功能、花序各器官的转录组，并通过去叶、遮阴花序和去芒三类源库操作检验花序光合对种子产量与叶片衰老的贡献。",
+        "research_question": "本研究要回答三个问题：第一，野燕麦花序（及其芒、内外稃、颖片等器官）是否具有实质性的光合能力，其光合蛋白与基因表达是否支持这一点；第二，花序光合对种子数量、种子大小与种子成分的贡献有多大；第三，削弱花序光合或去除花序结构是否通过源库反馈影响旗叶光合、茎衰老与氮素向种子的再 mobilization。",
+        "study_design": "研究采用温室盆栽的野燕麦，先比较旗叶与花序的气体交换、叶绿素荧光、色素与糖含量，并对花序各器官、叶片和茎进行mRNA测序与差异表达分析，再用RT-qPCR和Rubisco蛋白免疫印迹进行验证。随后在开花后3–5天对半数分蘖实施去叶、套铝箔遮阴花序和去芒三种源库处理，在灌浆早期与中期测定旗叶气体交换，在成熟期统计茎衰老、节间干重、每穗种子数、每穗种子重、百粒重及种子淀粉与蛋白含量。",
+        "methods": "植物材料为2020年采自爱尔兰科克郡（北纬51.880、西经−8.282）的野燕麦种群，2021年扩繁后用于实验。种子经商业漂白剂浸泡30分钟消毒并冲洗，播于半强度Murashige-Skoog（MS）琼脂（1% w/v）培养基，4°C暗处层积1周，再于25°C、16小时光照/每天、光强160 µmol m−2 s−1条件下萌发；根长约2 cm时移入小盆，第一叶完全展开后移入4 L大盆（每盆一株），置于爱尔兰科克受控温室，温度20–27°C、相对湿度约75%、补光16小时/天，每周浇水两次并按常规农艺防治病虫害。开花期（约播后3个月）于10:00–12:00解剖小穗，分离颖片、外稃、内稃和芒，同时采集茎与旗叶；用于基因表达的材料立即存入RNAlater，至少10株计为一个生物学重复，样本来自2023年三个不同日期的独立实验（8月2日、9月10日、11月15日）；用于叶绿素、碳水化合物和蛋白分析的材料投入液氮。源库处理在同期开花、花后3–5天的50%分蘖上进行：去叶为去除茎上全部叶片，遮阴为用带孔铝箔包裹每个圆锥花序以防乙烯和水汽积累，去芒为剪除每个圆锥花序的全部芒，对照植株保持完整；生理成熟（约花后35–40天）时记录每穗种子数、每穗种子重、百粒重及第一主茎节间干重，并按（对照每穗种子重−处理每穗种子重）×100/对照每穗种子重计算各器官对每穗种子重的贡献百分比。光合测定在开花期用LCpro T便携式光合系统（ADC BioScientific，英国）进行，花序测量时确保叶室测量面积被花序完全覆盖，叶片与花序均以单位面积表示；源库处理植株在处理后1周（灌浆早期）和2周（灌浆中期）测定旗叶。测定在LED叶室中光照约10分钟后于上午进行，光合光子通量密度（PPFD）1000 µmol m−2 s−1、CO2浓度450 ppm、温度25°C、相对湿度约60%，记录净光合速率（A）、气孔导度（gs）和胞间CO2浓度（Ci）。叶绿素a荧光在光合测定后按Wingler等（2004）方法进行：旗叶暗适应至少15分钟后用脉冲调制荧光仪（FMS-2，Hansatech，英国）在叶片中部测定光系统II最大光化学效率（Fv/Fm）；叶绿素荧光图像用脉冲调制成像荧光仪（FluorCam 700MF，Photon Systems Instruments，捷克）拍摄，叶片与花序离体后保湿于培养皿暗适应15分钟后测Fv/Fm。叶绿素含量按Lichtenthaler（1987）方法用100%丙酮提取、分光光度计（Ultrospec 7000 Biochrom，英国）测定A645与A662并按公式计算。碳水化合物按Stitt和Quick（1989）酶法测定：约50 mg粉末用80%（v/v）乙醇80°C提取两次，合并上清干燥后溶于去离子水，用BIO-TEK ELX 808 IU酶标仪在340 nm测定NAD还原为NADH的吸光度变化，依次加入葡萄糖-6-磷酸脱氢酶与己糖激酶（葡萄糖）、磷酸葡萄糖异构酶（果糖）和转化酶（蔗糖）；沉淀用0.5 M NaOH溶解、0.5 M HCl中和，加0.2 M乙酸钠（pH 5.2）与1单位淀粉葡糖苷酶37°C过夜、100°C 2分钟灭活后测葡萄糖以代表淀粉。蛋白提取与免疫印迹使用约50 mg冻存叶片、花序器官和种子样本，具体提取缓冲液与后续步骤在正文提供的Methods中未完整报告。",
+        "results": "气体交换显示花序具有实质性光合：圆锥花序净CO2同化速率A为6.54 µmol m−2 s−1、气孔导度gs为0.13 mol m−2 s−1，而旗叶分别为15.09 µmol m−2 s−1和0.27 mol m−2 s−1，按面积计叶片显著更高（p<0.0001，n=7，Student非配对双尾t检验），但两者光合水分利用效率（PWUE）无显著差异。旗叶的叶绿素a、总叶绿素和叶绿素a/b比显著高于圆锥花序，叶绿素b无显著差异，Fv/Fm在旗叶与圆锥花序间相当，荧光成像也显示二者Fv/Fm相近但单个小花间存在变异；此外圆锥花序中葡萄糖、果糖和蔗糖含量显著高于旗叶，这些糖可能来自局部合成和/或其它器官转运。转录组方面，主成分分析（PCA）中PC1解释43%的变异，各器官分离良好：内稃与外稃转录组彼此接近且与叶片差异最大，芒介于外稃与颖片之间，颖片与茎有少量重叠，颖片和茎虽最接近叶片但仍与叶片明显分开，三个独立实验重复性良好。共鉴定10983个差异转录本（FDR<0.05）；与叶片比较时1717个转录本为所有花序器官与叶片共享，与茎比较时1858个为花序器官与茎共享；各器官特有转录本从叶片的514个到内稃的1083个（对叶片比较），对茎比较则为茎564个到内稃1052个。与旗叶比较的差异表达中，芒、内稃、外稃、颖片和茎分别有28、42、37、9和9个基因上调，29、41、37、10和11个基因下调；下调基因在三次重复中一致低于叶片，上调则一致性较差。25个光合相关基因在至少一个器官中相对旗叶上调或下调，其中茎与颖片、内稃与芒的表达模式最相似；颖片上调基因最多（7个），内稃和外稃下调基因最多（分别为10和9个），芒中3个上调、3个下调。Rubisco小亚基基因RBCS1在茎、芒、内稃和颖片中相对旗叶上调（FDR<0.05），NADH脱氢酶/质体醌氧化还原酶亚基K基因在芒和颖片上上调，光系统II CP47反应中心蛋白基因在内稃和外稃中下调，叶绿素a-b结合蛋白基因则有的上调（茎、芒、内稃、颖片）、有的下调（芒、内稃）或器官间差异表达（茎上调、内稃下调）。各花器官相对旗叶上调最强的十个基因不含光合基因，但包含氧化还原调控基因，如L-抗坏血酸氧化酶基因在外稃（log2FC=11.6，FDR=9.2×10−22）和颖片（log2FC=11.6，FDR=2.7×10−21）中为上调最强基因，在芒（log2FC=9.8，FDR=3.7×10−15）和内稃（log2FC=9.7，FDR=4.4×10−15）中也显著上调。RT-qPCR验证了RNA-seq结果：SUPPRESSOR OF QUENCHING 1（SOQ1）和RBCS1在颖片和茎中表达最高，苯丙氨酸解氨酶样基因（PAL）在内稃中最高且在其它非叶器官中相对旗叶上调，而Rubisco活化酶B（RCA-B）在旗叶中高于花序器官。Rubisco大亚基（RbcL）蛋白在旗叶和第二叶中高于较老的第三叶，叶绿素含量从第一叶到第三叶下降提示开花期第三叶已部分衰老；茎和所有花序器官也含相当水平RbcL，但一般低于第一、二叶，其中内稃和颖片的差异有统计学意义，其它器官不显著；叶片免疫印迹中存在低于50 kDa的未鉴定条带，而芒和内稃中基本缺失。源库处理1周后，遮阴花序和去芒植株旗叶的A与gs显著高于对照，Ci在各处理间无显著差异；处理2周后整体光合下降提示衰老，但遮阴花序植株光合仍高于对照，遮阴和去芒植株维持较高gs。茎衰老在处理后延迟，与旗叶光合下降延迟一致：各处理总茎数相同，但衰老茎数显著减少，去叶和遮阴花序尤为明显，绿茎数相应增加；尽管衰老差异显著，最终节间干重无差异。种子方面，遮阴花序降低种子大小但不减少种子数，遮阴花序和去芒还导致种子蛋白含量降低；具体数值与各处理对每穗种子重贡献百分比见Figure 6，正文未在文字中报告。",
+        "limitations": "研究在温室盆栽条件下完成，样本量较小（气体交换n=7，源库处理n=4，种子成分n=3），且仅涉及一个来自爱尔兰科克的野燕麦种群，结论外推到田间或其它种群需谨慎。转录组分析基于三个日期的独立实验，但上调基因在重复间一致性较差，光合基因在非叶器官中并未呈现一致升高或降低，说明转录本层面证据只能支持器官特异的同工型使用而非整体光合能力增强。Rubisco蛋白定量为免疫印迹半定量，部分器官差异未达统计显著；蛋白提取缓冲液等Methods细节在提供的正文中不完整。源库处理同时改变了库强与可能的信号，遮阴与去芒的效果不能完全归因于光合本身，且贡献百分比基于平均值计算，未报告相应的统计不确定性。",
+        "takeaways": "野燕麦圆锥花序具有6.54 µmol m−2 s−1的净光合速率和0.83量级的Fv/Fm，含Rubisco蛋白并表达RBCS1等光合基因，说明花序是具备光合能力的源。花序各器官转录组与叶片、茎明显分离，光合相关基因呈器官特异的同工型表达而非整体上调。遮阴花序缩小种子但不减少种子数，遮阴与去芒提高旗叶光合、延缓茎衰老并降低种子蛋白，提示花序光合既支持种子发育，又通过源库反馈缩短叶片光合寿命并促进衰老依赖的氮再动员。",
+        "figure_notes": [
+          {
+            "label": "Figure 1",
+            "caption_zh": "野燕麦旗叶与圆锥花序的气体交换参数：在PPFD 1000 µmol m−2 s−1下测定净CO2同化速率A（A）、气孔导度gs（B）和光合水分利用效率PWUE（C）；数据为7株均值±标准误，****表示p<0.0001（Student非配对双尾t检验），ns表示无显著差异。",
+            "what_question": "花序是否像叶片一样具有实质性的光合气体交换能力，其与旗叶在碳同化、气孔导度和水分利用效率上有何差异？",
+            "how_to_read": "先看A与B比较旗叶和圆锥花序的绝对量级与显著性，再看C判断单位蒸腾下的碳收益是否相同；注意所有速率均按测量面积表示。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "开花期用LCpro T便携式光合系统在PPFD 1000 µmol m−2 s−1、450 ppm CO2、25°C下测定旗叶与圆锥花序净CO2同化速率。",
+                "comparison": "旗叶 vs 圆锥花序。",
+                "result": "旗叶A为15.09 µmol m−2 s−1，圆锥花序为6.54 µmol m−2 s−1，花序具有可观但较低的同化速率。",
+                "statistics": "n=7，Student非配对双尾t检验，p<0.0001。"
+              },
+              {
+                "panel": "B",
+                "experiment": "同一气体交换测定中记录气孔导度gs。",
+                "comparison": "旗叶 vs 圆锥花序。",
+                "result": "旗叶gs为0.27 mol m−2 s−1，圆锥花序为0.13 mol m−2 s−1。",
+                "statistics": "n=7，p<0.0001。"
+              },
+              {
+                "panel": "C",
+                "experiment": "由光合与蒸腾计算光合水分利用效率PWUE。",
+                "comparison": "旗叶 vs 圆锥花序。",
+                "result": "两种器官PWUE相近，无显著差异。",
+                "statistics": "n=7，ns（Student非配对双尾t检验）。"
+              }
+            ],
+            "interpretation": "花序并非被动结构，其单位面积碳同化虽低于旗叶，但水分利用效率与旗叶相当，支持花序作为局部光合源参与籽粒灌浆。",
+            "evidence": "A、gs的显著差异与PWUE的无差异共同构成本图的核心证据，样本为7株。",
+            "boundary": "该图仅反映开花期某一时点、按面积表示的气体交换，不能直接换算为整穗或整株碳贡献，也未区分花序各器官的贡献。"
+          },
+          {
+            "label": "Figure 2",
+            "caption_zh": "基因转录本聚类的PCA双标图：同色符号代表同一器官，包含三个独立实验的重复。",
+            "what_question": "花序各器官、叶片和茎的转录组整体上是否彼此可分，重复间是否一致？",
+            "how_to_read": "观察同一颜色样本是否聚在一起判断重复性，观察不同颜色样本在PC1方向上的距离判断器官间差异大小；PC1解释43%的变异。",
+            "panel_reading": [
+              {
+                "panel": "PCA双标图",
+                "experiment": "对花序器官（内稃、外稃、芒、颖片）、叶片和茎的mRNA测序数据进行主成分分析。",
+                "comparison": "各器官之间及三个独立实验重复之间。",
+                "result": "器官分离良好，PC1解释43%变异；内稃与外稃彼此接近且与叶片差异最大，芒介于外稃与颖片之间，颖片与茎有少量重叠但均与叶片明显分开。",
+                "statistics": "正文未报告具体统计量，仅报告PC1解释43%的变异。"
+              }
+            ],
+            "interpretation": "转录组层面的器官身份清晰，说明花序器官具有不同于叶片和茎的基因表达程序，为后续器官特异差异表达分析提供依据。",
+            "evidence": "三个独立实验重复在PCA中聚集，支持表达模式的可重复性。",
+            "boundary": "PCA只展示整体相似性，不指示哪些基因驱动分离，也不证明功能差异。"
+          },
+          {
+            "label": "Figure 3",
+            "caption_zh": "不同器官相对旗叶的光合蛋白差异表达基因：差异表达基因热图与层次聚类（A），以及RBCS1（B）、NADH脱氢酶亚基K（C）、光系统II CP47反应中心蛋白（D）和三个叶绿素a-b结合蛋白（E–G）的相对表达；颜色为相对旗叶的log2倍数变化，星号表示基于三个独立实验的显著差异（*FDR<0.05；FDR<0.01；*FDR<0.001；****FDR<0.0001）。",
+            "what_question": "花序器官和茎相对旗叶如何差异表达光合相关基因，是否存在一致的上调或下调模式？",
+            "how_to_read": "先看A的热图与聚类了解25个光合基因在各器官的整体模式，再逐一查看B–G中特定基因的方向与显著性；红色为上调、蓝色为下调。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对至少一个器官中相对旗叶差异表达的25个光合过程相关基因做热图与层次聚类。",
+                "comparison": "芒、内稃、外稃、颖片、茎相对旗叶。",
+                "result": "茎与颖片、内稃与芒的表达模式最相似；颖片上调基因最多（7个），内稃和外稃下调基因最多（10和9个），芒中3个上调、3个下调。",
+                "statistics": "差异表达FDR<0.05，具体统计见Table S3。"
+              },
+              {
+                "panel": "B",
+                "experiment": "检测Rubisco小亚基基因RBCS1（TRINITY_DN1048_c0_g1_i7）表达。",
+                "comparison": "各器官相对旗叶。",
+                "result": "RBCS1在茎、芒、内稃和颖片中上调。",
+                "statistics": "FDR<0.05。"
+              },
+              {
+                "panel": "C",
+                "experiment": "检测NADH脱氢酶/质体醌氧化还原酶亚基K基因（TRINITY_DN13593_c2_g1_i1）表达。",
+                "comparison": "各器官相对旗叶。",
+                "result": "该基因在芒和颖片中上调。",
+                "statistics": "正文未报告具体统计量，见图注星号与Table S3。"
+              },
+              {
+                "panel": "D",
+                "experiment": "检测光系统II CP47反应中心蛋白基因（TRINITY_DN22937_c0_g1_i6）表达。",
+                "comparison": "各器官相对旗叶。",
+                "result": "该基因在内稃和外稃中下调。",
+                "statistics": "正文未报告具体统计量，见图注星号与Table S3。"
+              },
+              {
+                "panel": "E",
+                "experiment": "检测叶绿素a-b结合蛋白基因（TRINITY_DN1704_c1_g1_i4）表达。",
+                "comparison": "各器官相对旗叶。",
+                "result": "该基因在茎、芒、内稃和颖片中上调。",
+                "statistics": "正文未报告具体统计量，见图注星号与Table S3。"
+              },
+              {
+                "panel": "F",
+                "experiment": "检测叶绿素a-b结合蛋白基因（TRINITY_DN14089_c0_g1_i4）表达。",
+                "comparison": "各器官相对旗叶。",
+                "result": "该基因在芒和内稃中下调。",
+                "statistics": "正文未报告具体统计量，见图注星号与Table S3。"
+              },
+              {
+                "panel": "G",
+                "experiment": "检测叶绿素a-b结合蛋白基因（TRINITY_DN112951_c0_g1_i1）表达。",
+                "comparison": "各器官相对旗叶。",
+                "result": "该基因在器官间差异表达，茎中上调、内稃中下调。",
+                "statistics": "正文未报告具体统计量，见图注星号与Table S3。"
+              }
+            ],
+            "interpretation": "花序器官确实表达光合基因，但相对旗叶并无一致升高或降低，更像是不同叶绿素a-b结合蛋白等同工型按器官替换使用。",
+            "evidence": "25个光合基因的差异表达方向与RBCS1上调、CP47下调等具体例子，均基于三个独立实验的FDR阈值。",
+            "boundary": "转录本丰度不等于蛋白丰度或光合活性，且上调基因在重复间一致性较差，不能据此推断花序光合能力强于叶片。"
+          },
+          {
+            "label": "Figure 4",
+            "caption_zh": "源库操作对野燕麦旗叶光合性能的影响：处理后1周（上排）与2周（下排）的净光合速率（A、D，PPFD 1000 µmol m−2 s−1）、气孔导度gs（B、E）和胞间CO2浓度Ci（C、F）；数据为4株独立植株均值±标准误，不同字母表示处理间差异显著（单因素方差分析，Tukey检验，p<0.05），ns为不显著。",
+            "what_question": "去叶、遮阴花序和去芒等源库操作如何随时间改变旗叶光合与气孔行为？",
+            "how_to_read": "先比较上排（1周）各处理的A、gs、Ci，再比较下排（2周）判断衰老背景下差异是否持续；字母不同表示显著。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "处理后1周测定旗叶净光合速率A。",
+                "comparison": "对照、去叶、遮阴花序、去芒处理间。",
+                "result": "遮阴花序和去芒植株旗叶A显著高于对照。",
+                "statistics": "n=4，单因素方差分析Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "B",
+                "experiment": "处理后1周测定旗叶气孔导度gs。",
+                "comparison": "各处理间。",
+                "result": "遮阴花序和去芒植株gs显著高于对照。",
+                "statistics": "n=4，Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "C",
+                "experiment": "处理后1周测定旗叶胞间CO2浓度Ci。",
+                "comparison": "各处理间。",
+                "result": "各处理间Ci无统计学显著差异。",
+                "statistics": "n=4，Tukey检验，ns。"
+              },
+              {
+                "panel": "D",
+                "experiment": "处理后2周（灌浆中期）测定旗叶净光合速率A。",
+                "comparison": "各处理间。",
+                "result": "整体光合速率下降提示衰老，但遮阴花序植株仍高于对照。",
+                "statistics": "n=4，Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "E",
+                "experiment": "处理后2周测定旗叶气孔导度gs。",
+                "comparison": "各处理间。",
+                "result": "遮阴和去芒植株维持较高gs。",
+                "statistics": "n=4，Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "F",
+                "experiment": "处理后2周测定旗叶胞间CO2浓度Ci。",
+                "comparison": "各处理间。",
+                "result": "正文未报告该面板的具体结果细节。",
+                "statistics": "n=4，Tukey检验，p<0.05为显著性阈值。"
+              }
+            ],
+            "interpretation": "削弱花序源（遮阴、去芒）后旗叶光合与气孔导度反而升高并维持更久，符合库需求信号延迟叶片光合下降的反馈解释。",
+            "evidence": "1周与2周两个时间点的A与gs处理间差异，以及Ci无差异，共同支持光合提升非胞间CO2供应受限所致。",
+            "boundary": "样本仅4株，且处理同时改变库强与遮阴微环境，无法完全区分光合反馈与其它信号；2周时整体下降的衰老判断为定性描述。"
+          },
+          {
+            "label": "Figure 5",
+            "caption_zh": "源库操作对野燕麦衰老与干物质积累的影响：处理后2周计数茎以确定衰老率（A），成熟期测定相同茎的节间干重（B）；数据为4株独立植株均值±标准误，不同字母表示处理间差异显著（单因素方差分析，Tukey检验，p<0.05），ns为不显著。",
+            "what_question": "源库操作是否改变茎的衰老进程，以及这种改变是否影响最终节间干物质积累？",
+            "how_to_read": "先看A中总茎数、衰老茎数与绿茎数的处理间差异，再看B判断干重是否随之改变。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "处理后2周计数茎并判定衰老状态。",
+                "comparison": "对照、去叶、遮阴花序、去芒处理间。",
+                "result": "各处理总茎数相同，但衰老茎数显著减少，去叶和遮阴花序尤为明显，绿茎数相应增加。",
+                "statistics": "n=4，单因素方差分析Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "B",
+                "experiment": "成熟期测定第一主茎节间干重。",
+                "comparison": "各处理间。",
+                "result": "尽管衰老存在显著差异，最终节间干重无显著差异。",
+                "statistics": "n=4，Tukey检验，ns。"
+              }
+            ],
+            "interpretation": "源库操作延缓茎衰老但不改变最终节间干重，说明衰老时间被调整而干物质积累总量保持稳定。",
+            "evidence": "衰老茎数的显著差异与节间干重的无差异形成对照。",
+            "boundary": "茎衰老以计数判定，未报告衰老的分子或生理指标；干重仅测第一主茎节间，不能代表整株生物量。"
+          },
+          {
+            "label": "Figure 6",
+            "caption_zh": "源库操作对野燕麦种子产量、产量构成与成分的影响：成熟期从每株至少4个分蘖收获种子，测定每穗种子数（A）、每穗种子重（B）、百粒重（C）、对每穗种子重的贡献百分比（D）、种子淀粉含量（E）和种子蛋白含量（F）；贡献百分比按对照平均值计算；数据为4株独立植株均值±标准误（种子淀粉与蛋白为3株），不同字母表示处理间差异显著（单因素方差分析，Tukey检验，p<0.05），ns为不显著。",
+            "what_question": "花序光合与芒对种子数量、种子大小、产量贡献和种子成分各起什么作用？",
+            "how_to_read": "先看A与B区分种子数与种子重的响应，再看C判断种子大小，D读出各处理对每穗种子重的贡献，最后E、F看淀粉与蛋白成分。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "成熟期统计每穗种子数。",
+                "comparison": "对照、去叶、遮阴花序、去芒处理间。",
+                "result": "正文指出遮阴花序降低种子大小但不减少种子数，本面板具体数值正文未报告。",
+                "statistics": "n=4，单因素方差分析Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "B",
+                "experiment": "成熟期测定每穗种子重。",
+                "comparison": "各处理间。",
+                "result": "正文未报告该面板的具体数值与显著性细节。",
+                "statistics": "n=4，Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "C",
+                "experiment": "测定百粒重以反映种子大小。",
+                "comparison": "各处理间。",
+                "result": "遮阴花序降低种子大小，具体数值正文未报告。",
+                "statistics": "n=4，Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "D",
+                "experiment": "按（对照每穗种子重−处理每穗种子重）×100/对照每穗种子重计算各处理对每穗种子重的贡献百分比。",
+                "comparison": "去叶、遮阴花序、去芒相对对照。",
+                "result": "正文未报告各处理的具体贡献百分比数值。",
+                "statistics": "基于平均值的估算，未报告统计不确定性。"
+              },
+              {
+                "panel": "E",
+                "experiment": "测定成熟种子淀粉含量。",
+                "comparison": "各处理间。",
+                "result": "正文未报告该面板的具体结果。",
+                "statistics": "n=3，Tukey检验，p<0.05。"
+              },
+              {
+                "panel": "F",
+                "experiment": "测定成熟种子蛋白含量。",
+                "comparison": "各处理间。",
+                "result": "遮阴花序和去芒导致种子蛋白含量降低。",
+                "statistics": "n=3，Tukey检验，p<0.05。"
+              }
+            ],
+            "interpretation": "花序光合更多影响种子充实与成分而非种子数量，遮阴与去芒降低种子蛋白，提示花序光合与氮素向种子分配相关。",
+            "evidence": "种子数不受遮阴影响而种子大小与蛋白含量受影响，构成本图的核心证据链。",
+            "boundary": "多数面板的具体数值与贡献百分比未在正文文字中报告，样本量小（n=4或n=3），贡献百分比为平均值估算，不能据此量化田间产量损失。"
+          }
+        ]
+      },
+      "ai_status": "success_retried",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    "doi:10.1111/acel.70875": {
+      "id": "doi:10.1111/acel.70875",
+      "title": "Age-Related MICOS Complex Dysregulation Impairs Mitochondrial 3D Architecture and Metabolic Homeostasis in the Liver.",
+      "authors": [
+        "Masenga SK",
+        "Gamble-George J",
+        "Murphy A",
+        "Khan MM",
+        "Venkhatesh P",
+        "Vue Z",
+        "Kadam A",
+        "Marshall AG",
+        "Rodriguez B",
+        "Scudese E",
+        "Jenkins B",
+        "Crabtree A",
+        "Prasad P",
+        "Garza-Lopez E",
+        "Le H",
+        "Actkins KV",
+        "Zaganjor E",
+        "Wilson G",
+        "Wandira N",
+        "Afolabi J",
+        "Katti P",
+        "Evans C",
+        "Do Koo Y",
+        "Tomar D",
+        "Phillips MA",
+        "Hubert D",
+        "Dash C",
+        "Jadiya P",
+        "Ajijola OA",
+        "Ameka M",
+        "Ochayi OM",
+        "Wang E",
+        "Smith Q",
+        "McMillan R",
+        "Kirabo A",
+        "Kinder A",
+        "Miller-Fleming TW",
+        "Mobley B",
+        "Berry JD",
+        "Winn N",
+        "Exil V",
+        "Quintana AM",
+        "Neikirk K",
+        "Schafer J",
+        "Schaffer S",
+        "Kovtun O",
+        "Perez CPH",
+        "Martin PM",
+        "Mungai M",
+        "Koh A",
+        "Koh HJ",
+        "McReynolds MR",
+        "Hinton A Jr"
+      ],
+      "journal": "Aging cell",
+      "year": "2026",
+      "doi": "10.1111/acel.70875",
+      "pmcid": "PMC13849441",
+      "pmid": "43157922",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1111/acel.70875",
+        "https://europepmc.org/articles/PMC13849441",
+        "https://europepmc.org/articles/PMC13849441?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 17,
+      "relevance_evidence": [
+        "aging: aging, age-related",
+        "sequencing: single-cell",
+        "multiomics: multi-omics, transcriptom"
+      ],
+      "figures": [
+        {
+          "label": "FIGURE 1",
+          "caption": "Assessing the relationship between CHCHD3, CHCHD6, and OPA1 genetically modeled gene expression and liver diseases in a clinical biobank. (A) Genetically regulated gene expression (GREX) was modeled from GTEx version 8 data, which includes genotype data linked to measured gene expression across 49 tissues. GREX was calculated within the BioVU population for the MICOS complex genes CHCHD3, CHCHD6, and OPA1. Liver disease phenotypes were extracted from the de‐identified medical records of BioVU participants. Associations between the MICOS GREX and liver phenotypes were performed using logistic regression models. (B,C). Association results for CHCHD3 GREX in (B) 65,363 individuals of European (EUR) genetic ancestry and (C) 12,313 individuals of African (AFR) genetic ancestry with three liver disease phenotypes. (D,E) Association results for OPA1 GREX in (D) 65,363 individuals of European (EUR) genetic ancestry and (E) 12,313 individuals of African (AFR) genetic ancestry with three liver disease phenotypes (phecode 571: Chronic liver disease and cirrhosis, phecode 571.51: Cirrhosis of liver without mention of alcohol, phecode 573.2: Liver replaced by transplant). Gray line annotates nominal significance ( p = 0.05) and black line annotates the within‐tissue Bonferroni‐corrected p ‐value ( p = 0.0056). GREX tissue model results are ranked by −log 10 p value on the y axis and ‐log 10 p values are represented on the x axis. A comprehensive supplementary table with all association results (effect sizes, standard errors, p ‐values) for all gene‐tissue‐phenotype combinations are found in the Supplementary Information.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g007.webp",
+          "local_url": "generated/assets/PMC13849441/fig-01.webp",
+          "asset_path": "generated/assets/PMC13849441/fig-01.webp",
+          "asset_bytes": 209220,
+          "asset_sha256": "89af4132cdc798f4d2610d045ca638b70297f61e1fe22c6b703261569e52fab1",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 2",
+          "caption": "Spatial profiling reveals zonal differences in MICOS/MIB expression and age‐associated changes in hepatic transcriptional pathways. Spatial localization and mouse‐level analysis of age‐associated liver transcriptional changes. (A) Representative young and old hematoxylin and eosin (H&E)‐stained liver sections with spatial overlays of hepatic zone, MICOS/MIB module score, and normalized Chchd3, Dnajc11, Mtx1, and Opa1 expression. (B) Spatial transcriptomic dimensional reduction/UMAP representation showing age‐ and hepatic zone‐associated organization of spatial spots, with periportal and pericentral regions defined using established liver zonation markers. (C) UMAP expression of zonation markers Cyp2f2, Cyp2e1, and Glul. (D) UMAP expression of Chchd3, Dnajc11, Mtx1, Mtx2, Mtx3, and Opa1. (E) Heatmap showing relative gene expression in young and old periportal (PP) and pericentral (PC) liver regions. Colors represent standardized expression (z‐scores), with turquoise indicating lower expression and purple indicating higher expression for each gene. Asterisks indicate young versus old differences within each region based on spot‐level Wilcoxon tests with Benjamini–Hochberg correction across 24 comparisons: * q spot < 0.05, ** q spot < 0.01, *** q spot < 0.001, **** q spot < 0.0001. (F) Plot showing age‐associated differences in gene expression in periportal (PP) and pericentral (PC) liver regions, based on mouse‐level analysis. Points represent log2 fold changes in old compared with young mice, and horizontal bars indicate approximate 95% confidence intervals. Positive values indicate higher expression in old mice, and negative values indicate higher expression in young mice. (G) Genome‐wide DESeq2 volcano plots showing log2 fold change and −log10 adjusted P, with selected MICOS/MIB and zonation genes highlighted. (H) Leading eight Reactome pathways associated with age‐dependent MICOS/MIB‐related transcriptional changes within the indicated murine hepatic zone. Purple indicates enrichment toward old liver and turquoise toward young liver. Each age group contains two mice.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g006.webp",
+          "local_url": "generated/assets/PMC13849441/fig-02.webp",
+          "asset_path": "generated/assets/PMC13849441/fig-02.webp",
+          "asset_bytes": 169458,
+          "asset_sha256": "34fa5492b573be6c459714e02fc0b437bd3c8ed5f1366b1754673e8253d64628",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 3",
+          "caption": "Loss of Mic60/mitofilin and Chchd6 in HepG2 cells results in reduced mCa2+ uptake and calcium retention capacity and oxidative stress. (A) Raw traces showing mitochondrial calcium uptake in permeabilized MIC60/MITOFILIN and CHCHD6 knockdown HepG2 cells along with scr‐siRNA tranfected controls. (B) Percentage change in mCa2+ uptake rate quantified from raw traces. (C) Recordings of mitochondrial calcium retention capacity in scr‐siRNA, MIC60/MITOFILIN siRNA, and CHCHD6 siRNA HepG2 cells. The circles indicate the number of calcium boluses taken up by specific cells. (D) Percentage change in mitochondrial calcium retention capacity quantified from recordings of mitochondrial calcium retention capacity (CRC). (E) Immunoblot confirming siRNA‐mediated knockdown of CHCHD6 in HepG2 cells. (F) Immunoblot confirming siRNA‐mediated knockdown of MIC60/MITOFILIN in HepG2 cells. (G) 4′,6‐diamidino‐2‐phenylindole (DAPI) staining, MitoPY1 (5 μM, 45 min at 37°C magnification of 60×), and merge channels in scramble‐siRNA (control), MIC60/MITOFILIN‐siRNA, and CHCHD6‐siRNA transfected permeabilized HepG2 cells. (H) 4′,6‐diamidino‐2‐phenylindole (DAPI) staining, MitoBright Deep Red (10 μM, 30 min at 37°C), DCFDA (10 μM, 30 min at 37°C, magnification of 60×), and merge channels in scramble‐siRNA (control), MIC60/MITOFILIN‐siRNA, and CHCHD6‐siRNA transfected permeabilized HepG2 cells. (I) Plate reader‐based reactive oxygen species (ROS) quantification. (J) Microscopy‐based ROS quantification of MitoPY1 orange, (K) MitoSox Deep Red, and (L) DCFDA. For all statistical tests, a one‐way ANOVA statistical test was performed with Dunnett's multiple comparisons test. N = 5–10 for all calcium experiments, each indicated by dots, as run in triplicate. N = 9–13 for all oxidative stress experiments, each indicated by dots, as run in triplicate. Significance values indicate ** p ≤ 0.01 and **** p ≤ 0.0001.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g001.webp",
+          "local_url": "generated/assets/PMC13849441/fig-03.webp",
+          "asset_path": "generated/assets/PMC13849441/fig-03.webp",
+          "asset_bytes": 156850,
+          "asset_sha256": "7ca447f9b6c7bcfe82b8bf6c71b100cb079bfdcdbba2819935409b617a9c71f1",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 4",
+          "caption": "Aging reprograms hepatic lipid storage and mitochondrial architecture to drive bioenergetic decline. (A–D) Oil Red O Staining of liver tissue from 3‐month (A,B) and 2‐year (C,D) old mice at (A,C) 20× and (B,D) 40× magnification. (E) Quantification of Oil Red O staining per area ( n = 10 per group). (F) Quantification of liver weight relative to total body weight as a percent ( n = 10), (G) relative real‐time quantitative polymerase chain reaction mtDNA content ( n = 8), (H) bile acids concentrations ( n = 10), (I) liver triglycerides concentration ( n = 8), (J) and serum triglycerides concentration ( n = 8). (K–N) TEM image of mouse liver tissue from (K) 3‐month and (L) 2‐year‐old mice. (M) Number of lipid droplets per μm 2 of area in TEM image. (N) Total area of TEM image consisting of lipid droplets in μm 2. (O‐R) Representative transmission electron micrographs in (O,Q) males and (P,R) females from (O‐P) 3‐month and (Q‐R) 2‐year murine liver tissue. (S) Combined Mitochondrial quantifications of male and female mitochondria number per μm 2 unit area in TEM image across aging. ( n = 21 each sex, 3‐months; n = 25 each sex, 2‐years) (T) Combined mitochondrial area for males and females across aging ( n = 1253 female, n = 1309 male, 3‐months; n = 1018 female, n = 1333 males, 2‐years) and (U) Combined cristae score by sex across aging. (V–Z) Seahorse extracellular flux analysis of mitochondrial respiration in control and MICOS‐deficient conditions, including OPA1 knockout (OPA1KO), Mic19 (CHCHD3), and Mic25 (CHCHD6) perturbations. (V) Basal oxygen consumption rate (OCR). Basal respiration is significantly reduced in OPA1KO and Mic25‐deficient cells compared to control, with partial preservation in Mic19‐deficient cells. (W) Spare respiratory capacity. Cells lacking OPA1 and Mic25 exhibit a marked reduction in spare respiratory capacity, indicating impaired ability to respond to energetic stress. (X) ATP‐linked respiration. ATP production‐associated OCR is decreased in OPA1KO and Mic25 conditions, while Mic19 disruption shows a comparatively moderate effect. (Y) Maximal respiration. Maximal OCR following uncoupler treatment is significantly reduced across all perturbations, with the strongest impairment observed in OPA1KO and Mic25‐deficient cells. (Z) Proton leak. Proton leak is modestly altered across conditions, with no significant change in some comparisons, suggesting that respiratory deficits are primarily driven by impaired electron transport capacity rather than increased membrane uncoupling. Data are presented as mean ± SEM with individual replicates. Statistical significance was determined using one‐way ANOVA followed by multiple comparisons testing (* p < 0.05, ** p < 0.01, *** p < 0.001, **** p < 0.0001; ns, not significant).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g005.webp",
+          "local_url": "generated/assets/PMC13849441/fig-04.webp",
+          "asset_path": "generated/assets/PMC13849441/fig-04.webp",
+          "asset_bytes": 205108,
+          "asset_sha256": "2e5077c2af4577b91cb680b1a234c7f49691bf1a3d8135501862f6ff012091a8",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 5",
+          "caption": "Global lipidomic profiling reveals variations in lipid classes and chain lengths with age in liver tissues. (A) Lipid class enrichment heatmap. (B) Volcano plot labeling significant hits in lipid expression between 3‐month and 2‐year‐old livers, which have adjusted p ‐value < 0.05 and fold change (+ or −) greater than 1. (C) Lipid class (D) and lipid chain length enrichment based on comparison between 3‐month and 2‐year‐old livers. For each tissue and metabolite in the heatmaps, the 2‐year‐old samples were normalized to the median of the 3‐month samples and then log2 transformed. Significantly different lipid classes represented in the figures are those with adjusted p ‐values < 0.05 ( p ‐values were adjusted to correct for multiple comparisons using an FDR procedure) and log fold changes greater than one or less than −1. 3‐month, n = 4; 2‐year‐old, n = 4. For all panels, error bars indicate SEM, ** indicates p < 0.01; and * p < 0.05, calculated with Student's t ‐test.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g002.webp",
+          "local_url": "generated/assets/PMC13849441/fig-05.webp",
+          "asset_path": "generated/assets/PMC13849441/fig-05.webp",
+          "asset_bytes": 92740,
+          "asset_sha256": "05573be79d13f7395ad4c440d3d089abffceac0babcf4b57fa8573f3faa1f21e",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 6",
+          "caption": "Aging transforms mitochondrial form from complex networks to simplified, spherical structures (A) Schematic illustrating how mitochondrial sphericity and the mitochondrial complexity index were calculated from reconstructed mitochondrial volume and surface area. (B,C) 3D reconstructions of mitochondria displayed from the transverse viewpoint in (B) 3‐month and (C) 2‐year murine liver tissue. (B′, C′) Representative images of 3D reconstructions of mitochondria displayed from the longitudinal viewpoint in (B′) 3‐month and (C′) 2‐year murine liver tissue. (D,E) Measurement of average mitochondrial sphericity (D) and complexity index (E) in 3‐month and 2‐year‐old murine liver samples. Display of individual mitochondria as displayed by mitotyping for (F) 3‐month and (G) 2‐year murine liver tissue. For SBF‐SEM, a total of approximately 1500 mitochondria were analyzed, 750 per age group, from 3 mice per group. For all panels, error bars indicate SEM, Mann–Whitney tests were used for statistical analysis, and significance values are denoted as follows: ** p ≤ 0.01, **** p ≤ 0.001, and ns, not significant.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13849441.1/ACEL-25-e70875-g004.webp",
+          "local_url": "generated/assets/PMC13849441/fig-06.webp",
+          "asset_path": "generated/assets/PMC13849441/fig-06.webp",
+          "asset_bytes": 133346,
+          "asset_sha256": "8c8be9592d81ead5718d8f0623db688f9bd10147dd24d6da85064449adeb812e",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "7.7",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-28T08:57:33Z"
+      },
+      "journal_display": "Aging cell（IF 7.7；JCR SCI Q1）",
+      "updated_at": "2026-12-12T15:42:01Z",
+      "article": {
+        "title_zh": "衰老相关MICOS复合体失调损害肝脏线粒体三维结构与代谢稳态",
+        "lead": "该研究整合BioVU生物库遗传预测表达分析、小鼠与人类肝脏超微结构成像、空间转录组和脂质组学，提出衰老伴随肝脏线粒体结构简化与MICOS复合体下调，并可能通过钙稳态与氧化应激通路参与慢性肝病。作者强调MICOS失调既是机制候选，也可能是干预靶点，但因果链仍需更多功能实验验证。",
+        "background": "衰老与肝脏线粒体功能进行性下降相关，并增加肝病易感性，但线粒体超微结构在衰老肝脏中如何被重塑尚不清楚。MICOS（Mitochondrial Contact Site and Cristae Organizing System，线粒体接触位点与嵴组织系统）复合体负责嵴的稳定、形成与重塑，其组分包括CHCHD3（MIC19）、CHCHD6（MIC25）和OPA1等。作者试图把人群遗传学、动物超微结构和多组学证据连接起来，解释结构衰退如何与代谢紊乱及肝病表型相关。",
+        "research_question": "研究问题是：衰老是否伴随肝脏MICOS复合体表达下调、线粒体三维结构简化及脂质代谢改变，并且这些改变是否与人类慢性肝病表型在遗传预测表达层面相关。作者还追问MICOS组分缺失是否直接损害线粒体钙处理并增加氧化应激。",
+        "study_design": "研究采用多层次的观察性与实验性设计：在BioVU生物库中利用GTEx v8构建的遗传调控表达模型，按欧洲和非洲遗传 ancestry 分层检验CHCHD3、CHCHD6、OPA1与三种肝病phecode的关联；在雄性C57BL/6J小鼠中比较3月龄与2年龄肝脏，进行qPCR、Oil Red O、胆汁酸、甘油三酯、TEM与SBF-SEM（Serial Block-Face Scanning Electron Microscopy，连续块面扫描电镜）分析；并利用已发表的空间转录组数据及HepG2细胞siRNA敲低实验评估MICOS功能。",
+        "methods": "BioVU部分使用Illumina Multi-Ethnic Genotyping Array（MEGA EX）对94,474人进行基因分型，经质控、1000 Genomes参考的主成分分析、Michigan Imputation Server与HRC面板填补后，保留65,363名欧洲遗传 ancestry 和12,313名非洲遗传 ancestry 个体。作者用GTEx v8数据经TIGAR的JTI方法构建GREX（genetically regulated gene expression，遗传调控基因表达）模型，以logistic回归检验CHCHD3、CHCHD6、OPA1的GREX与phecode 571、571.51、573.2的关联，协变量包括PC1–10、性别、当前年龄、病历中位年龄和基因分型批次，并报告全局Bonferroni（p=0.05/240）与组织内Bonferroni（p=0.05/9）阈值。动物实验使用6只雄性C57BL/6J小鼠（3月龄3只、2年龄3只），经IACUC批准，5%异氟烷麻醉；肝脏做7 μm OCT切片Oil Red O染色、胆汁酸与甘油三酯试剂盒检测，并用TEM和SBF-SEM及Amira三维重建分析线粒体形态。统计上Oil Red O、胆汁酸和甘油三酯采用Student's t检验，细胞钙与氧化应激实验采用单因素方差分析加Dunnett多重比较；空间转录组采用spot水平Wilcoxon检验加Benjamini–Hochberg校正及小鼠水平DESeq2分析。数据可得性方面，正文提到补充表包含全部关联结果，但未在提供的Methods中说明具体公共数据库登录号。",
+        "results": "在BioVU中，没有关联达到严格的全局Bonferroni阈值，但部分结果达到组织内Bonferroni阈值：欧洲 ancestry 个体中CHCHD3的GREX降低与肝移植及非酒精性肝硬化相关（p<0.0056），非洲 ancestry 个体中OPA1的GREX降低与慢性肝病和肝硬化相关（p<0.0056）。人类（每组n=5）和小鼠（每组n=3）qPCR显示老年肝脏MICOS组分Mic19/CHCHD3、Mic25/CHCHD6、Mic60/mitofilin及Opa1表达降低，而BIP、PERK、XBP1、CHOP、IRE1、ATF4等ER应激相关基因在人类老年样本中升高。单细胞分析纳入4只小鼠的465个PP或PC肝细胞，PC肝细胞中Dnajc11、Mtx3、Chchd3、Mtx1、Opa1、Apoo、Mtx2在老年小鼠中较低，但小鼠水平校正后均不显著，MICOS/MIB模块评分也无显著年龄差异。空间转录组spot水平分析显示老年PP区Apoo、Chchd3、Immt、Opa1、Mtx2降低而Dnajc11升高，老年PC区Apoo、Mtx2、Immt降低而Samm50升高；但小鼠水平DESeq2分析中12个目标基因经全基因组BH校正后均不显著。通路分析发现呼吸电子传递和翻译通路在PP与PC区均偏向年轻肝脏，而中性粒细胞脱颗粒和止血通路偏向老年肝脏。HepG2细胞中敲低MIC60/MITOFILIN或CHCHD6降低线粒体钙摄取速率和钙保留能力，并增加ROS（reactive oxygen species，活性氧）信号。小鼠表型方面，老年肝脏Oil Red O染色、肝重/体重比、胆汁酸、肝脏与血清甘油三酯、脂滴数量与面积以及线粒体数量和面积等指标的变化方向需结合图4阅读，正文未逐项报告具体数值。",
+        "limitations": "首先，动物实验每组仅3只小鼠，单细胞和空间转录组每组仅2只，生物学重复很少，小鼠水平校正后多数目标基因不显著，不能据此断言表达等同或建立稳健的年龄效应。其次，深度超微结构和功能分析主要使用雄性小鼠，作者说明TEM未发现明显性别差异后转向雄性队列，因此性别特异性结论受限。第三，BioVU关联为遗传预测表达的观察性关联，未达到严格全局Bonferroni阈值，且肝病表型来自ICD编码，存在错分可能，不能证明因果。第四，HepG2敲低实验说明MICOS缺失影响钙处理和氧化应激，但未在体内直接验证MICOS失调是衰老肝病的原因。第五，正文未报告部分形态学和脂质组学的具体效应量，解释时应以图注和统计阈值为边界。",
+        "takeaways": "该研究提供了跨人群遗传学、动物超微结构、空间转录组和细胞功能实验的整合证据，支持衰老肝脏存在MICOS组分表达下降、线粒体结构简化、呼吸与翻译通路减弱以及脂质代谢重编程。最稳健的人群信号是CHCHD3和OPA1的遗传预测表达与肝病表型在 ancestry 分层中的组织内显著关联，但未通过严格全局校正。机制上，MIC60/MITOFILIN或CHCHD6缺失损害线粒体钙保留并增加氧化应激，为MICOS作为衰老相关肝功能障碍的候选靶点提供了实验依据，但因果性和治疗价值仍需更大样本与体内扰动实验验证。",
+        "figure_notes": [
+          {
+            "label": "FIGURE 1",
+            "caption_zh": "图1展示BioVU中CHCHD3、CHCHD6和OPA1的遗传调控表达与三种肝病表型的关联分析流程及按遗传 ancestry 分层的逻辑回归结果。",
+            "what_question": "该图要回答MICOS复合体基因的遗传预测表达是否与慢性肝病、非酒精性肝硬化和肝移植表型相关，以及关联是否因遗传 ancestry 而异。",
+            "how_to_read": "先读A了解GREX建模与表型提取流程，再按B–E分别查看CHCHD3和OPA1在欧洲与非洲 ancestry 中的组织特异性关联；横轴为−log10 p值，纵轴为组织模型排序，灰线为名义显著p=0.05，黑线为组织内Bonferroni阈值p=0.0056。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "利用GTEx v8的49种组织基因型-表达数据构建GREX模型，并在BioVU中计算CHCHD3、CHCHD6和OPA1的预测表达，同时从电子病历提取肝病phecode。",
+                "comparison": "展示GREX建模、表型定义和logistic回归关联分析的整体设计。",
+                "result": "该面板为方法流程示意，正文未报告具体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "在欧洲遗传 ancestry 的65,363名BioVU个体中，检验CHCHD3 GREX与三种肝病表型的关联。",
+                "comparison": "不同组织GREX模型与三种肝病phecode的关联显著性比较。",
+                "result": "CHCHD3 GREX降低在三种组织中与肝移植及非酒精性肝硬化相关，达到组织内Bonferroni阈值p<0.0056。",
+                "statistics": "logistic回归，组织内Bonferroni校正p=0.0056；全局Bonferroni未达到。"
+              },
+              {
+                "panel": "C",
+                "experiment": "在非洲遗传 ancestry 的12,313名BioVU个体中，检验CHCHD3 GREX与三种肝病表型的关联。",
+                "comparison": "非洲 ancestry 中不同组织CHCHD3 GREX与肝病表型的关联。",
+                "result": "正文未报告该面板达到显著阈值的具体关联。",
+                "statistics": "logistic回归，阈值同图注；正文未报告具体p值。"
+              },
+              {
+                "panel": "D",
+                "experiment": "在欧洲遗传 ancestry 的65,363名个体中，检验OPA1 GREX与三种肝病表型的关联。",
+                "comparison": "不同组织OPA1 GREX模型与肝病phecode的关联显著性。",
+                "result": "正文未报告该面板达到显著阈值的具体关联。",
+                "statistics": "logistic回归，阈值同图注；正文未报告具体p值。"
+              },
+              {
+                "panel": "E",
+                "experiment": "在非洲遗传 ancestry 的12,313名个体中，检验OPA1 GREX与三种肝病表型的关联。",
+                "comparison": "不同组织OPA1 GREX模型与肝病phecode的关联显著性。",
+                "result": "OPA1 GREX降低在五种组织中与慢性肝病和肝硬化相关，达到组织内Bonferroni阈值p<0.0056。",
+                "statistics": "logistic回归，组织内Bonferroni校正p=0.0056；全局Bonferroni未达到。"
+              }
+            ],
+            "interpretation": "该图支持MICOS组分CHCHD3和OPA1的遗传预测表达与肝病表型存在 ancestry 特异性关联，提示MICOS遗传调控可能是肝病风险的候选因素。",
+            "evidence": "证据来自BioVU大样本EHR关联分析，欧洲和非洲 ancestry 分别有65,363和12,313人，采用logistic回归并设置名义、组织内Bonferroni和全局Bonferroni三层阈值。",
+            "boundary": "所有关联均为遗传预测表达的观察性关联，未达到严格全局Bonferroni阈值，且肝病表型来自ICD编码，不能推断因果；CHCHD6的显著关联正文未报告。"
+          },
+          {
+            "label": "FIGURE 2",
+            "caption_zh": "图2利用空间转录组展示年轻与老年小鼠肝脏PP和PC区域的MICOS/MIB基因表达、zonation标记及年龄相关通路变化。",
+            "what_question": "该图要回答MICOS/MIB基因表达是否具有肝小叶分区特征，以及衰老是否在PP或PC区域引起特定基因和通路的改变。",
+            "how_to_read": "先看A的H&E空间叠加图和B–D的UMAP确认分区与基因分布，再读E热图比较四个年龄×区域组的相对表达，随后用F和G判断小鼠水平差异是否稳健，最后读H的通路富集方向。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对年轻和老年小鼠肝脏H&E切片进行空间转录组采样，并叠加肝区、MICOS/MIB模块评分及Chchd3、Dnajc11、Mtx1、Opa1归一化表达。",
+                "comparison": "年轻与老年肝脏切片之间以及PP与PC区域之间的空间表达分布。",
+                "result": "空间叠加图显示这些基因在肝小叶内具有分区分布，并呈现年龄相关差异。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "对空间转录组spot进行降维和UMAP展示。",
+                "comparison": "按年龄和肝区比较spot的分布组织。",
+                "result": "UMAP显示spot按年龄和肝区形成一定组织格局。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "在UMAP上展示zonation标记Cyp2f2、Cyp2e1和Glul的表达。",
+                "comparison": "三个标记基因在PP与PC区域的表达分布。",
+                "result": "这些标记用于定义PP和PC区域，支持分区注释。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "在UMAP上展示Chchd3、Dnajc11、Mtx1、Mtx2、Mtx3和Opa1的表达。",
+                "comparison": "MICOS/MIB基因在空间spot中的表达分布。",
+                "result": "这些基因在肝脏空间图谱中呈现可检测的表达分布。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "热图展示年轻和老年PP与PC区域的相对基因表达，颜色为z-score。",
+                "comparison": "每个区域内年轻与老年的spot水平Wilcoxon检验，BH校正24次比较。",
+                "result": "老年PP区Apoo、Chchd3、Immt、Opa1、Mtx2降低而Dnajc11升高；老年PC区Apoo、Mtx2、Immt降低而Samm50升高，均q<0.05。",
+                "statistics": "spot水平Wilcoxon检验加BH校正，* q<0.05、** q<0.01、*** q<0.001、**** q<0.0001。"
+              },
+              {
+                "panel": "F",
+                "experiment": "按小鼠合并计数后进行小鼠水平差异表达分析，展示老年相对年轻的log2 fold change及约95%置信区间。",
+                "comparison": "PP和PC区域中目标基因的老年与年轻差异。",
+                "result": "Chchd3在PP的log2 fold change为−0.403，在PC为−0.244；Apoo在PP名义显著但校正后不显著。",
+                "statistics": "小鼠水平DESeq2；Chchd3 PP adjusted p=0.864，PC adjusted p约1.00；Apoo PP nominal p=0.0491、adjusted p=0.684。"
+              },
+              {
+                "panel": "G",
+                "experiment": "全基因组DESeq2火山图展示log2 fold change与−log10 adjusted P，并标注MICOS/MIB和zonation基因。",
+                "comparison": "老年与年轻肝脏的全基因组转录差异。",
+                "result": "12个目标基因在任一区域经全基因组BH校正后均不显著。",
+                "statistics": "DESeq2，全基因组BH校正。"
+              },
+              {
+                "panel": "H",
+                "experiment": "Reactome通路富集分析，展示每个肝区前八个年龄相关通路。",
+                "comparison": "通路富集偏向老年或年轻肝脏。",
+                "result": "PP区128条、PC区174条通路在adjusted p<0.05；呼吸电子传递和翻译偏向年轻肝脏，中性粒细胞脱颗粒偏向老年PP，止血偏向老年PC。",
+                "statistics": "Reactome富集，adjusted p<0.05；呼吸电子传递PP NES=−3.04、adjusted p=4.18×10−9，PC NES=−2.99、adjusted p=3.70×10−9；翻译PP NES=−3.06、PC NES=−3.11；中性粒细胞脱颗粒PP NES=1.66、adjusted p=0.000215；止血PC NES=1.84、adjusted p约1×10−6。"
+              }
+            ],
+            "interpretation": "空间转录组提示MICOS/MIB基因存在肝区特异性年龄差异，并且老年肝脏呼吸电子传递和翻译通路相对减弱，免疫相关通路相对增强。",
+            "evidence": "证据包括1224个年轻和1137个老年PP spot、706个年轻和1039个老年PC spot的spot水平分析，以及每年龄组2只小鼠的小鼠水平DESeq2和Reactome富集。",
+            "boundary": "spot水平结果未能在小鼠水平目标基因分析中复现，每组仅2只小鼠，非显著结果不能证明表达等同；空间与单细胞结果仅部分一致。"
+          },
+          {
+            "label": "FIGURE 3",
+            "caption_zh": "图3显示HepG2细胞中敲低MIC60/MITOFILIN或CHCHD6后线粒体钙摄取、钙保留能力下降并伴随氧化应激升高。",
+            "what_question": "该图要回答MICOS组分缺失是否直接损害线粒体钙处理并增加活性氧产生。",
+            "how_to_read": "先看A和C的原始钙信号轨迹，再用B和D的定量比较敲低组与scr-siRNA对照；E和F确认敲低效率，G–L通过MitoPY1、MitoSox、DCFDA及板读仪评估ROS。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "在透化HepG2细胞中记录scr-siRNA、MIC60/MITOFILIN siRNA和CHCHD6 siRNA组的线粒体钙摄取原始轨迹。",
+                "comparison": "敲低组与scr-siRNA对照的钙摄取轨迹。",
+                "result": "敲低组线粒体钙摄取轨迹低于对照。",
+                "statistics": "每组n=5–10，三次重复；统计见B。"
+              },
+              {
+                "panel": "B",
+                "experiment": "从原始轨迹定量线粒体钙摄取速率百分比变化。",
+                "comparison": "MIC60/MITOFILIN和CHCHD6敲低组与scr-siRNA对照。",
+                "result": "敲低组钙摄取速率降低。",
+                "statistics": "单因素方差分析加Dunnett多重比较，** p≤0.01、**** p≤0.0001；具体百分比正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "记录scr-siRNA、MIC60/MITOFILIN siRNA和CHCHD6 siRNA细胞的线粒体钙保留能力，圆圈表示摄取钙bolus数量。",
+                "comparison": "不同敲低组与对照的钙bolus摄取数。",
+                "result": "敲低组可摄取的钙bolus数量减少。",
+                "statistics": "每组n=5–10，三次重复；统计见D。"
+              },
+              {
+                "panel": "D",
+                "experiment": "定量线粒体钙保留能力百分比变化。",
+                "comparison": "敲低组与scr-siRNA对照。",
+                "result": "敲低组钙保留能力下降。",
+                "statistics": "单因素方差分析加Dunnett多重比较，** p≤0.01、**** p≤0.0001；具体百分比正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "免疫印迹确认CHCHD6的siRNA敲低效率。",
+                "comparison": "CHCHD6 siRNA与对照。",
+                "result": "免疫印迹显示CHCHD6被敲低。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "F",
+                "experiment": "免疫印迹确认MIC60/MITOFILIN的siRNA敲低效率。",
+                "comparison": "MIC60/MITOFILIN siRNA与对照。",
+                "result": "免疫印迹显示MIC60/MITOFILIN被敲低。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "G",
+                "experiment": "DAPI、MitoPY1（5 μM，37°C 45分钟，60×）及合并通道染色透化HepG2细胞。",
+                "comparison": "scr-siRNA、MIC60/MITOFILIN siRNA和CHCHD6 siRNA组。",
+                "result": "敲低组MitoPY1信号增强，提示线粒体ROS升高。",
+                "statistics": "每组n=9–13，三次重复；统计见J。"
+              },
+              {
+                "panel": "H",
+                "experiment": "DAPI、MitoBright Deep Red（10 μM，37°C 30分钟）、DCFDA（10 μM，37°C 30分钟，60×）及合并通道染色。",
+                "comparison": "scr-siRNA、MIC60/MITOFILIN siRNA和CHCHD6 siRNA组。",
+                "result": "敲低组DCFDA信号增强，提示细胞ROS升高。",
+                "statistics": "每组n=9–13，三次重复；统计见L。"
+              },
+              {
+                "panel": "I",
+                "experiment": "板读仪定量活性氧。",
+                "comparison": "敲低组与scr-siRNA对照。",
+                "result": "敲低组ROS升高。",
+                "statistics": "单因素方差分析加Dunnett多重比较，** p≤0.01、**** p≤0.0001；具体数值正文未报告。"
+              },
+              {
+                "panel": "J",
+                "experiment": "显微镜定量MitoPY1橙色信号。",
+                "comparison": "敲低组与scr-siRNA对照。",
+                "result": "敲低组MitoPY1信号升高。",
+                "statistics": "单因素方差分析加Dunnett多重比较，** p≤0.01、**** p≤0.0001；具体数值正文未报告。"
+              },
+              {
+                "panel": "K",
+                "experiment": "显微镜定量MitoSox Deep Red信号。",
+                "comparison": "敲低组与scr-siRNA对照。",
+                "result": "敲低组MitoSox信号升高。",
+                "statistics": "单因素方差分析加Dunnett多重比较，** p≤0.01、**** p≤0.0001；具体数值正文未报告。"
+              },
+              {
+                "panel": "L",
+                "experiment": "显微镜定量DCFDA信号。",
+                "comparison": "敲低组与scr-siRNA对照。",
+                "result": "敲低组DCFDA信号升高。",
+                "statistics": "单因素方差分析加Dunnett多重比较，** p≤0.01、**** p≤0.0001；具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "该图提供机制证据，表明MICOS组分MIC60/MITOFILIN和CHCHD6缺失会损害线粒体钙摄取与保留，并增加线粒体和细胞氧化应激。",
+            "evidence": "证据来自HepG2 siRNA敲低、免疫印迹确认、钙轨迹记录以及多种ROS探针的显微镜和板读仪定量，钙实验n=5–10、氧化应激实验n=9–13，均三次重复。",
+            "boundary": "实验为体外HepG2细胞模型，不能直接说明体内衰老肝脏的因果作用；具体效应量正文未报告，统计显著性以图注阈值为准。"
+          },
+          {
+            "label": "FIGURE 4",
+            "caption_zh": "图4展示老年小鼠肝脏脂质储存增加、线粒体超微结构改变以及MICOS缺失细胞呼吸功能下降。",
+            "what_question": "该图要回答衰老如何改变肝脏脂质储存和线粒体形态，以及OPA1、Mic19或Mic25缺失如何影响线粒体呼吸。",
+            "how_to_read": "先看A–D的Oil Red O染色和E–J的脂质相关定量，再读K–N的TEM脂滴分析和O–U的线粒体数量、面积与嵴评分，最后看V–Z的Seahorse呼吸参数比较对照与MICOS缺陷细胞。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "3月龄小鼠肝脏Oil Red O染色，20×。",
+                "comparison": "年轻肝脏脂滴分布。",
+                "result": "展示年轻小鼠肝脏脂滴染色基线。",
+                "statistics": "统计见E。"
+              },
+              {
+                "panel": "B",
+                "experiment": "3月龄小鼠肝脏Oil Red O染色，40×。",
+                "comparison": "年轻肝脏脂滴分布的高倍视野。",
+                "result": "展示年轻小鼠肝脏脂滴形态。",
+                "statistics": "统计见E。"
+              },
+              {
+                "panel": "C",
+                "experiment": "2年龄小鼠肝脏Oil Red O染色，20×。",
+                "comparison": "老年与年轻肝脏脂滴分布。",
+                "result": "老年肝脏显示脂滴染色改变。",
+                "statistics": "统计见E。"
+              },
+              {
+                "panel": "D",
+                "experiment": "2年龄小鼠肝脏Oil Red O染色，40×。",
+                "comparison": "老年与年轻肝脏脂滴分布的高倍视野。",
+                "result": "老年肝脏显示脂滴形态改变。",
+                "statistics": "统计见E。"
+              },
+              {
+                "panel": "E",
+                "experiment": "定量每面积Oil Red O染色。",
+                "comparison": "3月龄与2年龄小鼠，每组n=10。",
+                "result": "老年与年轻组存在差异，具体方向与数值正文未报告。",
+                "statistics": "Student's t检验，* p<0.05、** p<0.01。"
+              },
+              {
+                "panel": "F",
+                "experiment": "定量肝重占总体重百分比。",
+                "comparison": "3月龄与2年龄小鼠，n=10。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "Student's t检验，* p<0.05、** p<0.01。"
+              },
+              {
+                "panel": "G",
+                "experiment": "实时定量PCR检测mtDNA含量。",
+                "comparison": "3月龄与2年龄小鼠，n=8。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "Student's t检验，* p<0.05、** p<0.01。"
+              },
+              {
+                "panel": "H",
+                "experiment": "检测胆汁酸浓度。",
+                "comparison": "3月龄与2年龄小鼠，n=10。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "Student's t检验，* p<0.05、** p<0.01。"
+              },
+              {
+                "panel": "I",
+                "experiment": "检测肝脏甘油三酯浓度。",
+                "comparison": "3月龄与2年龄小鼠，n=8。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "Student's t检验，* p<0.05、** p<0.01。"
+              },
+              {
+                "panel": "J",
+                "experiment": "检测血清甘油三酯浓度。",
+                "comparison": "3月龄与2年龄小鼠，n=8。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "Student's t检验，* p<0.05、** p<0.01。"
+              },
+              {
+                "panel": "K",
+                "experiment": "3月龄小鼠肝脏TEM成像。",
+                "comparison": "年轻肝脏超微结构。",
+                "result": "展示年轻小鼠肝细胞线粒体和脂滴超微结构。",
+                "statistics": "统计见M、N。"
+              },
+              {
+                "panel": "L",
+                "experiment": "2年龄小鼠肝脏TEM成像。",
+                "comparison": "老年与年轻肝脏超微结构。",
+                "result": "展示老年小鼠肝细胞线粒体和脂滴超微结构改变。",
+                "statistics": "统计见M、N。"
+              },
+              {
+                "panel": "M",
+                "experiment": "定量TEM图像中每μm²脂滴数量。",
+                "comparison": "3月龄与2年龄小鼠。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "正文未报告具体检验方法。"
+              },
+              {
+                "panel": "N",
+                "experiment": "定量TEM图像中脂滴总面积（μm²）。",
+                "comparison": "3月龄与2年龄小鼠。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "正文未报告具体检验方法。"
+              },
+              {
+                "panel": "O",
+                "experiment": "3月龄雄性小鼠肝脏TEM。",
+                "comparison": "雄性年轻肝脏线粒体形态。",
+                "result": "展示雄性年轻小鼠线粒体超微结构。",
+                "statistics": "统计见S–U。"
+              },
+              {
+                "panel": "P",
+                "experiment": "3月龄雌性小鼠肝脏TEM。",
+                "comparison": "雌性年轻肝脏线粒体形态。",
+                "result": "展示雌性年轻小鼠线粒体超微结构。",
+                "statistics": "统计见S–U。"
+              },
+              {
+                "panel": "Q",
+                "experiment": "2年龄雄性小鼠肝脏TEM。",
+                "comparison": "雄性老年与年轻肝脏线粒体形态。",
+                "result": "展示雄性老年小鼠线粒体超微结构改变。",
+                "statistics": "统计见S–U。"
+              },
+              {
+                "panel": "R",
+                "experiment": "2年龄雌性小鼠肝脏TEM。",
+                "comparison": "雌性老年与年轻肝脏线粒体形态。",
+                "result": "展示雌性老年小鼠线粒体超微结构改变。",
+                "statistics": "统计见S–U。"
+              },
+              {
+                "panel": "S",
+                "experiment": "合并男女数据定量每μm²线粒体数量。",
+                "comparison": "3月龄与2年龄，3月龄每性别n=21、2年龄每性别n=25。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "正文未报告具体检验方法。"
+              },
+              {
+                "panel": "T",
+                "experiment": "合并男女数据定量线粒体面积。",
+                "comparison": "3月龄雌性n=1253、雄性n=1309；2年龄雌性n=1018、雄性n=1333。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "正文未报告具体检验方法。"
+              },
+              {
+                "panel": "U",
+                "experiment": "按性别定量嵴评分。",
+                "comparison": "3月龄与2年龄雌雄小鼠。",
+                "result": "老年与年轻组存在差异，具体数值正文未报告。",
+                "statistics": "正文未报告具体检验方法。"
+              },
+              {
+                "panel": "V",
+                "experiment": "Seahorse细胞外通量分析基础氧消耗率（OCR）。",
+                "comparison": "对照与OPA1KO、Mic19（CHCHD3）、Mic25（CHCHD6）缺陷细胞。",
+                "result": "OPA1KO和Mic25缺陷细胞基础呼吸显著降低，Mic19缺陷部分保留。",
+                "statistics": "单因素方差分析加多重比较，* p<0.05、** p<0.01、*** p<0.001、**** p<0.0001。"
+              },
+              {
+                "panel": "W",
+                "experiment": "Seahorse分析备用呼吸能力。",
+                "comparison": "对照与OPA1KO、Mic19、Mic25缺陷细胞。",
+                "result": "OPA1和Mic25缺失细胞备用呼吸能力明显降低。",
+                "statistics": "单因素方差分析加多重比较，阈值同V。"
+              },
+              {
+                "panel": "X",
+                "experiment": "Seahorse分析ATP相关呼吸。",
+                "comparison": "对照与OPA1KO、Mic19、Mic25缺陷细胞。",
+                "result": "OPA1KO和Mic25条件下ATP相关OCR降低，Mic19影响较温和。",
+                "statistics": "单因素方差分析加多重比较，阈值同V。"
+              },
+              {
+                "panel": "Y",
+                "experiment": "Seahorse分析解偶联剂处理后的最大呼吸。",
+                "comparison": "对照与OPA1KO、Mic19、Mic25缺陷细胞。",
+                "result": "所有扰动下最大OCR显著降低，OPA1KO和Mic25缺陷最明显。",
+                "statistics": "单因素方差分析加多重比较，阈值同V。"
+              },
+              {
+                "panel": "Z",
+                "experiment": "Seahorse分析质子漏。",
+                "comparison": "对照与OPA1KO、Mic19、Mic25缺陷细胞。",
+                "result": "质子漏变化有限，部分比较无显著差异。",
+                "statistics": "单因素方差分析加多重比较，阈值同V；ns表示不显著。"
+              }
+            ],
+            "interpretation": "该图将衰老肝脏的脂质储存和线粒体超微结构改变与MICOS缺陷细胞的呼吸功能下降联系起来，支持结构-功能耦合的假设。",
+            "evidence": "证据包括Oil Red O、肝重/体重、mtDNA、胆汁酸和甘油三酯定量，TEM脂滴与线粒体形态定量，以及Seahorse对OPA1KO、Mic19和Mic25缺陷细胞的呼吸参数比较。",
+            "boundary": "形态学和脂质指标的具体效应量正文未逐项报告，部分统计方法未在提供材料中说明；Seahorse实验为细胞模型，不能直接等同于体内衰老表型。"
+          },
+          {
+            "label": "FIGURE 5",
+            "caption_zh": "图5通过全局脂质组学热图、火山图和富集分析展示3月龄与2年龄小鼠肝脏脂质类别及酰基链长度的年龄相关变化。",
+            "what_question": "该图要回答衰老是否伴随肝脏脂质类别和脂质链长度的系统性重编程，以及哪些脂质在老年与年轻肝脏间差异显著。",
+            "how_to_read": "先读A的脂质类别富集热图观察整体模式，再读B火山图定位adjusted p<0.05且fold change绝对值大于1的显著脂质，最后结合C和D判断差异主要集中在哪些脂质类别和链长。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对3月龄与2年龄小鼠肝脏脂质组数据进行脂质类别富集热图展示。",
+                "comparison": "老年与年轻肝脏各脂质类别的相对富集模式。",
+                "result": "热图显示不同脂质类别在年龄组间呈现富集差异。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "B",
+                "experiment": "火山图展示老年与年轻肝脏间脂质表达差异，标注adjusted p<0.05且fold change绝对值大于1的显著脂质。",
+                "comparison": "2年龄相对3月龄的脂质fold change与显著性。",
+                "result": "部分脂质达到adjusted p<0.05且fold change绝对值大于1。",
+                "statistics": "adjusted p<0.05且fold change绝对值大于1。"
+              },
+              {
+                "panel": "C",
+                "experiment": "脂质类别富集分析比较3月龄与2年龄肝脏。",
+                "comparison": "老年与年轻肝脏的脂质类别富集。",
+                "result": "显示年龄相关脂质类别变化，具体类别正文未报告。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "D",
+                "experiment": "脂质链长度富集分析比较3月龄与2年龄肝脏。",
+                "comparison": "老年与年轻肝脏的脂质酰基链长度分布。",
+                "result": "显示年龄相关链长度变化，具体链长正文未报告。",
+                "statistics": "正文未报告具体统计量。"
+              }
+            ],
+            "interpretation": "该图提示衰老伴随肝脏脂质类别和酰基链长度的全局重编程，与老年肝脏脂质代谢改变相一致。",
+            "evidence": "证据来自3月龄与2年龄小鼠肝脏的质谱脂质组学，火山图采用adjusted p<0.05且fold change绝对值大于1作为显著标准。",
+            "boundary": "提供的图注在D之后被截断，未给出样本量、具体脂质类别和链长效应值；脂质组学为相关性观察，不能单独证明MICOS失调导致脂质改变。"
+          },
+          {
+            "label": "FIGURE 6",
+            "caption_zh": "图6在提供的材料中仅有标题“衰老相关MICOS复合体失调损害肝脏线粒体三维结构与代谢稳态”的图号占位，正文图注和结果未给出该图各面板的具体内容、实验条件、样本量或统计阈值，因此无法据现有材料逐面板解读。",
+            "what_question": "该图原本要回答衰老如何通过MICOS复合体失调影响肝脏线粒体三维结构和代谢稳态，但提供材料未包含其面板说明，具体科学问题无法从现有图注确认。",
+            "how_to_read": "由于提供的图注在FIGURE 5处截断，FIGURE 6没有可读的面板标签、坐标轴说明或统计标注；读者只能依据正文中SBF-SEM、Amira三维重建和质谱分析的一般描述理解其可能主题，不能据此推断任何具体面板结果。",
+            "panel_reading": [
+              {
+                "panel": "未提供",
+                "experiment": "提供材料未包含FIGURE 6的面板说明和实验条件。",
+                "comparison": "正文未报告。",
+                "result": "正文未报告。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "在现有材料范围内，只能确认该图属于全文图序中的第6项，不能对其展示的线粒体三维结构或代谢指标作具体解释。",
+            "evidence": "正文提到使用SBF-SEM、Amira三维重建和质谱分析评估MICOS复合体，但未提供FIGURE 6的图注、面板标签或对应结果数值。",
+            "boundary": "由于图注缺失，任何关于FIGURE 6具体面板、效应方向或统计显著性的陈述都缺乏材料支持；应明确标注为正文未报告，避免补造。"
+          }
+        ]
+      },
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    "doi:10.1002/tpg2.70352": {
+      "id": "doi:10.1002/tpg2.70352",
+      "title": "Transcriptional architecture underlying development, adaptation, and domestication in Northern Wild Rice (Zizania palustris L.).",
+      "authors": [
+        "Banting MDM",
+        "Haas M",
+        "Coronejo S",
+        "McGilp L",
+        "Shannon LM",
+        "Kimball J"
+      ],
+      "journal": "The plant genome",
+      "year": "2026",
+      "doi": "10.1002/tpg2.70352",
+      "pmcid": "PMC13853075",
+      "pmid": "43162249",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1002/tpg2.70352",
+        "https://europepmc.org/articles/PMC13853075",
+        "https://europepmc.org/articles/PMC13853075?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 10,
+      "relevance_evidence": [
+        "aging: senescence",
+        "multiomics: transcriptom"
+      ],
+      "figures": [
+        {
+          "label": "FIGURE 1",
+          "caption": "Global transcriptome relationships and differential expression across Zizania palustris tissues. (A) Pairwise Pearson correlation heatmap of 20 tissues based on variance‐stabilized expression values. (B) Principal component analysis (PCA) of transcriptomes from 20 tissues, color‐coded by tissue type.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g007.webp",
+          "local_url": "generated/assets/PMC13853075/fig-01.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-01.webp",
+          "asset_bytes": 78546,
+          "asset_sha256": "9ce9861656ebcad61021cd01bd1b860849b9ab05c310f818d8271ce057796322",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 2",
+          "caption": "Tissue‐by‐tissue differential expression matrix; upper and lower triangles show the number of upregulated and downregulated genes, respectively, in each pairwise comparison. DEGs, differentially expressed genes.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g002.webp",
+          "local_url": "generated/assets/PMC13853075/fig-02.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-02.webp",
+          "asset_bytes": 78502,
+          "asset_sha256": "3dfbe26b450453e2df6f7a462e5eda345bf0c13a37bd401be9873f227b8a3334",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 3",
+          "caption": "K ‐means clustering of all expressed genes in 19 clusters based on variance‐stabilized expression values across 20 tissues. Each panel represents one cluster, with individual gene expression profiles in gray and the cluster centroid in blue.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g009.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g009.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g009.webp",
+          "local_url": "generated/assets/PMC13853075/fig-03.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-03.webp",
+          "asset_bytes": 76908,
+          "asset_sha256": "7bc6feef74555e019eefc4981bf1e6ee3bcc65cf8ecea50f026e3e3519c9a214",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 4",
+          "caption": "Co‐expression modules and their tissue‐specific expression across the Zizania palustris developmental atlas. (A) Clustered heatmap of the eight weighted gene co‐expression network analysis (WGCNA) module eigengenes (ME0–ME7) across the 20 tissue and developmental stage groups. Cell color gives the mean module eigengene per group as a z‐score across groups (red high, blue low); rows are ordered by hierarchical clustering of the eigengene profiles (dendrogram at left), and the top color bar keys each column to its tissue group. (B) Per‐module mean eigengene profiles for the same eight modules, shown as z‐scores across the 20 tissue groups (bars, mean ± SE); bar color denotes tissue group as in the shared key below",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g003.webp",
+          "local_url": "generated/assets/PMC13853075/fig-04.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-04.webp",
+          "asset_bytes": 47024,
+          "asset_sha256": "5dd4b7672637af41dcdc2c50e14923d124495be5a81b005d3e63186e937426cc",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 5",
+          "caption": "Differential gene expression, functional enrichment, and hormone‐associated transcriptional patterns during seed dormancy transitions in Zizania palustris. (A) Venn diagram showing overlaps among differentially expressed genes (DEGs) in whole‐seed contrasts: ripe versus dormant, stratified versus germinating, germinating versus ripe, and dormant versus stratified. (B) DEG overlaps in embryo and endosperm tissue contrasts: dormant embryo versus stratified embryo versus dormant endosperm, stratified embryo versus stratified endosperm, and dormant endosperm versus stratified endosperm. (C) Gene ontology enrichment among upregulated DEGs in whole seeds, (D) embryo, and endosperm tissues.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g005.webp",
+          "local_url": "generated/assets/PMC13853075/fig-05.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-05.webp",
+          "asset_bytes": 58044,
+          "asset_sha256": "30e3c39803d94145294756fddd3376a9f03ba323706601ff50065475ad4bf6cb",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 6",
+          "caption": "Heatmaps of differentially expressed genes (DEGs) related to (A) abscisic acid (ABA), (B) gibberellin (GA), (C) cytokinin (CK), (D) jasmonic acid (JA), and € ethylene (ETH) pathways. Expression values are variance‐stabilized counts (DESeq2). Genes shown are differentially expressed in at least one contrast across the whole seed, embryo, or endosperm.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g001.webp",
+          "local_url": "generated/assets/PMC13853075/fig-06.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-06.webp",
+          "asset_bytes": 163236,
+          "asset_sha256": "0d17dcfc5cec76e9c85788da1595ea8ec50a5ae1b43b2e8dc73e443cf5aa5395",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 7",
+          "caption": "Transcriptome changes during leaf development and evolutionary analysis of an senescence‐related gene 1 ( SRG1 ) homolog in Zizania palustris ). Differential expression analysis between developmental leaf stages using DESeq2. Volcano plots show pairwise comparisons for floating versus submerged leaf (A), aerial versus floating leaf (B), and flag versus aerial leaf (C). Genes meeting both thresholds (|log2 fold change| ≥ 2 and adjusted p ‐value < 0.05) are shown in teal; genes meeting only the fold change or p ‐value threshold are shown in yellow, respectively. (D) Venn diagram showing the number of differentially expressed genes (DEGs) that are shared and unique across three leaf contrast€(E) Heatmap of variance‐stabilized expression values for selected DEGs in the transition from submerged to floating leaves.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g008.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g008.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g008.webp",
+          "local_url": "generated/assets/PMC13853075/fig-07.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-07.webp",
+          "asset_bytes": 51730,
+          "asset_sha256": "04943e633163f98fefacc8ac18e90cc70319e218c4df3b08dbd48da0332c16f2",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 8",
+          "caption": "Expression of seed shattering orthologs across Zizania palustris tissues. Heatmap of variance‐stabilized expression (vst) for orthologs of known Oryza sativa shattering genes across 20 tissues. Tissues span vegetative, reproductive, and seed developmental stages.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g004.webp",
+          "local_url": "generated/assets/PMC13853075/fig-08.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-08.webp",
+          "asset_bytes": 49226,
+          "asset_sha256": "137f3552ee7960e40369665476117c62d82aa3cf8c36a384a7c81b4b15750347",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 9",
+          "caption": "Predicted regulatory links among seed‐shattering orthologs. Focused subnetwork of high‐confidence GENIE3 edges (top 1% by importance) connecting Zizania palustris orthologs of rice shattering genes. Nodes are labeled by ortholog name with locus ID below; fill color indicates regulator transcription‐factor family (MYB [myeloblastosis], green; YABBY, purple; TALE, pink; SBP [SQUAMOSA PROMOTER‐BINDING PROTEIN], blue), and open circles are target‐only genes. Arrows point from regulator to predicted target, with reciprocal pairs shown as opposed arrows. TF, transcription factor.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13853075.1/TPG2-19-e70352-g006.webp",
+          "local_url": "generated/assets/PMC13853075/fig-09.webp",
+          "asset_path": "generated/assets/PMC13853075/fig-09.webp",
+          "asset_bytes": 24270,
+          "asset_sha256": "45b17de2d7abfbf508c90156a21b7f46027b1469132731034f2787aa17ec0b75",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "4.3",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-12T15:39:59Z"
+      },
+      "journal_display": "The plant genome（IF 4.3；JCR SCI Q1）",
+      "updated_at": "2026-12-12T15:45:50Z",
+      "article": {
+        "title_zh": "北方野生稻转录组图谱：从深休眠、水生—陆生转变到驯化性状的调控架构",
+        "lead": "北方野生稻（Zizania palustris L.）是北美原产的水生禾草，也是栽培稻（Oryza sativa）的作物野生近缘种。该研究构建了覆盖20种组织、6个主要发育阶段的转录组图谱，系统刻画了种子深休眠与解除、叶片水生到陆生转变，以及全基因组复制后落粒相关基因同源拷贝的表达分化。",
+        "background": "北方野生稻具有生态、文化和农业价值，但其种子顽拗性强、休眠深，难以用常规种子库保存。作为水稻的近缘种，它也是理解禾本科适应性演化与驯化性状的重要材料。此前该物种缺乏跨组织、跨发育阶段的系统表达图谱，限制了对休眠、叶片发育和落粒等性状的分子解析。",
+        "research_question": "该研究要回答三个问题：第一，北方野生稻在20种组织和主要发育阶段中的全局转录组结构如何？第二，种子休眠建立与解除、叶片从沉水到气生及旗叶形成过程中，哪些基因表达程序和激素通路发生转变？第三，全基因组复制后，水稻落粒基因的同源拷贝在北方野生稻中是否出现旁系同源基因与组织特异的表达分化？",
+        "study_design": "研究使用栽培北方野生稻品种Itasca-C12，该基因型约15%杂合，并已用于参考基因组组装。2022年冬季在明尼苏达大学植物生长设施中培养160株植物，按物候阶段采集20种组织，包括叶、茎、根、雌雄花器官和种子，每种组织设2–3个生物学重复，共55个样本。每个重复来自同一发育阶段和组织类型的独立植株，并独立完成RNA提取、建库和测序。",
+        "methods": "研究材料为栽培北方野生稻品种Itasca-C12，参考基因组为GCA_019279435.1（ASM1927943v1）。采后种子在1–3°C蒸馏水中黑暗保存约1年；2022年冬季培养160株，采集20种组织、55个样本，每组织2–3个生物学重复。RNA用Qiagen RNeasy试剂盒提取，经Nanodrop质检后于明尼苏达大学基因组中心用Illumina TruSeq stranded mRNA试剂盒和56个独特双索引建库，在NovaSeq平台进行150 bp双端测序。原始数据用FastQC v0.11.9质控，Trimmomatic v0.39去低质量读段和接头，how_are_we_stranded_here v1.0.1判定链特异性，BBTools的BBDuk以k-mer长度27和SILVA v38.1数据库去除rRNA，再次FastQC质检。高质量读段用HISAT2 v2.2.11比对到参考基因组，SAMtools v1.16.1排序、转BAM并建索引，StringTie v2.2.1组装转录本并以TPM定量，再用prepDE.py转换为基因水平计数；未特别说明时使用默认参数。计数经tximport导入R并做方差稳定化转换，用DESeq2做差异表达分析，Benjamini–Hochberg校正得到padj，默认独立过滤和Cook距离剔除极端值，全样本非零计数基因保留。差异基因阈值为|log2 fold change|≥2且padj<0.05。用DESeq2的plotPCA和ggplot2 v3.5.1做PCA，用归一化表达值计算Pearson相关并转为距离矩阵，以hclust层次聚类、pheatmap可视化。功能注释用TransDecoder v5.7.1预测编码序列，HMMER v3.4比对Pfam release 37.1，BLASTP比对NCBI非冗余蛋白库，并进行GO富集。",
+        "results": "测序共获得约18亿条高质量双端读段，平均96.23%比对到参考基因组，约合每样本3380万条比对读段。以至少一种组织TPM≥1为标准，共鉴定38,777个表达基因，而此前首个转录组组装预测46,491个蛋白编码基因。低至中等表达（TPM≥1且<10）最常见于成熟种子、休眠种子和雌穗，茎和穗中高表达基因比例最高。层次聚类和PCA均分出两大支：种子相关组织与营养、生殖器官分离，PC1解释78.43%方差，PC2解释6.12%方差并区分两支内的发育阶段。种子支内沿发育梯度聚类，从成熟种子（开始休眠）到休眠种子、胚和胚乳，再到层积（非休眠）种子、胚和胚乳，最后是萌发种子；另一支从根开始，依次为胚芽鞘、沉水叶、早中晚期孕穗茎、雌雄穗，最后是气生叶。组织间两两比较共鉴定26,115个独特差异基因，种子与其他组织的差异基因数最多；所有样本组内生物学重复的平均Pearson相关系数为0.89，仅有两个重复的三组相关系数为0.89–0.92。k-means将表达基因分为19个簇，簇数由gap statistic支持。种子相关簇10–12对应从种子充实到休眠的连续转变：簇12富集种子、果实和生殖结构发育，簇10富集营养储藏、糖原合酶和葡萄糖基转移酶活性，簇11在休眠胚和胚乳中高表达并富集染色质压缩过程。营养相关簇13、14、16、17、19在叶和茎中中高表达，富集氧化应激、光合和光响应功能；簇17在沉水叶、胚芽鞘和早期茎中强表达，富集翻译、核糖体生物发生和rRNA加工。穗特异程序为簇4，富集类异戊二烯和类固醇生物合成；簇18在各组织普遍高表达，富集核糖体和翻译功能，符合管家基因特征。tau指数分析显示约1926个基因（5%）高度组织特异（τ≥0.85），以雄穗（604）、胚芽鞘（427）和浮叶（346）最多，休眠和层积种子最少；767个基因在所有组织表达（TPM≥1），为候选管家基因，按CoV×MFC排序得到192个稳健候选，多集中于簇18。WGCNA在无需预设簇数的情况下检出7个共表达模块ME1–ME7（240–11,939个基因）及未分配基因的灰色模块ME0（9352个基因），7个模块经Benjamini–Hochberg校正后均与组织身份显著相关。ME2（5704个基因）在胚、胚乳和种子中特征值正、在叶、穗、根和茎中接近零；ME1（11,939个基因）在叶和茎中为正，样本分辨率下由气生叶、旗叶和浮叶驱动而非沉水叶；ME4（913个基因）在穗中最高，样本分辨率下特异于雄穗（特征值载荷0.68）而非雌穗（0.15）。种子休眠转变中，整粒种子休眠与层积比较有2865个差异基因，层积与萌发比较有6727个，成熟与休眠比较有4647个。GO富集显示，成熟到休眠上调基因富集29个条目，涉及核小体组装、组蛋白修饰和DNA包装；休眠到层积仅6个条目，包括碳水化合物代谢、细胞壁重组和氧化还原酶活性；层积到萌发富集37个条目，涉及翻译激活、核糖体组装、蛋白折叠、RNA代谢和线粒体基因表达；萌发与成熟比较富集8个条目，涉及光合、次生代谢和硫化合物代谢。胚与胚乳在休眠阶段有610个差异基因、仅1个富集条目，层积后扩大到2346个差异基因和8个富集条目；胚内层积与休眠比较有2250个差异基因，富集类黄酮生物合成、脂质储存、端粒组织和激素调控。",
+        "limitations": "研究仅使用一个栽培品种Itasca-C12，且该个体约15%杂合，部分组织只有两个生物学重复，限制了等位基因特异表达和重复间变异的分辨能力。表达基因判定依赖TPM≥1阈值，差异基因阈值也较严格，可能遗漏低丰度或小幅变化基因。GO富集和共表达网络均为相关性推断，GENIE3调控边为预测结果，需要实验验证。此外，图谱覆盖20种组织但未涵盖所有发育时间点，野生群体与栽培群体间的比较也未纳入。",
+        "takeaways": "该研究提供了北方野生稻首个跨20种组织、6个发育阶段的转录组图谱，鉴定38,777个表达基因、26,115个组织间差异基因和19个表达簇。种子休眠建立伴随染色质重塑，层积期变化有限而靶向，萌发期则表现为广泛的翻译和代谢激活，ABA、GA和乙烯通路随之重编程。叶片发育呈现从沉水期缺氧响应到气生期细胞壁重塑、氧化还原和光合的阶段性重编程，SRG1分化成为叶片发育的特征。落粒基因的重复同源拷贝表现出旁系同源与组织特异的表达，符合全基因组复制后的亚功能化。图谱还提供组织特异模块和稳定管家基因候选，可用于表达归一化和候选基因优先级排序。",
+        "figure_notes": [
+          {
+            "label": "FIGURE 1",
+            "caption_zh": "北方野生稻组织的全局转录组关系与差异表达。（A）基于方差稳定化表达值的20种组织两两Pearson相关热图；（B）20种组织转录组的PCA，按组织类型着色。",
+            "what_question": "20种组织和发育阶段的全局转录组结构如何？样本是否按组织类型和发育阶段聚类？",
+            "how_to_read": "先看A的相关热图，颜色越接近表示样本间表达谱越相似，观察是否形成种子与营养/生殖两大块；再看B的PCA，横轴PC1、纵轴PC2，按组织类型着色判断分离方向。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对20种组织的方差稳定化表达值计算两两Pearson相关并绘制热图。",
+                "comparison": "组织间与组织内的表达谱相似性比较。",
+                "result": "正文报告层次聚类识别出两个主要分支，将种子相关组织与营养和生殖器官分开；所有样本组内生物学重复的平均Pearson相关系数为0.89。",
+                "statistics": "正文未报告热图各格的具体相关系数及聚类显著性检验。"
+              },
+              {
+                "panel": "B",
+                "experiment": "对20种组织转录组做PCA，按组织类型着色。",
+                "comparison": "不同组织与发育阶段在PC1和PC2上的分布。",
+                "result": "PC1解释78.43%方差并分开两大分支，PC2解释6.12%方差并区分两支内的发育阶段；种子支内沿成熟种子、休眠种子、胚和胚乳、层积种子、胚和胚乳、萌发种子的梯度排列，另一支依次为根、胚芽鞘、沉水叶、孕穗茎、雌雄穗和气生叶。",
+                "statistics": "正文报告PC1方差78.43%、PC2方差6.12%，未报告其他主成分及统计检验。"
+              }
+            ],
+            "interpretation": "全局转录组首先按种子与非种子组织分化，其次按发育阶段细化，说明该图谱捕获了组织身份和发育进程两条主轴。",
+            "evidence": "证据为层次聚类和PCA的一致分群，以及组内重复平均相关系数0.89。",
+            "boundary": "PCA和相关性仅反映整体表达相似性，不能直接说明因果调控关系；具体基因贡献正文未报告。"
+          },
+          {
+            "label": "FIGURE 2",
+            "caption_zh": "组织间两两差异表达矩阵；上三角和下三角分别显示每次两两比较中上调基因数和下调基因数。DEGs为差异表达基因。",
+            "what_question": "哪些组织对之间差异表达最强？种子组织与其他组织的差异是否最大？",
+            "how_to_read": "矩阵的行列均为组织，先定位种子相关行列，观察其与其他组织交叉格的颜色深浅和数值大小；上三角读上调基因数，下三角读下调基因数，注意对角线为自身比较。",
+            "panel_reading": [
+              {
+                "panel": "全图",
+                "experiment": "对20种组织进行两两差异表达分析，阈值|log2 fold change|≥2且padj<0.05，统计上调和下调基因数。",
+                "comparison": "各组织对之间的差异基因数量比较，重点为种子与其他组织。",
+                "result": "共鉴定26,115个独特差异基因，种子与其他组织类型之间的差异基因数最多；矩阵上三角为上调基因数、下三角为下调基因数。",
+                "statistics": "差异基因阈值为|log2 fold change|≥2且Benjamini–Hochberg校正padj<0.05；各格具体数值正文未逐一报告。"
+              }
+            ],
+            "interpretation": "种子组织在转录组上与其他组织差异最大，与其独特的休眠和储藏程序一致，也提示种子样本在跨组织比较中需要单独归一化。",
+            "evidence": "证据为26,115个独特差异基因及种子相关比较的差异基因数最多。",
+            "boundary": "差异基因数量受表达水平、重复数和阈值影响，数量多不等于功能重要性高；具体组织对的数值正文未报告。"
+          },
+          {
+            "label": "FIGURE 3",
+            "caption_zh": "基于20种组织方差稳定化表达值，将全部表达基因分为19个k-means簇。每个面板为一个簇，灰色为单个基因表达谱，蓝色为簇中心。",
+            "what_question": "表达基因可归为哪些组织或阶段特异的表达程序？各簇对应什么功能？",
+            "how_to_read": "逐面板观察蓝色簇中心的峰出现在哪些组织列，再结合正文对各簇的GO富集描述判断其功能归属；灰色线条的离散程度反映簇内基因表达的一致性。",
+            "panel_reading": [
+              {
+                "panel": "簇10–12",
+                "experiment": "对表达基因做k-means聚类，簇数由gap statistic支持，并对各簇做GO富集。",
+                "comparison": "种子相关簇在不同种子发育阶段的表达比较。",
+                "result": "簇12富集种子、果实和生殖结构发育；簇10富集营养储藏、糖原合酶和葡萄糖基转移酶活性；簇11在休眠胚和胚乳中高表达并富集染色质压缩过程。",
+                "statistics": "正文报告簇数由gap statistic支持，未报告各簇富集的校正p值。"
+              },
+              {
+                "panel": "簇13、14、16、17、19",
+                "experiment": "同上k-means聚类与GO富集。",
+                "comparison": "营养器官相关簇在叶和茎中的表达比较。",
+                "result": "这些簇在叶和茎中中高表达，富集氧化应激、光合和光响应功能；簇17在沉水叶、胚芽鞘和早期茎中强表达，富集翻译、核糖体生物发生和rRNA加工。",
+                "statistics": "正文未报告各簇富集分析的校正p值。"
+              },
+              {
+                "panel": "簇4与簇18",
+                "experiment": "同上k-means聚类与GO富集。",
+                "comparison": "穗特异簇与普遍高表达簇的功能比较。",
+                "result": "簇4为穗特异程序，富集类异戊二烯和类固醇生物合成；簇18在各组织普遍高表达，富集核糖体和翻译功能，符合管家基因特征。",
+                "statistics": "正文未报告具体统计量。"
+              }
+            ],
+            "interpretation": "k-means将表达基因解析为种子、营养器官、穗和管家基因等程序，说明该图谱可分解出组织与阶段特异的转录模块。",
+            "evidence": "证据为19个簇的簇中心模式及相应GO富集结果，tau指数分析也支持组织特异性。",
+            "boundary": "聚类结果依赖方差稳定化表达矩阵和簇数选择，簇的生物学命名基于GO富集推断，需实验验证。"
+          },
+          {
+            "label": "FIGURE 4",
+            "caption_zh": "共表达模块及其在北方野生稻发育图谱中的组织特异表达。（A）8个WGCNA模块特征值（ME0–ME7）在20个组织和发育阶段组中的聚类热图，颜色为组间z分数；（B）同样8个模块在各组织组的平均特征值谱，以z分数表示（柱为均值±标准误），柱色表示组织组。",
+            "what_question": "不预设簇数的无监督网络方法能否重现k-means识别的组织程序？哪些模块对应种子、气生叶和雄穗？",
+            "how_to_read": "先看A左侧树状图了解模块间关系，再沿行观察红色高值集中在哪些组织列；B用柱高和误差线确认各模块在20个组织组的平均特征值及变异。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对同一方差稳定化表达矩阵做WGCNA，得到ME1–ME7及灰色模块ME0，并检验模块特征值与8类组织身份的关联。",
+                "comparison": "各模块特征值在不同组织组间的z分数比较。",
+                "result": "7个共表达模块经Benjamini–Hochberg校正后均与组织身份显著相关；ME2在胚、胚乳和种子中为正，ME1在叶和茎中为正，ME4在穗中最高。",
+                "statistics": "Benjamini–Hochberg校正后显著；正文未报告具体校正p值。"
+              },
+              {
+                "panel": "B",
+                "experiment": "计算各模块在20个组织组的平均特征值并以z分数展示，柱为均值±标准误。",
+                "comparison": "模块在种子、叶、穗、根和茎等组织组间的平均特征值比较。",
+                "result": "ME2（5704个基因）载荷于种子组织，在叶、穗、根和茎中接近零；ME1（11,939个基因）载荷于气生营养组织，样本分辨率下由气生叶、旗叶和浮叶驱动而非沉水叶；ME4（913个基因）特异于雄穗（载荷0.68）而非雌穗（0.15）。",
+                "statistics": "正文报告ME4雄穗载荷0.68、雌穗0.15，其余模块载荷未报告。"
+              }
+            ],
+            "interpretation": "无监督WGCNA在无需预设簇数的情况下重现了k-means识别的种子、气生叶和雄穗程序，说明这些转录程序得到多种聚类方法支持。",
+            "evidence": "证据为7个模块均与组织身份显著相关，以及ME2、ME1和ME4的组织特异载荷模式。",
+            "boundary": "模块特征值关联为相关性分析，不能确定调控方向；ME0为未分配基因集合，不构成独立生物学模块。"
+          },
+          {
+            "label": "FIGURE 5",
+            "caption_zh": "北方野生稻种子休眠转变中的差异表达、功能富集和激素相关转录模式。（A）整粒种子比较的DEG韦恩图：成熟对休眠、层积对萌发、萌发对成熟、休眠对层积；（B）胚和胚乳比较的DEG重叠；（C）整粒种子、（D）胚和胚乳中上调DEG的GO富集。",
+            "what_question": "种子休眠建立、冷层积和萌发各阶段的差异基因与功能富集有何不同？胚与胚乳的发育轨迹是否分化？",
+            "how_to_read": "先看A和B的韦恩图了解各比较间共享和特异的DEG数量，再看C和D的GO富集条目，按休眠建立、层积和萌发三个阶段对应解读。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对整粒种子的休眠、层积、萌发和成熟阶段做两两差异表达分析并绘制韦恩图。",
+                "comparison": "成熟对休眠、休眠对层积、层积对萌发、萌发对成熟四组比较。",
+                "result": "休眠与层积比较有2865个DEG，层积与萌发比较有6727个，成熟与休眠比较有4647个。",
+                "statistics": "阈值为|log2 fold change|≥2且padj<0.05。"
+              },
+              {
+                "panel": "B",
+                "experiment": "对胚和胚乳组织做差异表达比较并展示DEG重叠。",
+                "comparison": "休眠胚对层积胚、休眠胚乳对层积胚乳、休眠胚对休眠胚乳、层积胚对层积胚乳等比较。",
+                "result": "休眠阶段胚与胚乳相差610个DEG，层积后扩大到2346个DEG；胚内层积与休眠比较有2250个DEG。",
+                "statistics": "阈值为|log2 fold change|≥2且padj<0.05。"
+              },
+              {
+                "panel": "C",
+                "experiment": "对整粒种子各比较中的上调DEG做GO富集。",
+                "comparison": "休眠建立、层积和萌发三个转变的富集条目比较。",
+                "result": "成熟对休眠富集29个条目，涉及核小体组装、组蛋白修饰和DNA包装；休眠对层积仅6个条目，包括碳水化合物代谢、细胞壁重组和氧化还原酶活性；层积对萌发富集37个条目，涉及翻译激活、核糖体组装、蛋白折叠、RNA代谢和线粒体基因表达；萌发对成熟富集8个条目，涉及光合、次生代谢和硫化合物代谢。",
+                "statistics": "正文报告富集条目数，未报告具体校正p值。"
+              },
+              {
+                "panel": "D",
+                "experiment": "对胚和胚乳上调DEG做GO富集。",
+                "comparison": "休眠与层积阶段胚和胚乳的富集条目比较。",
+                "result": "休眠阶段胚与胚乳仅1个富集条目，层积后增至8个；胚内层积对休眠富集类黄酮生物合成、脂质储存、端粒组织和激素调控。",
+                "statistics": "正文未报告具体校正p值。"
+              }
+            ],
+            "interpretation": "种子休眠建立以染色质重塑为特征，冷层积变化有限但靶向，萌发则表现为翻译和代谢的广泛激活，胚与胚乳在层积后出现明显组织特异重编程。",
+            "evidence": "证据为各比较的DEG数量和GO富集条目，以及胚与胚乳差异随层积扩大的模式。",
+            "boundary": "GO富集基于上调DEG，未涵盖下调基因；富集条目数不能直接等同于效应大小，具体激素通路的因果作用需功能实验验证。"
+          },
+          {
+            "label": "FIGURE 6",
+            "caption_zh": "与（A）脱落酸（ABA）、（B）赤霉素（GA）、（C）细胞分裂素（CK）、（D）茉莉酸（JA）和（E）乙烯（ETH）通路相关的差异表达基因热图。表达值为方差稳定化计数（DESeq2）。所示基因在整粒种子、胚或胚乳的至少一个比较中差异表达。",
+            "what_question": "种子休眠与解除过程中，ABA、GA、CK、JA和乙烯通路的基因表达如何随组织和阶段变化？",
+            "how_to_read": "按A–E逐通路观察热图，先看行（基因）在哪些组织阶段列呈高表达或低表达，再比较整粒种子、胚和胚乳之间的模式差异；颜色为方差稳定化计数，注意这是相对表达而非绝对丰度。",
+            "panel_reading": [
+              {
+                "panel": "A–E",
+                "experiment": "对整粒种子、胚和胚乳中至少一个比较差异表达的激素通路相关基因绘制方差稳定化表达热图。",
+                "comparison": "ABA、GA、CK、JA和乙烯通路基因在种子不同发育阶段及组织间的表达比较。",
+                "result": "正文指出种子组织显示ABA、GA和乙烯通路的变化，构成该顽拗性物种深休眠及其解除的激素基础；各通路具体基因的表达方向正文未逐一报告。",
+                "statistics": "基因筛选基于至少一个比较的差异表达，阈值为|log2 fold change|≥2且padj<0.05；热图具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "激素通路基因在种子不同阶段和胚、胚乳间呈现重编程，支持ABA、GA和乙烯参与深休眠建立与解除的假说。",
+            "evidence": "证据为差异表达激素通路基因的热图模式及正文对ABA、GA和乙烯通路的描述。",
+            "boundary": "热图为方差稳定化相对表达，不能直接反映激素含量；通路归属基于同源注释，因果调控关系未验证。"
+          },
+          {
+            "label": "FIGURE 7",
+            "caption_zh": "北方野生稻叶片发育中的转录组变化及衰老相关基因1（SRG1）同源基因的演化分析。用DESeq2做叶片发育阶段间差异表达分析。火山图显示浮叶对沉水叶（A）、气生叶对浮叶（B）、旗叶对气生叶（C）的两两比较；同时满足|log2 fold change|≥2和padj<0.05的基因标为青色，仅满足其一者标为黄色。（D）三个叶片比较间共享和特有DEG数的韦恩图。（E）沉水叶向浮叶转变中部分DEG的方差稳定化表达热图。",
+            "what_question": "叶片从沉水到浮叶、气生叶和旗叶的转变中，哪些基因和程序发生阶段特异重编程？SRG1同源基因是否分化？",
+            "how_to_read": "先看A–C火山图判断各转变的差异基因数量和方向，再看D韦恩图了解共享与特有DEG，最后看E热图确认沉水到浮叶转变中的关键基因表达模式。",
+            "panel_reading": [
+              {
+                "panel": "A–C",
+                "experiment": "用DESeq2对浮叶对沉水叶、气生叶对浮叶、旗叶对气生叶做差异表达分析并绘制火山图。",
+                "comparison": "三个相邻叶片发育阶段的两两比较。",
+                "result": "正文报告叶片发育呈阶段特异重编程，从沉水组织的缺氧响应程序转向水生—气生转变中的细胞壁重塑和氧化还原调控，光合和碳水化合物代谢定义旗叶；各比较的具体DEG数正文未报告。",
+                "statistics": "阈值为|log2 fold change|≥2且padj<0.05；火山图具体基因数正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "对三个叶片比较的DEG做韦恩图分析。",
+                "comparison": "浮叶对沉水叶、气生叶对浮叶、旗叶对气生叶三组DEG的共享与特有部分。",
+                "result": "正文未报告各区域的具体DEG数量。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "绘制沉水叶向浮叶转变中部分DEG的方差稳定化表达热图。",
+                "comparison": "所选DEG在沉水叶与浮叶间的表达比较。",
+                "result": "正文报告该转变涉及从缺氧响应到细胞壁重塑和氧化还原调控的程序转变，SRG1分化是北方野生稻叶片发育的特征；热图具体基因名单正文未报告。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "叶片发育由沉水期缺氧适应逐步转向气生期的细胞壁、氧化还原和光合程序，旗叶具有独特的光合和碳水化合物代谢特征，SRG1同源基因分化参与其中。",
+            "evidence": "证据为三个叶片阶段比较的差异表达结果、GO功能描述及SRG1演化分析。",
+            "boundary": "火山图和热图仅展示差异表达，SRG1的功能分化基于表达和演化推断，需功能实验验证；具体DEG数和统计量正文未报告。"
+          },
+          {
+            "label": "FIGURE 8",
+            "caption_zh": "种子落粒同源基因在北方野生稻各组织中的表达。热图显示已知水稻落粒基因的直系同源基因在20种组织中的方差稳定化表达（vst），组织涵盖营养、生殖和种子发育阶段。",
+            "what_question": "水稻已知落粒基因在北方野生稻中的同源拷贝是否表现出组织特异和旁系同源特异的表达？",
+            "how_to_read": "按行观察每个落粒基因同源拷贝在20种组织列中的表达高低，重点比较同一基因的多个重复同源拷贝是否在不同组织或阶段呈现不同模式。",
+            "panel_reading": [
+              {
+                "panel": "全图",
+                "experiment": "对水稻已知落粒基因的北方野生稻直系同源基因绘制跨20种组织的方差稳定化表达热图。",
+                "comparison": "不同落粒同源基因及同一基因重复拷贝在营养、生殖和种子组织间的表达比较。",
+                "result": "正文报告生殖组织表达已知落粒基因的重复同源拷贝，且调控存在分化，符合全基因组复制后的亚功能化；各基因具体表达值正文未报告。",
+                "statistics": "表达值为方差稳定化计数，正文未报告差异表达统计量。"
+              }
+            ],
+            "interpretation": "落粒基因的重复同源拷贝在生殖组织中表达并出现调控分化，提示全基因组复制后的亚功能化可能塑造了北方野生稻的落粒性状。",
+            "evidence": "证据为落粒同源基因跨组织表达热图及正文对旁系同源分化的描述。",
+            "boundary": "表达分化不等同于功能分化，落粒表型与基因功能的关系需遗传实验验证；具体表达值和统计量正文未报告。"
+          },
+          {
+            "label": "FIGURE 9",
+            "caption_zh": "种子落粒同源基因间预测的调控联系。展示连接北方野生稻水稻落粒基因直系同源基因的高置信GENIE3边（按重要性排序前1%）聚焦子网络。节点以同源基因名标注，下方为位点ID；填充色表示调控转录因子家族（MYB为绿色，YABBY为紫色，TALE为粉色，SBP为蓝色），空心圆为仅作为靶标的基因。箭头由调控因子指向预测靶标，互为调控的对以相反箭头表示。TF为转录因子。",
+            "what_question": "落粒同源基因之间是否存在预测的转录调控关系？哪些转录因子家族参与？",
+            "how_to_read": "先看节点颜色识别调控转录因子家族，再沿箭头方向追踪调控因子到靶标的关系，注意空心圆为仅靶标基因，双向箭头表示互为调控。",
+            "panel_reading": [
+              {
+                "panel": "全图",
+                "experiment": "用GENIE3推断落粒同源基因间的调控网络，保留重要性前1%的高置信边构建聚焦子网络。",
+                "comparison": "不同转录因子家族节点与靶标基因间的预测调控连接比较。",
+                "result": "网络包含MYB、YABBY、TALE和SBP等转录因子家族的调控节点及仅靶标基因，并存在互为调控的配对；具体边数和重要性值正文未报告。",
+                "statistics": "边筛选为GENIE3重要性前1%，正文未报告具体阈值数值和显著性检验。"
+              }
+            ],
+            "interpretation": "落粒同源基因可能处于MYB、YABBY、TALE和SBP等转录因子的调控网络中，为落粒性状的调控演化提供候选假说。",
+            "evidence": "证据为GENIE3高置信边构建的聚焦子网络及节点转录因子家族注释。",
+            "boundary": "GENIE3为基于表达的调控推断，边不代表已验证的物理结合或因果调控，需实验验证；具体网络统计量正文未报告。"
+          }
+        ]
+      },
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    "doi:10.1371/journal.pmed.1005300": {
+      "id": "doi:10.1371/journal.pmed.1005300",
+      "title": "Cycling transcriptomic patterns in non-healing chronic diabetic foot ulcers: A prospective longitudinal study.",
+      "authors": [
+        "Zlobina K",
+        "Kesapragada M",
+        "Yang HY",
+        "Dafinone M",
+        "Lyle R",
+        "Patel JD",
+        "Ghebrehiwet-Kuflom J",
+        "Shet P",
+        "Nguyen UT",
+        "Aroh O",
+        "Aslankoohi E",
+        "Rolandi M",
+        "Soulika AM",
+        "Kalan L",
+        "Dahle S",
+        "Isseroff R",
+        "Gomez M"
+      ],
+      "journal": "PLoS medicine",
+      "year": "2026",
+      "doi": "10.1371/journal.pmed.1005300",
+      "pmcid": "PMC13854929",
+      "pmid": "43165490",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1371/journal.pmed.1005300",
+        "https://europepmc.org/articles/PMC13854929",
+        "https://europepmc.org/articles/PMC13854929?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 9,
+      "relevance_evidence": [
+        "multiomics: transcriptom",
+        "disease_bridge: diabetic"
+      ],
+      "figures": [
+        {
+          "label": "Fig 2",
+          "caption": "Cluster-to-cluster scatterplot. The axes represent \"mean cluster expression\" (see equations (1) and (2) ) for the Proliferative Cluster (key gene KRT6B) and Inflammatory Cluster (key gene IL1B). Each point represents one sample from a healing or non-healing wound. The plane is divided into three regions (white, pink, and yellow), explained in the text.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g002.webp",
+          "local_url": "generated/assets/PMC13854929/fig-01.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-01.webp",
+          "asset_bytes": 83188,
+          "asset_sha256": "7022891a10d38193263095bb8a83ddc8e0a4c358aada7b971531a2cf14f7bb95",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig 1",
+          "caption": "Chronic wound gene expression analysis. A. Tissue samples from diabetic foot ulcer wounds were collected approximately weekly (with some skipped weeks) and analyzed via RNAseq; the clinical outcome at week 12 determined if the wounds were classified as either healed or non-healed. B. Several clusters of genes were identified based on correlated expression dynamics. C. Hypothesis of non-healing wound dynamics: chronic non-healing wounds pass through classical wound stages and oscillate between inflammation and proliferation. D. Examples of expression of two main gene clusters related to inflammation and proliferation in healing (top) and non-healing (bottom) wounds.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g001.webp",
+          "local_url": "generated/assets/PMC13854929/fig-02.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-02.webp",
+          "asset_bytes": 94104,
+          "asset_sha256": "9b5390a758f639ba4c136428923a1c37727b1293557756781ab15bf241254b7a",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig 3",
+          "caption": "Scheme of transitions between three states and probabilities of the transitions for healers and non-healers. Small number at the arrow denotes the probability of corresponding transition.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g003.webp",
+          "local_url": "generated/assets/PMC13854929/fig-03.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-03.webp",
+          "asset_bytes": 41032,
+          "asset_sha256": "f95059a4992b90153bd8ee26430d33d7fa65ec0ddc415da882def10b363c8e8a",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig 4",
+          "caption": "Scatterplots of cluster values with proliferation cluster-2. Each point represents one sample from either healer or non-healer. A. Proliferative cluster-2 vs. inflammation. B. Proliferative cluster 1 vs. proliferative cluster 2. Axes represent “mean cluster expression” (see equations (1) and (2) ).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g004.webp",
+          "local_url": "generated/assets/PMC13854929/fig-04.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-04.webp",
+          "asset_bytes": 87948,
+          "asset_sha256": "852f747443f929745a158b3500f5c64a343205928687672bedf7ca47e1b97bb3",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig 5",
+          "caption": "Sample selection for model validation with qPCR. A cluster-to-cluster scatterplot from Fig 2 is shown, with the samples selected for validation highlighted. The samples are grouped as follows: Group S1: Samples D429, D447, and D418—proliferative stage (yellow region). Group S2: Samples D413, D416, and D410—inflammation stage (white region). Group S3: Samples D351, D444, and D3525—impaired inflammation stage (pink region). Sample D431 is a “transitory” sample—although it belongs to the yellow region, it is located near the boundary with the white region.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g005.webp",
+          "local_url": "generated/assets/PMC13854929/fig-05.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-05.webp",
+          "asset_bytes": 73542,
+          "asset_sha256": "10babbcfa9409f9de15a6648f4b26dc381675c5fc285450b5021b2452eaef673",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig 6",
+          "caption": "Validation with qPCR. Gene expression levels were estimated using RNAseq and qPCR for 10 samples assigned to different states along the healing trajectory. Samples from group S1 represent the proliferative stage, S2 corresponds to the inflammatory stage, and S3 represents the impaired inflammation stage. Sample D431 belongs to a transitional state—it is formally classified as proliferative but lies on the path between the inflammatory and proliferative stages.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g006.webp",
+          "local_url": "generated/assets/PMC13854929/fig-06.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-06.webp",
+          "asset_bytes": 142052,
+          "asset_sha256": "146a7da36c6140b7b966a3f0667a2a39517d9e0172492c0402a3a89ae39ccef1",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig 7",
+          "caption": "Comparison of RNA-seq and qPCR results on planes. The axes represent the expression of genes representing each of the three clusters: IL1B from the inflammatory cluster, KRT6B from the proliferative cluster, and KRT10 from the proliferative-2 cluster. The top row displays RNA-seq results, with samples selected for qPCR validation highlighted with black circles and labeled. The bottom row shows qPCR results for the 10 validation samples. Expression levels are presented on logarithmic scales: RNA-seq uses a log2(1 + expression) scale, while qPCR uses a log(expression) scale.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854929.1/pmed.1005300.g007.webp",
+          "local_url": "generated/assets/PMC13854929/fig-07.webp",
+          "asset_path": "generated/assets/PMC13854929/fig-07.webp",
+          "asset_bytes": 108484,
+          "asset_sha256": "4013013bcdbcb671376d5661359d19a797f08d5b84637483ad9a6e97b3e416f3",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "9.9",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-12T15:40:00Z"
+      },
+      "journal_display": "PLoS medicine（IF 9.9；JCR SCI Q1）",
+      "updated_at": "2026-12-12T15:48:19Z",
+      "article": {
+        "title_zh": "糖尿病足溃疡为何久不愈合：纵向转录组揭示炎症与增殖之间的持续振荡",
+        "lead": "这项前瞻性纵向研究对44例慢性糖尿病足溃疡（diabetic foot ulcer, DFU）患者进行每周创面活检与批量RNA测序（RNA-sequencing, RNA-seq），共获得436份纵向样本，并按12周时是否完全上皮闭合分为愈合组（17例）与不愈合组（27例）。作者没有找到能稳定区分两组的单个静态基因标志物，转而用共表达基因簇和马尔可夫链（Markov-chain）模型刻画创面状态随时间的转换，发现不愈合创面在炎症、增殖与低炎症的“受损（Impairment）”状态之间反复循环。作者据此提出假说：从愈合转向不愈合，对应的是从正常愈合轨迹转变为持续振荡动力学。",
+        "background": "慢性不愈合创面长期被描述为停滞于未解决的炎症阶段，但没有任何单一分子标志物能够可靠区分将会愈合与不会愈合的患者。既往研究多把创面视为某种离散的分子状态，较少考察基因表达随时间的动态变化。作者因此引入动力系统（dynamical-systems）思路，检验创面慢性化是否更适合用时间动力学的改变而非单一分子状态来描述。这一问题的答案关系到生物标志物设计与治疗靶点的选择。",
+        "research_question": "本研究要回答的核心问题是：愈合与不愈合的慢性糖尿病足溃疡，在纵向转录组上是否存在可区分的静态差异，还是差异主要体现在基因表达状态随时间的转换模式上。作者进一步追问，若差异是动态的，能否用少数几个共表达基因簇和状态转换概率来量化这种差异。研究还试图检验不愈合创面是否表现出类似数学模型中Hopf分岔（Hopf bifurcation）的持续振荡行为。",
+        "study_design": "这是一项前瞻性观察性队列研究，纳入44例病程至少4周、Wagner 1期的糖尿病足溃疡患者（43男1女），来自美国退伍军人事务部北加州医疗系统，临床随访时间为2021至2022年。患者接受标准治疗并每周随访，创面大小以拍照记录，按12周时是否完全上皮闭合分为愈合组（n = 17）与不愈合组（n = 27）。研究对同一创面床边缘部位进行纵向活检并做批量RNA-seq，共436份样本，分两个测序批次（Batch 1，n = 127；Batch 2，n = 309），在两处设施使用不同的建库化学流程处理。",
+        "methods": "研究使用标准治疗清创时丢弃的组织，经机构审查委员会（Institutional Review Board, IRB）批准（编号1581994-9）并按最小风险、免知情同意处理，组织在分析前去标识化；供样患者同时参加另一项干预性临床试验（NCT03282981，部分随机接受噻吗洛尔），但本分析对治疗分组保持盲态，仅依据12周愈合结局分组。纳入标准为18岁以上、确诊糖尿病、足部溃疡至少4周内改善不足50%，且踝肱指数（Ankle-Brachial Index, ABI）在0.8–1.2或趾压超过65 mmHg；每周锐性清创，首次清创的浅表碎屑丢弃，随后用新无菌刮匙从创面床边缘同一部位取材，随访最长31周。批量RNA-seq共436份纵向样本，分两批在两处设施用不同建库化学流程完成；作者以IL1B和KRT6B为锚定基因，各取与之在全样本中相关性最高的19个基因构成炎症簇与增殖簇，用簇平均表达的经验阈值把每份样本归入炎症、增殖、受损三种状态。敏感性分析改变每簇基因数（10–1,000）、替换锚定基因、剔除RIN <4或<5的样本、并按测序深度归一化，以检验簇结构与状态划分的稳健性；状态转换按标准离散状态临床过程建模的马尔可夫链框架分别对愈合组与不愈合组拟合，并报告转换概率及95%置信区间（confidence interval, CI）。差异表达（differential expression, DE）分析按批次分别进行并比较基因列表重叠，另用DESeq2和常规阈值复核，并将治疗臂作为协变量纳入模型。数据可得性在提供的正文中未报告。",
+        "results": "静态分析首先按批次分别比较愈合组与不愈合组的差异表达，跨批次重叠的基因很少：CRTAC1在不愈合组两批次中均上调，FLG、FLG2、IL36A、SPRR2F、LORICRIN、CALML5与SERPINB4在两批次中均下调；作者指出部分基因的显著性受少数极端值影响，用DESeq2和常规阈值复核以及把治疗臂作为协变量后，仍支持静态分析无法可靠区分愈合与不愈合的结论。随后作者转向时间序列：逐患者绘制基因表达未见明显模式，主成分分析（principal component analysis, PCA）前三个成分约占转录组变异的60%但未能分开两组，于是改用生物学驱动的共表达簇。IL1B簇富集白细胞趋化与炎症反应，KRT6B簇富集角质形成细胞增殖与表皮分化，另有一个以KRT10为代表的增殖簇2，对应基底上层角质形成细胞分化与角质化包膜形成。把每份样本按炎症簇与增殖簇平均表达画在二维平面上，可见免疫反应上调时增殖下调、反之亦然，这一性质在全部慢性创面中都存在；平面按经验阈值分为增殖区（增殖簇 > −0.1）、炎症区（炎症簇 >0.2且增殖簇 < −0.1）与受损区（炎症簇 <0.2且增殖簇 < −0.1）。愈合创面只落在增殖区或炎症区，不愈合创面在增殖区与愈合创面占据相同区域，但当增殖下调时常常落入受损区，表现为增殖下调而炎症未充分上调，即炎症受损，且该行为不依赖治疗分组。基于这一分布，作者定义炎症、增殖、受损三种抽象状态并拟合马尔可夫链：从炎症状态进入受损状态的概率在愈合组为0.00（95% CI [0.00, 0.18]），在不愈合组为0.16（95% CI [0.10, 0.26]）；不愈合创面的突出特征是三种状态反复重现，符合持续振荡而非沿正常愈合轨迹推进。作者还用定量PCR（quantitative PCR, qPCR）对10份代表不同状态的样本做了验证，比较RNA-seq与qPCR在三个簇代表基因（IL1B、KRT6B、KRT10）构成平面上的位置。",
+        "limitations": "作者明确列出三点局限：队列规模小、来自单中心，且性别构成极度偏斜（43/44为男性，98%），因此无法进行有意义的性别分层分析，结论主要反映男性慢性糖尿病足溃疡患者的转录组动力学，不能排除性别相关生物学差异。测序为清创组织的批量RNA-seq，缺乏细胞类型分辨率，无法判断振荡来自哪些细胞群体。三种创面状态由经验表达阈值定义，阈值选择本身带有主观性，尽管作者用改变簇大小、替换锚定基因、剔除低RIN样本和深度归一化等敏感性分析支持其稳健性。此外，每周一次的时间分辨率不足以刻画更精细的动力学，患者创面起病时间难以精确确定也使时间对齐困难；愈合组样本最多覆盖前12周，而不愈合组随访更长，两组采样结构不同会影响纵向模式的解读。",
+        "takeaways": "这项研究提示，愈合与不愈合慢性糖尿病足溃疡的差别可能不在某个静态分子标志物，而在状态转换的时间动力学：不愈合创面在炎症、增殖与低炎症的受损状态之间反复循环，而愈合创面能够退出这一序列。从炎症进入受损状态的概率在愈合组为0.00、在不愈合组为0.16，为“炎症受损”这一可测量的双指标思路提供了初步依据，即同时测定炎症与增殖水平，若两者活性均低则提示创面不愈合。作者强调这是假说性结论，与免疫过程数学模型中的Hopf分岔动力学定性一致，尚需更大规模、性别均衡、具细胞分辨率的研究验证。",
+        "figure_notes": [
+          {
+            "label": "Fig 1",
+            "caption_zh": "慢性创面基因表达分析总览：A为每周取材、RNA-seq与12周结局分类的流程；B为基于相关表达动态识别基因簇；C为不愈合创面动力学的假说示意，即在经典创面阶段之间振荡；D为愈合（上）与不愈合（下）创面中炎症簇与增殖簇的表达示例。",
+            "what_question": "该图回答的问题是：如何从纵向创面转录组数据中提取可解释的低维结构，并据此提出愈合与不愈合差异的动力学假说。",
+            "how_to_read": "先看A理解采样与结局定义，再看B理解基因被归并为簇，然后看C把握作者的核心假说，最后看D比较愈合与不愈合个体中两个簇的时间曲线形态。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对糖尿病足溃疡创面约每周取材（部分周次缺失）并做RNA-seq，以第12周临床结局判定愈合或不愈合。",
+                "comparison": "愈合与不愈合两类结局的创面。",
+                "result": "建立了纵向采样与结局分类的分析框架。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "基于相关表达动态识别若干基因簇。",
+                "comparison": "不同基因簇之间。",
+                "result": "得到表达动态各异的共表达基因簇。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "提出不愈合创面动力学的假说示意。",
+                "comparison": "正常愈合轨迹与不愈合的振荡行为。",
+                "result": "假说认为慢性不愈合创面经历经典创面阶段并在炎症与增殖之间振荡。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "展示愈合（上）与不愈合（下）创面中炎症簇与增殖簇的表达示例。",
+                "comparison": "愈合与不愈合个体的簇表达时间序列。",
+                "result": "不愈合创面中簇表达呈振荡形态，愈合创面则不然。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图把分析流程、降维策略与核心假说串联起来，说明作者为何放弃逐基因静态比较而转向簇水平的动力学刻画。",
+            "evidence": "图注与正文对分析流程、簇识别和振荡假说的描述。",
+            "boundary": "C为假说示意而非数据结果，D仅为示例个体，不能据此推断组间统计差异。"
+          },
+          {
+            "label": "Fig 2",
+            "caption_zh": "簇间散点图：横纵轴分别为增殖簇（锚定基因KRT6B）与炎症簇（锚定基因IL1B）的平均簇表达，每个点代表一份愈合或不愈合创面样本，平面被分为白、粉、黄三个区域。",
+            "what_question": "该图回答的问题是：把每份样本投影到炎症与增殖两个簇轴上后，愈合与不愈合创面在状态空间中的分布是否有差异。",
+            "how_to_read": "先确认两轴含义与区域划分阈值，再观察愈合样本落在哪些区域，最后关注粉色区域中样本的结局归属。",
+            "panel_reading": [
+              {
+                "panel": "整体散点图",
+                "experiment": "以炎症簇与增殖簇平均表达为坐标绘制全部样本，并按经验阈值划分增殖区（增殖簇 > −0.1，黄）、炎症区（炎症簇 >0.2且增殖簇 < −0.1，白）与受损区（炎症簇 <0.2且增殖簇 < −0.1，粉）。",
+                "comparison": "愈合样本与不愈合样本在三个区域中的分布。",
+                "result": "愈合创面只出现在增殖区或炎症区；不愈合创面在增殖区与愈合创面重叠，但增殖下调时常落入粉色受损区，表现为炎症未充分上调。",
+                "statistics": "区域阈值以平均簇表达的经验值界定，正文未报告该图的统计检验。"
+              }
+            ],
+            "interpretation": "该图提示不愈合创面的特征不是占据独特的高炎症状态，而是在增殖下调时缺乏相应的炎症上调，即“炎症受损”，这为双指标生物标志物思路提供了依据。",
+            "evidence": "正文对散点图区域划分及愈合、不愈合样本分布的描述，并指出该行为不依赖治疗分组。",
+            "boundary": "区域边界由经验阈值确定，样本为批量组织，不能推断细胞来源；粉色区域与不愈合的关联是分布性观察，非诊断效能验证。"
+          },
+          {
+            "label": "Fig 3",
+            "caption_zh": "三种状态之间转换的示意图及愈合组与不愈合组各自的转换概率，箭头旁小数字表示相应转换的概率。",
+            "what_question": "该图回答的问题是：炎症、增殖与受损三种状态之间的转换概率在愈合组与不愈合组之间是否不同。",
+            "how_to_read": "先识别三个状态节点，再分别沿愈合组与不愈合组的箭头读取转换概率，重点比较进入受损状态的路径。",
+            "panel_reading": [
+              {
+                "panel": "状态转换图",
+                "experiment": "按标准离散状态临床过程建模的马尔可夫链框架，分别对愈合组与不愈合组拟合状态转换概率。",
+                "comparison": "愈合组与不愈合组从炎症状态进入受损状态的概率。",
+                "result": "从炎症进入受损状态的概率在愈合组为0.00（95% CI [0.00, 0.18]），在不愈合组为0.16（95% CI [0.10, 0.26]）。",
+                "statistics": "报告转换概率及95%置信区间；其余转换概率正文未报告。"
+              }
+            ],
+            "interpretation": "该图把散点图中的状态分布转化为可量化的转换概率，支持不愈合创面反复进入受损状态、呈持续振荡的解释。",
+            "evidence": "正文给出的两组进入受损状态概率及置信区间，以及不愈合创面三种状态反复重现的描述。",
+            "boundary": "马尔可夫链假设状态离散且转换概率平稳，样本量小、单中心且几乎全为男性，概率估计的外推需谨慎。"
+          },
+          {
+            "label": "Fig 4",
+            "caption_zh": "引入增殖簇2后的簇值散点图：A为增殖簇2对炎症簇，B为增殖簇1对增殖簇2，每个点代表一份愈合或不愈合样本，坐标轴为平均簇表达。",
+            "what_question": "该图回答的问题是：在炎症簇与增殖簇1之外加入以KRT10为代表的增殖簇2，能否进一步刻画创面状态空间的结构。",
+            "how_to_read": "先看A观察增殖簇2与炎症簇的关系，再看B比较两个增殖簇之间的对应关系，注意愈合与不愈合样本的分布差异。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "以增殖簇2与炎症簇平均表达为坐标绘制愈合与不愈合样本。",
+                "comparison": "愈合样本与不愈合样本在增殖簇2–炎症平面上的分布。",
+                "result": "正文未报告该面板的具体数值结果。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "以增殖簇1与增殖簇2平均表达为坐标绘制愈合与不愈合样本。",
+                "comparison": "愈合样本与不愈合样本在两个增殖簇平面上的分布。",
+                "result": "正文未报告该面板的具体数值结果。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图把状态空间从两个簇扩展到三个簇，用于说明增殖过程可进一步区分为基底上层分化相关的成分，但正文未给出该图的具体定量结论。",
+            "evidence": "图注对坐标轴与样本点的说明，以及正文表1中增殖簇2的基因组成与GO条目。",
+            "boundary": "正文结果未对该图作定量描述，解读仅限图注层面，不能据此推断组间差异的显著性。"
+          },
+          {
+            "label": "Fig 5",
+            "caption_zh": "用于qPCR验证的样本选择：在Fig 2的簇间散点图上高亮被选样本，S1组（D429、D447、D418）位于增殖区，S2组（D413、D416、D410）位于炎症区，S3组（D351、D444、D3525）位于炎症受损区，D431为位于黄白边界附近的过渡样本。",
+            "what_question": "该图回答的问题是：用于qPCR验证的样本如何覆盖不同创面状态，以保证验证具有代表性。",
+            "how_to_read": "先在散点图上定位三个区域，再核对每组三个样本的落点，最后注意D431作为过渡样本的特殊位置。",
+            "panel_reading": [
+              {
+                "panel": "样本选择散点图",
+                "experiment": "从Fig 2的簇间散点图中选取10份样本用于qPCR验证，按所处区域分为S1、S2、S3三组并另设过渡样本D431。",
+                "comparison": "增殖区、炎症区与受损区样本之间的状态归属。",
+                "result": "S1组三份样本位于增殖区，S2组三份位于炎症区，S3组三份位于受损区，D431形式上属增殖区但靠近与炎症区的边界。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图说明验证样本覆盖了三种状态及一处状态边界，使后续RNA-seq与qPCR的一致性比较具有状态代表性。",
+            "evidence": "图注列出的样本编号与区域归属，以及正文对qPCR验证设计的描述。",
+            "boundary": "样本选择为示意性展示，样本量小，不能代表各状态的全部异质性。"
+          },
+          {
+            "label": "Fig 6",
+            "caption_zh": "qPCR验证：对分配到愈合轨迹不同状态的10份样本，分别用RNA-seq与qPCR估计基因表达水平，S1代表增殖阶段，S2代表炎症阶段，S3代表炎症受损阶段，D431为形式上属增殖但位于炎症与增殖之间的过渡样本。",
+            "what_question": "该图回答的问题是：qPCR能否重现RNA-seq对样本状态的分组结果。",
+            "how_to_read": "按S1、S2、S3与D431的顺序比较两种平台给出的表达水平，关注组内一致性与组间差异是否同向。",
+            "panel_reading": [
+              {
+                "panel": "RNA-seq与qPCR比较",
+                "experiment": "对10份代表不同状态的样本，用RNA-seq与qPCR分别估计基因表达水平。",
+                "comparison": "同一批样本在两种平台上的表达估计，以及S1、S2、S3三组之间的差异。",
+                "result": "正文未报告该图的具体数值结果。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图用于支持基于簇的状态划分并非测序平台特异的技术假象，但正文未给出定量的一致性指标。",
+            "evidence": "图注对样本分组与两平台比较的说明，以及正文称用qPCR对10份样本做验证。",
+            "boundary": "验证样本仅10份，正文未报告相关系数等统计量，不能据此量化两平台的一致性程度。"
+          },
+          {
+            "label": "Fig 7",
+            "caption_zh": "RNA-seq与qPCR结果在平面上的比较：坐标轴为三个簇的代表基因IL1B（炎症簇）、KRT6B（增殖簇）与KRT10（增殖簇2），上排为RNA-seq结果并以黑圈标出用于qPCR验证的样本，下排为10份验证样本的qPCR结果，RNA-seq用log2(1 + expression)尺度，qPCR用log(expression)尺度。",
+            "what_question": "该图回答的问题是：以三个簇代表基因构成的表达平面上，qPCR样本是否落在RNA-seq所指示的相应状态位置。",
+            "how_to_read": "先在上排RNA-seq平面中找到被黑圈标出的验证样本，再在下排qPCR平面中寻找对应样本，比较两者在平面上的相对位置。",
+            "panel_reading": [
+              {
+                "panel": "上排（RNA-seq）与下排（qPCR）",
+                "experiment": "以IL1B、KRT6B与KRT10三个代表基因为轴构建表达平面，上排展示RNA-seq结果并标注验证样本，下排展示这10份样本的qPCR结果。",
+                "comparison": "同一批验证样本在RNA-seq平面与qPCR平面上的位置。",
+                "result": "正文未报告该图的具体数值结果。",
+                "statistics": "正文未报告；两平台分别使用log2(1 + expression)与log(expression)尺度。"
+              }
+            ],
+            "interpretation": "该图以三基因平面直观比较两平台对样本状态的定位，用于说明簇水平状态划分在正交实验方法下具有可重复性。",
+            "evidence": "图注对坐标轴基因、样本标注与表达尺度的说明。",
+            "boundary": "两平台表达尺度不同，图中位置比较为定性展示，正文未报告定量一致性统计，样本仅10份。"
+          }
+        ]
+      },
+      "ai_status": "success_retried",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
     }
   },
   "attempted": {
@@ -4561,19 +6314,33 @@
       "gate_reasons": []
     },
     "doi:10.1111/acel.70875": {
-      "status": "manual_review",
-      "attempts": 1,
-      "updated_at": "2026-12-10T15:29:10Z",
-      "gate_reasons": [
-        "第 6 张图的中文图注过短",
-        "第 6 张图的读图说明过短",
-        "第 6 张图的结果解读过短"
-      ]
+      "status": "published",
+      "attempts": 2,
+      "updated_at": "2026-12-12T15:42:01Z",
+      "gate_reasons": []
     },
     "doi:10.1080/19490976.2026.2773899": {
       "status": "published",
       "attempts": 1,
       "updated_at": "2026-12-10T15:33:09Z",
+      "gate_reasons": []
+    },
+    "doi:10.1111/pce.70968": {
+      "status": "published",
+      "attempts": 1,
+      "updated_at": "2026-12-12T15:40:36Z",
+      "gate_reasons": []
+    },
+    "doi:10.1002/tpg2.70352": {
+      "status": "published",
+      "attempts": 1,
+      "updated_at": "2026-12-12T15:45:50Z",
+      "gate_reasons": []
+    },
+    "doi:10.1371/journal.pmed.1005300": {
+      "status": "published",
+      "attempts": 1,
+      "updated_at": "2026-12-12T15:48:19Z",
       "gate_reasons": []
     }
   },
@@ -4978,23 +6745,50 @@
       "status": "matched",
       "source": "EasyScholar",
       "retrieved_at": "2026-12-11T16:32:36Z"
+    },
+    "plant, cell & environment": {
+      "impact_factor": "6.9",
+      "jcr": "SCI Q1",
+      "jcr_quartile": "Q1",
+      "jcr_q1": true,
+      "status": "matched",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-12T15:39:58Z"
+    },
+    "the plant genome": {
+      "impact_factor": "4.3",
+      "jcr": "SCI Q1",
+      "jcr_quartile": "Q1",
+      "jcr_q1": true,
+      "status": "matched",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-12T15:39:59Z"
+    },
+    "plos medicine": {
+      "impact_factor": "9.9",
+      "jcr": "SCI Q1",
+      "jcr_quartile": "Q1",
+      "jcr_q1": true,
+      "status": "matched",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-12T15:40:00Z"
     }
   },
-  "updated_at": "2026-12-11T16:32:36Z",
+  "updated_at": "2026-12-12T15:49:29Z",
   "last_run": {
-    "status": "fallback_ncbi",
-    "selected": 0,
-    "published": 0,
-    "candidates": 0,
-    "raw_candidates": 40,
-    "score_rejected": 0,
-    "scope_rejected": 39,
-    "recovery_used": false,
-    "q1_rejected": 1,
+    "status": "success",
+    "selected": 4,
+    "published": 4,
+    "candidates": 4,
+    "raw_candidates": 72,
+    "score_rejected": 5,
+    "scope_rejected": 64,
+    "recovery_used": true,
+    "q1_rejected": 4,
     "skipped_without_pmcid": 0,
-    "search_error": "Europe PMC: The read operation timed out",
-    "preserved_articles": 11,
+    "search_error": "",
+    "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-11T16:32:36Z"
+    "finished_at": "2026-12-12T15:49:29Z"
   }
 }
