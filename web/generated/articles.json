@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:52:40Z",
+  "generated_at": "2026-12-15T20:27:53Z",
   "articles": [
     {
       "id": "doi:10.1111/pce.70968",
@@ -696,6 +696,339 @@
         ]
       },
       "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    {
+      "id": "doi:10.1111/acel.70884",
+      "title": "Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.",
+      "authors": [
+        "Li RQ",
+        "Zhang RH",
+        "Lin YH",
+        "Lu TY",
+        "Wang J",
+        "Xu L"
+      ],
+      "journal": "Aging cell",
+      "year": "2026",
+      "doi": "10.1111/acel.70884",
+      "pmcid": "PMC13869239",
+      "pmid": "43186078",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1111/acel.70884",
+        "https://europepmc.org/articles/PMC13869239",
+        "https://europepmc.org/articles/PMC13869239?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 10,
+      "relevance_evidence": [
+        "aging: aging, age-related, lifespan",
+        "multiomics: multi-omics, transcriptom"
+      ],
+      "figures": [
+        {
+          "label": "FIGURE 1",
+          "caption": "Genetic architecture and common‐factor GWAS of gResilience. (A) Genetic correlation matrix among five aging‐ and longevity‐related traits: Lifespan, parental lifespan, longevity, morbidity, and frailty. The color gradient indicates the direction and magnitude of genetic correlations, with orange denoting positive correlations and steel blue denoting negative correlations. Genetic correlation coefficients are shown within cells, and asterisks indicate statistical significance. (B) Genomic Structural Equation Model (Genomic SEM) defining the latent factor gResilience. The central latent construct captures shared genetic variance across the five GWAS summary statistics. Straight, single‐headed arrows indicate standardized factor loadings, with standard errors shown in parentheses. Curved, double‐headed arrows indicate residual variances not explained by the latent factor. Negative loadings for morbidity and frailty reflect their adverse direction relative to gResilience. (C) Manhattan plot showing the common‐factor GWAS results for gResilience. The x‐axis shows chromosomal position and the y‐axis shows −log10(p) for each SNP. Standardized estimates are shown in the Genomic SEM path diagram. gResilience represents a genomic latent factor derived from multiple aging‐ and longevity‐related traits. Morbidity reflects the hazard of first chronic disease onset estimated using a Cox proportional hazards model. Values in parentheses indicate standard errors.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp",
+          "local_url": "generated/assets/PMC13869239/fig-01.webp",
+          "asset_path": "generated/assets/PMC13869239/fig-01.webp",
+          "asset_bytes": 56100,
+          "asset_sha256": "c178c5eb5ecf9cf5c2b3f01e369e7333cc155265a23f4ed9c9a26073707887df",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 2",
+          "caption": "Comprehensive MTWAS profiling delineates the pan‐tissue landscape of gResilience. (A) Circular visualization of Multi‐Tissue Transcriptome‐Wide Association Study (MTWAS) results across 47 GTEx v8 tissues. The outer track displays gene‐level MTWAS Z ‐scores for individual gene–tissue associations, with colors indicating both direction and magnitude of association with gResilience: Strong positive ( Z > 5, dark orange), positive (0 < Z ≤ 5, light orange), negative (−5 ≤ Z < 0, light blue), and strong negative ( Z < −5, dark blue). The middle green ring shows the minimum Bonferroni‐adjusted MTWAS p value observed within each tissue. The innermost tan bar plot indicates the number of significant MTWAS genes identified in each tissue. (B) Miami plot showing the global distribution of gResilience‐associated MTWAS signals across tissues. Each point represents a gene–tissue association. The y ‐axis denotes the MTWAS Z ‐score, with positive associations shown in orange and negative associations shown in blue. Points with | Z | ≥ 4 were visually highlighted, and the top 15 gene–tissue associations ranked by absolute MTWAS Z ‐score, including HYKK, LPA, HTT, RNF123 and TMPRSS5, were annotated. Background gray zebra stripes distinguish different GTEx tissues. MTWAS analyses were performed using GTEx v8 expression prediction models. After quality control, 47 tissues with sample size > 100 were retained from the available GTEx v8 tissue resources. Significant MTWAS associations were defined as Bonferroni‐corrected TWAS p < 0.05, expression prediction model accuracy pred_r 2 > 0.01 and model prediction p value pred_pv < 0.05. Gene symbols for the most robust cross‐tissue signals are italicized.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp",
+          "local_url": "generated/assets/PMC13869239/fig-02.webp",
+          "asset_path": "generated/assets/PMC13869239/fig-02.webp",
+          "asset_bytes": 73226,
+          "asset_sha256": "f9955e01890af7216870d161abcc0f2db54efaba06e284981fb363f38fbd78fc",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 3",
+          "caption": "Integrative gene prioritization and directional effect analysis for gResilience. (A) Genome‐wide priority landscape of candidate genes ranked by Polygenic Priority Score (PoPS). Each point represents a gene, and the PoPS score reflects the extent to which its biological features resemble those of genes implicated by gResilience‐associated genetic signals. The left shaded region and dashed vertical line denote the top 1% priority threshold. High‐priority candidate genes identified by PoPS, including APOE, are highlighted. (B) Directional visualization of prioritized candidate genes. Genes were first classified as positive‐ or negative‐direction candidates according to the sign of the PoPS model response variable Y, and then ranked within each direction by PoPS score. Bars show signed PoPS scores, calculated as PoPS_Score × sign(Y), such that bar magnitude reflects biological priority and bar orientation reflects the direction of association with gResilience. Positive‐direction genes are shown in red and negative‐direction genes are shown in blue. Positive and negative groups were ranked separately, with the highest‐priority genes positioned at the two outer edges and progressively lower‐ranked genes descending toward the center. Numeric labels indicate absolute PoPS scores.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp",
+          "local_url": "generated/assets/PMC13869239/fig-03.webp",
+          "asset_path": "generated/assets/PMC13869239/fig-03.webp",
+          "asset_bytes": 25212,
+          "asset_sha256": "4332a5b7a94d72059bc1e430283259a17ae4a11d06956b3bd3b47b42892777dc",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 4",
+          "caption": "Transcriptomic alterations and functional enrichment analysis across fasting interventions. (A–C) Volcano plots showing differentially expressed genes under distinct fasting interventions. (A) Chronic intermittent fasting for 6 months. (B) Chronic intermittent fasting for 12 months. (C) Acute fasting for 26 h. Differentially expressed genes were defined using a uniform threshold of nominal p < 0.05 and |log 2 fold change| > 0.5 across all fasting comparisons. Dashed vertical lines denote |log 2 fold change| = 0.5, and dashed horizontal lines denote nominal p = 0.05. Red dots indicate upregulated genes, blue dots indicate downregulated genes and gray dots indicate genes that did not meet the DEG criteria. (D–F) Bar plots showing Gene Ontology Biological Process enrichment analysis of DEGs from (D), chronic intermittent fasting for 6 months, (E), chronic intermittent fasting for 12 months and (F), acute fasting for 26 h. Bar length indicates the number of DEGs enriched in each pathway, and the color gradient represents the adjusted p value.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp",
+          "local_url": "generated/assets/PMC13869239/fig-04.webp",
+          "asset_path": "generated/assets/PMC13869239/fig-04.webp",
+          "asset_bytes": 39158,
+          "asset_sha256": "ef0f1396bda012d8ee3563a5ae40ca28ac4fda6773e131a42105d59dec96a846",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 5",
+          "caption": "Synergistic genetic and transcriptomic landscape reveals tissue‐specific targets of the fasting–gResilience axis. (A) Integrative landscape mapping fasting‐induced transcriptomic changes against genetically predicted effects on gResilience. The x ‐axis represents the fasting‐induced transcriptomic effect size, measured as log 2 fold change, and the y ‐axis shows the MTWAS Z ‐score from the gResilience analysis. The direction of the MTWAS Z ‐score was aligned such that positive values indicate genetically predicted higher expression associated with higher gResilience, whereas negative values indicate genetically predicted higher expression associated with lower gResilience. Genes are color‐coded according to directional concordance between fasting response and genetic association. Red points denote synergistic targets for which fasting upregulates genes genetically associated with higher gResilience, such as ADH1B and SEMA3F. Blue points denote synergistic targets for which fasting downregulates genes genetically associated with lower gResilience, such as ZNRF3 and SLC22A3. Brown points indicate directionally discordant genes, for which fasting‐induced transcriptional changes oppose the genetically predicted direction of gResilience association. (B) Cross‐tissue matrix of prioritized fasting–gResilience candidate genes. The heatmap shows GTEx tissue categories in which prioritized genes exhibited significant gResilience MTWAS associations. Rows represent prioritized genes and columns represent human tissue categories collapsed from GTEx tissue labels for visualization. Colored tiles indicate significant gene–tissue associations, with colors matching the directional concordance categories defined in (A). Light gray tiles indicate no significant MTWAS association for that gene–tissue pair. This cross‐tissue profiling distinguishes broadly pleiotropic gResilience MTWAS signals, such as SLC22A3 across multiple tissue categories, from more tissue‐restricted associations, such as FADS3 in brain and liver tissues.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp",
+          "local_url": "generated/assets/PMC13869239/fig-05.webp",
+          "asset_path": "generated/assets/PMC13869239/fig-05.webp",
+          "asset_bytes": 33180,
+          "asset_sha256": "a0f225f5b4de3075334e4a87c790d55b2a88c06a23bddb616d5783a32faf8466",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 6",
+          "caption": "Regional colocalization of the ADH1B protein signal and gResilience across three independent proteogenomic resources. (A–C) Regional association plots comparing gResilience GWAS signals (top, cyan‐blue) and ADH1B cis‐pQTL signals (bottom, coral red) at the ADH1B locus using data from the UK Biobank Pharma Proteomics Project (A), deCODE Genetics (B), and the Fenland study (C). The functional coding variant rs1229984 is highlighted in deep crimson, with the vertical dashed line indicating its genomic position. The posterior probability for a shared causal variant (PP.H4) is indicated for each proteogenomic resource. Genomic positions are based on GRCh37.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp",
+          "local_url": "generated/assets/PMC13869239/fig-06.webp",
+          "asset_path": "generated/assets/PMC13869239/fig-06.webp",
+          "asset_bytes": 62942,
+          "asset_sha256": "932494be983fe00e43703cd1937ac06a51cf96d15ab7a4beeb86400c9253c895",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "7.7",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-28T08:57:33Z"
+      },
+      "journal_display": "Aging cell（IF 7.7；JCR SCI Q1）",
+      "updated_at": "2026-12-15T20:27:01Z",
+      "article": {
+        "title_zh": "整合多组学揭示急性禁食-ADH1B轴与人类长寿韧性的关联",
+        "lead": "人类长寿具有高度多基因性，但遗传长寿韧性与营养剥夺适应性反应之间的分子程序尚不清楚。本研究整合多变量长寿遗传学与人类禁食转录组，发现急性26小时禁食与gResilience相关转录组信号重叠更强，并鉴定出7个禁食-长寿候选基因。其中ADH1B在转录组、遗传和蛋白质组学分析中证据最一致，包括跨独立队列可重复的cis-pQTL共定位及功能编码变异rs1229984的共享关联。这些发现提示急性禁食-ADH1B轴可能是急性禁食反应与遗传编码的人类长寿韧性之间的候选分子纽带。",
+        "background": "人类长寿是高度多基因的性状，涉及寿命、特殊长寿以及年龄相关疾病和衰弱等多个维度。既往研究已分别鉴定出这些衰老相关性状的遗传位点，但连接遗传长寿韧性与营养剥夺适应性反应的分子程序仍不明确。禁食作为一种可干预的营养剥夺模式，可能激活与健康衰老共享的转录调控程序，但慢性间歇性禁食与急性禁食的转录响应强度及其与长寿遗传结构的收敛程度尚缺乏系统比较。",
+        "research_question": "本研究旨在检验禁食响应性分子程序是否与健康衰老的遗传结构收敛，具体包括：能否通过多变量遗传分析构建捕获寿命、特殊长寿及年龄相关疾病和衰弱共享遗传结构的潜在因子gResilience；慢性间歇性禁食与急性禁食的转录组响应何者与gResilience遗传信号重叠更强；以及能否鉴定出同时受禁食调控、受gResilience遗传支持并在蛋白质组学层面可重复的候选基因。",
+        "study_design": "本研究为整合多组学分析，整合了五个欧洲 ancestry 衰老与长寿相关GWAS汇总统计、两个公开人类禁食转录组数据集以及三个独立血浆蛋白质组学资源。首先使用Genomic SEM构建gResilience潜在因子并进行common-factor GWAS，随后通过SuSiE精细定位、FLAMES和PoPS进行基因优先级排序，并开展47个GTEx v8组织的MTWAS分析。最后将禁食响应基因与gResilience MTWAS优先基因取交集，并在UKB-PPP、deCODE和Fenland三个蛋白质组学资源中评估候选基因的cis-pQTL共定位。",
+        "methods": "研究输入五个已发表欧洲 ancestry GWAS汇总统计：衰弱来自UK Biobank 164,610名60–70岁参与者和TwinGene 10,616名41–87岁参与者的meta分析，衰弱指数分别基于49项和44项自报健康缺陷；疾病 morbidity 来自UK Biobank，定义为首次发生主要年龄相关疾病或死亡年龄，原研究采用Cox–Gompertz比例风险框架建模首次发病风险，本文重命名为morbidity以统一效应方向解释；父母寿命来自约一百万父母寿命的GWAS；特殊长寿病例存活超过第90百分位生存年龄、对照低于第60百分位；个体寿命来自UK Biobank生存分析。所有汇总统计对齐至同一效应等位基因并保留原始效应方向，衰弱和morbidity预期在潜在因子上负向载荷；建模前使用LDSC和HDL评估SNP遗传力与汇总统计。禁食转录组方面，慢性间歇性禁食数据来自GEO GSE196335，为41名30–65岁超重或肥胖中年男女的随机临床试验，参与者按基线BMI分配每周2或3个非连续禁食日，禁食日摄入非淀粉类蔬菜且总热量低于500 kcal/天，试验含6个月随机期和6个月延伸期，差异表达分析使用6个月及可获得的12个月转录组；急性禁食数据来自GEO GSE154610，对同一11名健康志愿者在标准餐后2小时和26小时采集皮下脂肪组织活检，两次活检间隔24小时，构成配对样本用于差异表达分析。差异表达统一采用名义p<0.05且|log2 fold change|>0.5阈值。cis-pQTL资源包括UKB-PPP（Olink Explore 3072平台，54,219名UK Biobank参与者中定量2923种血浆蛋白）、deCODE（SomaScan v4平台，35,559名冰岛参与者中4907种适配体）和Fenland（SomaScan平台，10,708名欧洲 ancestry 参与者中4775个蛋白靶标，鉴定10,674个遗传关联涉及3892个蛋白靶标），跨平台共定位一致性作为非平台特异性证据。Genomic SEM使用GenomicSEM R包v0.0.5，先以多变量LD score回归估计五个性状的遗传协方差和抽样协方差矩阵，经KMO统计量、平行分析和探索性因子分析评估协方差结构适用性，再拟合单因子common-factor模型定义gResilience，以commonfactorGWAS()函数和DWLS估计SNP水平关联，基因组控制采用默认GC=“standard”设置。MTWAS使用GTEx v8表达预测模型，质控后保留样本量>100的47个组织，显著性定义为Bonferroni校正TWAS p<0.05、pred_r2>0.01且pred_pv<0.05。精细定位使用SuSiE，基因优先级排序使用FLAMES框架（高置信候选定义为FLAMES scaled>0.248且raw>0.136，对应估计累积精度≥75%）和PoPS，并开展gsMap和scMORE分析。表型组孟德尔随机化使用IEU OpenGWAS资源中5506个遗传预测临床表型，采用逆方差加权法并限制暴露至少有两个独立遗传工具，经Bonferroni校正。数据可得性方面，禁食转录组来自GEO GSE196335和GSE154610，pQTL汇总统计分别通过UKB-PPP Synapse和AWS资源、deCODE Genetics汇总数据门户及Omicscience pGWAS门户获取。",
+        "results": "多变量GWAS分析中，gResilience的平均χ2统计量为1.53，基因组膨胀因子λGC为1.46，LDSC截距为1.002（SE=0.0098），衰减比为0.0038（SE=0.0185），提示观察到的膨胀主要与多基因信号一致而非实质性混杂膨胀；使用MAF在10%–40%的变异估计有效样本量为2,611,916。在p<5×10−8阈值下鉴定出42个lead SNP，分布于33个独立基因组位点，其中15个位点距输入GWAS已报告位点超过1 Mb而被归类为新位点，包括RPL31P12附近的rs2815748、PRMT6附近的rs12406721和ABO位点附近的rs532436，另包括含APOE、LPL和CELSR2/PSRC1的已知衰老相关区域。42个lead SNP的Q SNP异质性检验Bonferroni校正阈值为1.19×10−3，表中列出的lead SNP均未显示显著异质性，15个新位点也均无显著Q SNP异质性，支持其效应与共享gResilience因子一致而非性状特异性异质。SuSiE精细定位鉴定出PIP>0.95的变异，包括CELSR2/PSRC1位点的rs4145859、LPL位点的rs12533005、APOE位点的rs7412和ZNF259/APOA5位点的rs1762509；FLAMES优先排序的最高排名基因包括rs2815748对应的NEGR1（scaled score=1.000）、rs1229762对应的FOXP2（0.891）和rs7903146对应的TCF7L2（0.816），另包括HDAC9、DUSP6、NLGN1、PRMT6、APOE和SLC22A3。表型组孟德尔随机化在Bonferroni校正后观察到与无残疾或行动津贴及一级亲属无重大疾病相关表型的正向关联，以及与多种心血管代谢和年龄相关疾病表型的负向关联，包括乳腺原位癌、冠状动脉血管成形术或移植、慢性缺血性心脏病和既往心肌梗死。47个GTEx v8组织的MTWAS显示多组织显著关联，既有组织特异性也有共享模式：HYKK在主动脉中与gResilience正相关（Z=7.13，p=1.04×10−12），但在EBV转化淋巴细胞中负相关（Z=−7.08，p=1.45×10−12）；RNF123在多个组织包括小脑、额叶皮层、杏仁核、食管、结肠、动脉和心脏组织中呈负相关（所有Z<−5.8，p<5×10−9）。PoPS分析中APOE得分最高（score=5.99，percentile>99.99%），其后为UBC、LPL和MEF2C，另包括NRXN1、DLG4、TCF7L2、AGT和HTT。禁食转录组比较显示，慢性间歇性禁食诱导的转录响应较温和，与gResilience的蛋白质基因组学收敛有限；急性26小时禁食与gResilience相关转录组信号重叠更强，并鉴定出7个禁食-长寿候选基因。在禁食响应与gResilience MTWAS整合景观中，ADH1B和SEMA3F为禁食上调且遗传上与更高gResilience相关的协同靶点，ZNRF3和SLC22A3为禁食下调且遗传上与更低gResilience相关的协同靶点；跨组织矩阵显示SLC22A3在多个组织类别中呈广泛多效性信号，而FADS3在脑和肝组织中呈较组织限制性关联。ADH1B在转录组、遗传和蛋白质组学分析中证据最一致，在UKB-PPP、deCODE和Fenland三个独立资源中均显示ADH1B cis-pQTL与gResilience信号的区域共定位，共享关联定位于功能编码变异rs1229984，且ADH1B位点的共享遗传信号在各数据集中一致与更高gResilience相关。",
+        "limitations": "本研究基于已发表GWAS汇总统计和公开转录组数据，属于整合分析而非前瞻性干预试验，不能直接证明急性禁食通过ADH1B因果性改善人类长寿韧性。急性禁食转录组仅来自11名健康志愿者的皮下脂肪组织配对活检，样本量小且组织单一，慢性间歇性禁食数据来自超重或肥胖中年人群，两类干预的人群特征和组织来源不同，直接比较其转录响应强度需谨慎。输入GWAS均基于欧洲 ancestry 人群，gResilience及其下游关联向其他 ancestry 人群的外推性未在正文中评估。跨平台pQTL共定位虽提供互补证据，但抗体与适配体平台对蛋白改变变异的敏感性差异仍可能影响结果解释。此外，正文未报告7个禁食-长寿候选基因的完整列表及ADH1B共定位的具体PP.H4数值，相关结论的定量强度需参考补充材料。",
+        "takeaways": "通过Genomic SEM整合五个衰老与长寿相关GWAS，构建的gResilience潜在因子捕获了寿命、父母寿命、特殊长寿与疾病、衰弱之间的共享遗传结构，并鉴定出33个独立位点，其中15个为新位点。多组织MTWAS和PoPS分析将gResilience映射到代谢、神经和免疫相关调控程序，提示其遗传结构涉及多系统生物学过程。与慢性间歇性禁食相比，急性26小时禁食的转录组响应与gResilience遗传信号重叠更强，并产生7个禁食-长寿候选基因。ADH1B在转录组、遗传和三个独立蛋白质组学资源中证据最一致，其共享信号定位于功能编码变异rs1229984，支持急性禁食-ADH1B轴作为连接急性营养剥夺反应与遗传长寿韧性的候选分子纽带，但因果方向与临床意义仍需实验验证。",
+        "figure_notes": [
+          {
+            "label": "FIGURE 1",
+            "caption_zh": "gResilience的遗传结构与common-factor GWAS。",
+            "what_question": "五个衰老与长寿相关性状之间的遗传相关性如何，gResilience潜在因子如何定义，以及其全基因组关联信号分布如何？",
+            "how_to_read": "先看A的遗传相关矩阵判断性状间方向与强度，再看B的Genomic SEM路径图理解潜在因子载荷与残差方差，最后看C的Manhattan图定位gResilience全基因组显著位点。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "五个衰老与长寿相关性状（寿命、父母寿命、特殊长寿、疾病、衰弱）的遗传相关矩阵分析。",
+                "comparison": "各性状两两之间的遗传相关系数方向与大小比较。",
+                "result": "橙色表示正相关、钢蓝色表示负相关，单元格内显示遗传相关系数，星号表示统计显著性；具体相关系数数值正文未报告。",
+                "statistics": "遗传相关系数及显著性星号；具体数值正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "Genomic SEM单因子common-factor模型拟合，定义gResilience潜在因子。",
+                "comparison": "五个GWAS汇总统计在潜在因子上的标准化载荷及残差方差比较。",
+                "result": "gResilience捕获五个GWAS汇总统计的共享遗传方差，寿命、父母寿命和特殊长寿为正向载荷，疾病和衰弱为负向载荷；标准化载荷及标准误的具体数值正文未报告。",
+                "statistics": "标准化因子载荷及括号内标准误；具体数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "gResilience common-factor GWAS的Manhattan图。",
+                "comparison": "各SNP的−log10(p)沿染色体位置的分布比较。",
+                "result": "在p<5×10−8阈值下鉴定出42个lead SNP、33个独立位点，其中15个为新位点；平均χ2=1.53，λGC=1.46，LDSC截距1.002（SE=0.0098），衰减比0.0038（SE=0.0185）。",
+                "statistics": "基因组显著性阈值p<5×10−8；平均χ2=1.53；λGC=1.46；LDSC截距1.002（SE=0.0098）；衰减比0.0038（SE=0.0185）。"
+              }
+            ],
+            "interpretation": "五个衰老相关性状共享可被单因子模型捕获的遗传结构，gResilience代表有利衰老遗传谱，其GWAS膨胀主要与多基因信号一致。",
+            "evidence": "遗传相关矩阵、Genomic SEM路径图及common-factor GWAS的Manhattan图，辅以LDSC截距和衰减比。",
+            "boundary": "该图展示遗传相关与潜在因子结构，不能单独证明因果关系；具体载荷和相关系数数值需参考正文补充表。"
+          },
+          {
+            "label": "FIGURE 2",
+            "caption_zh": "综合MTWAS分析描绘gResilience的泛组织景观。",
+            "what_question": "gResilience的遗传预测基因表达关联在47个GTEx v8组织中呈现何种组织特异性与共享模式？",
+            "how_to_read": "先看A环形图外圈Z分数颜色判断方向与强度、中圈最小Bonferroni校正p值、内圈显著基因数，再看B Miami图按组织比较基因-组织关联的Z分数分布并关注标注的top 15信号。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "47个GTEx v8组织的MTWAS环形可视化。",
+                "comparison": "各组织内基因-组织关联Z分数方向与强度、最小校正p值及显著基因数的比较。",
+                "result": "外圈以深橙（Z>5）、浅橙（0<Z≤5）、浅蓝（−5≤Z<0）和深蓝（Z<−5）显示方向与强度，中圈绿色环显示各组织最小Bonferroni校正p值，内圈棕色柱显示各组织显著MTWAS基因数；具体各组织数值正文未报告。",
+                "statistics": "Bonferroni校正TWAS p<0.05、pred_r2>0.01、pred_pv<0.05；各组织具体数值正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "跨组织gResilience相关MTWAS信号的Miami图。",
+                "comparison": "各基因-组织关联的MTWAS Z分数跨组织分布比较，|Z|≥4点高亮，top 15按绝对Z分数标注。",
+                "result": "HYKK在主动脉正相关（Z=7.13，p=1.04×10−12）而在EBV转化淋巴细胞负相关（Z=−7.08，p=1.45×10−12）；RNF123在小脑、额叶皮层、杏仁核、食管、结肠、动脉和心脏等多组织负相关（所有Z<−5.8，p<5×10−9）；top 15还包括LPA、HTT和TMPRSS5。",
+                "statistics": "HYKK主动脉Z=7.13、p=1.04×10−12；EBV转化淋巴细胞Z=−7.08、p=1.45×10−12；RNF123多组织Z<−5.8、p<5×10−9。"
+              }
+            ],
+            "interpretation": "gResilience的遗传预测表达关联跨越多个组织，既有组织特异性信号也有跨组织共享信号，涉及代谢、神经和免疫相关背景。",
+            "evidence": "47个GTEx v8组织的MTWAS环形图与Miami图，以及HYKK和RNF123的显著关联统计量。",
+            "boundary": "MTWAS基于表达预测模型，反映遗传预测表达关联而非直接功能实验；组织样本量和预测模型精度限制解释。"
+          },
+          {
+            "label": "FIGURE 3",
+            "caption_zh": "gResilience的整合基因优先级排序与方向性效应分析。",
+            "what_question": "哪些基因在PoPS分析中具有最高生物学优先级，其与gResilience关联的方向如何？",
+            "how_to_read": "先看A全基因组PoPS优先级景观，左侧阴影区和虚线为top 1%阈值，关注高亮基因；再看B按方向分类后分别排序的signed PoPS柱状图，柱长表示优先级、方向表示与gResilience关联方向。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "全基因组PoPS基因优先级排序。",
+                "comparison": "各基因PoPS得分与top 1%优先级阈值的比较。",
+                "result": "APOE得分最高（score=5.99，percentile>99.99%），其后为UBC、LPL和MEF2C，另包括NRXN1、DLG4、TCF7L2、AGT和HTT。",
+                "statistics": "APOE PoPS score=5.99，percentile>99.99%；top 1%阈值以虚线和阴影标示。"
+              },
+              {
+                "panel": "B",
+                "experiment": "按PoPS模型响应变量Y符号分类后的方向性可视化。",
+                "comparison": "正向与负向候选基因分别按PoPS得分排序，signed PoPS=PoPS_Score×sign(Y)比较。",
+                "result": "红色为正向方向基因、蓝色为负向方向基因，柱长反映生物学优先级、方向反映与gResilience关联方向，最高优先级基因位于两侧外缘；具体各基因signed PoPS数值正文未报告。",
+                "statistics": "signed PoPS=PoPS_Score×sign(Y)；具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "PoPS优先基因映射到脂质转运与代谢、泛素介导蛋白稳态、转录调控及突触神经元功能等生物学过程，与gResilience的多系统遗传结构一致。",
+            "evidence": "PoPS全基因组优先级景观和方向性柱状图，以及APOE等基因的得分与百分位。",
+            "boundary": "PoPS为基于生物学特征相似性的计算优先级排序，不直接证明基因功能或因果效应；方向性分类依赖模型响应变量符号。"
+          },
+          {
+            "label": "FIGURE 4",
+            "caption_zh": "不同禁食干预下的转录组改变与功能富集分析。",
+            "what_question": "慢性间歇性禁食6个月、12个月与急性26小时禁食分别诱导哪些差异表达基因及其Gene Ontology生物学过程富集？",
+            "how_to_read": "先看A–C火山图，虚线为|log2 fold change|=0.5和名义p=0.05阈值，红点上调、蓝点下调、灰点未达阈值；再看D–F柱状图，柱长为富集DEG数、颜色为校正p值。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "慢性间歇性禁食6个月的差异表达分析火山图。",
+                "comparison": "各基因log2 fold change与名义p值相对于统一DEG阈值的比较。",
+                "result": "红点为上调基因、蓝点为下调基因、灰点为未达DEG标准基因；具体DEG数量正文未报告。",
+                "statistics": "名义p<0.05且|log2 fold change|>0.5；具体DEG数量正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "慢性间歇性禁食12个月的差异表达分析火山图。",
+                "comparison": "各基因log2 fold change与名义p值相对于统一DEG阈值的比较。",
+                "result": "红点为上调基因、蓝点为下调基因、灰点为未达DEG标准基因；具体DEG数量正文未报告。",
+                "statistics": "名义p<0.05且|log2 fold change|>0.5；具体DEG数量正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "急性26小时禁食的差异表达分析火山图。",
+                "comparison": "各基因log2 fold change与名义p值相对于统一DEG阈值的比较。",
+                "result": "红点为上调基因、蓝点为下调基因、灰点为未达DEG标准基因；正文指出急性26小时禁食与gResilience相关转录组信号重叠更强，具体DEG数量正文未报告。",
+                "statistics": "名义p<0.05且|log2 fold change|>0.5；具体DEG数量正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "慢性间歇性禁食6个月DEG的Gene Ontology生物学过程富集分析。",
+                "comparison": "各富集通路的DEG数量与校正p值比较。",
+                "result": "柱长表示各通路富集DEG数，颜色梯度表示校正p值；具体通路名称与数值正文未报告。",
+                "statistics": "校正p值；具体数值正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "慢性间歇性禁食12个月DEG的Gene Ontology生物学过程富集分析。",
+                "comparison": "各富集通路的DEG数量与校正p值比较。",
+                "result": "柱长表示各通路富集DEG数，颜色梯度表示校正p值；具体通路名称与数值正文未报告。",
+                "statistics": "校正p值；具体数值正文未报告。"
+              },
+              {
+                "panel": "F",
+                "experiment": "急性26小时禁食DEG的Gene Ontology生物学过程富集分析。",
+                "comparison": "各富集通路的DEG数量与校正p值比较。",
+                "result": "柱长表示各通路富集DEG数，颜色梯度表示校正p值；具体通路名称与数值正文未报告。",
+                "statistics": "校正p值；具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "慢性间歇性禁食诱导的转录响应较温和，而急性26小时禁食的转录组改变与gResilience遗传信号重叠更强，提示急性营养剥夺可能更直接激活与长寿韧性相关的转录程序。",
+            "evidence": "三种禁食干预的火山图与Gene Ontology富集柱状图，以及正文对慢性与急性禁食响应强度的比较描述。",
+            "boundary": "差异表达采用名义p<0.05阈值而非多重校正阈值，且慢性与急性禁食的人群、组织和干预时长不同，直接比较响应强度需谨慎。"
+          },
+          {
+            "label": "FIGURE 5",
+            "caption_zh": "协同遗传与转录组景观揭示禁食-gResilience轴的组织特异性靶点。",
+            "what_question": "哪些基因的禁食诱导转录变化与gResilience遗传预测效应方向一致，这些候选基因在哪些组织中具有显著MTWAS关联？",
+            "how_to_read": "先看A散点图，x轴为禁食诱导log2 fold change、y轴为gResilience MTWAS Z分数，按方向一致性着色；再看B热图，行是优先候选基因、列是GTEx组织类别，彩色格表示显著关联且颜色对应A的分类，浅灰表示无显著关联。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "禁食诱导转录组变化与gResilience遗传预测效应的整合景观分析。",
+                "comparison": "各基因禁食log2 fold change与gResilience MTWAS Z分数的方向一致性比较。",
+                "result": "红色为协同靶点（禁食上调且遗传上与更高gResilience相关），如ADH1B和SEMA3F；蓝色为协同靶点（禁食下调且遗传上与更低gResilience相关），如ZNRF3和SLC22A3；棕色为方向不一致基因。",
+                "statistics": "MTWAS Z分数方向对齐为正值表示遗传预测更高表达与更高gResilience相关；具体Z分数和log2 fold change数值正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "优先禁食-gResilience候选基因的跨组织矩阵分析。",
+                "comparison": "各候选基因在GTEx组织类别中显著MTWAS关联的有无及方向一致性比较。",
+                "result": "彩色格表示显著基因-组织关联且颜色匹配A的分类，浅灰格表示无显著关联；SLC22A3在多个组织类别中呈广泛多效性信号，FADS3在脑和肝组织中呈较组织限制性关联。",
+                "statistics": "显著MTWAS关联定义同图2（Bonferroni校正TWAS p<0.05、pred_r2>0.01、pred_pv<0.05）；具体组织类别数值正文未报告。"
+              }
+            ],
+            "interpretation": "禁食响应与gResilience遗传信号在部分基因上方向协同，ADH1B和SEMA3F等为禁食上调且遗传支持更高gResilience的候选靶点，跨组织矩阵区分了广泛多效性与组织限制性信号。",
+            "evidence": "整合散点图与跨组织热图，以及ADH1B、SEMA3F、ZNRF3、SLC22A3和FADS3的方向一致性与组织分布描述。",
+            "boundary": "方向一致性为计算整合结果，不能证明禁食通过这些基因因果性影响gResilience；热图仅显示显著MTWAS关联的有无，未提供效应量。"
+          },
+          {
+            "label": "FIGURE 6",
+            "caption_zh": "三个独立蛋白质基因组学资源中ADH1B蛋白信号与gResilience的区域共定位。",
+            "what_question": "ADH1B cis-pQTL信号与gResilience GWAS信号在三个独立蛋白质组学资源中是否共享因果变异，功能编码变异rs1229984位于何处？",
+            "how_to_read": "分别看A（UKB-PPP）、B（deCODE）和C（Fenland）的区域关联图，上方青蓝色为gResilience GWAS信号、下方珊瑚红为ADH1B cis-pQTL信号，深红色高亮rs1229984并以垂直虚线标示其基因组位置，各资源标注共享因果变异后验概率PP.H4。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "UKB-PPP资源中ADH1B位点gResilience GWAS与ADH1B cis-pQTL的区域关联比较。",
+                "comparison": "上方gResilience GWAS信号与下方ADH1B cis-pQTL信号在ADH1B位点的区域关联模式比较，rs1229984位置高亮。",
+                "result": "显示ADH1B cis-pQTL与gResilience信号的区域共定位，rs1229984以深红色高亮并以垂直虚线标示；PP.H4具体数值正文未报告。",
+                "statistics": "共享因果变异后验概率PP.H4；具体数值正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "deCODE Genetics资源中ADH1B位点gResilience GWAS与ADH1B cis-pQTL的区域关联比较。",
+                "comparison": "上方gResilience GWAS信号与下方ADH1B cis-pQTL信号在ADH1B位点的区域关联模式比较，rs1229984位置高亮。",
+                "result": "显示ADH1B cis-pQTL与gResilience信号的区域共定位，rs1229984以深红色高亮并以垂直虚线标示；PP.H4具体数值正文未报告。",
+                "statistics": "共享因果变异后验概率PP.H4；具体数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "Fenland研究资源中ADH1B位点gResilience GWAS与ADH1B cis-pQTL的区域关联比较。",
+                "comparison": "上方gResilience GWAS信号与下方ADH1B cis-pQTL信号在ADH1B位点的区域关联模式比较，rs1229984位置高亮。",
+                "result": "显示ADH1B cis-pQTL与gResilience信号的区域共定位，rs1229984以深红色高亮并以垂直虚线标示；PP.H4具体数值正文未报告。",
+                "statistics": "共享因果变异后验概率PP.H4；具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "ADH1B cis-pQTL与gResilience信号在UKB-PPP、deCODE和Fenland三个独立资源中均显示区域共定位，共享关联定位于功能编码变异rs1229984，且ADH1B位点共享遗传信号一致与更高gResilience相关。",
+            "evidence": "三个独立蛋白质基因组学资源的区域关联图、rs1229984位置高亮及PP.H4标注，以及正文对跨队列可重复共定位的描述。",
+            "boundary": "共定位提示共享因果变异但不等同于功能验证；抗体与适配体平台对蛋白改变变异的敏感性差异可能影响结果，且PP.H4具体数值需参考补充材料。"
+          }
+        ]
+      },
+      "ai_status": "success_retried",
       "ai_error": "",
       "publishable": true,
       "gate_reasons": [],
