@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T20:27:53Z",
+  "generated_at": "2026-12-16T12:32:18Z",
   "last_run": {
     "status": "success",
-    "selected": 1,
-    "published": 1,
-    "candidates": 1,
-    "raw_candidates": 71,
-    "score_rejected": 3,
+    "selected": 0,
+    "published": 0,
+    "candidates": 0,
+    "raw_candidates": 70,
+    "score_rejected": 2,
     "scope_rejected": 65,
     "recovery_used": true,
     "q1_rejected": 5,
@@ -15,154 +15,8 @@
     "search_error": "",
     "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-15T20:27:53Z"
+    "finished_at": "2026-12-16T12:32:18Z"
   },
-  "processed": [
-    {
-      "id": "doi:10.1111/acel.70884",
-      "title": "Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.",
-      "authors": [
-        "Li RQ",
-        "Zhang RH",
-        "Lin YH",
-        "Lu TY",
-        "Wang J",
-        "Xu L"
-      ],
-      "journal": "Aging cell",
-      "year": "2026",
-      "doi": "10.1111/acel.70884",
-      "pmcid": "PMC13869239",
-      "pmid": "43186078",
-      "citation_count": 0,
-      "fulltext_urls": [
-        "https://doi.org/10.1111/acel.70884",
-        "https://europepmc.org/articles/PMC13869239",
-        "https://europepmc.org/articles/PMC13869239?pdf=render"
-      ],
-      "source": "Europe PMC",
-      "relevance_score": 10,
-      "relevance_evidence": [
-        "aging: aging, age-related, lifespan",
-        "multiomics: multi-omics, transcriptom"
-      ],
-      "figures": [
-        {
-          "label": "FIGURE 1",
-          "caption": "Genetic architecture and common‐factor GWAS of gResilience. (A) Genetic correlation matrix among five aging‐ and longevity‐related traits: Lifespan, parental lifespan, longevity, morbidity, and frailty. The color gradient indicates the direction and magnitude of genetic correlations, with orange denoting positive correlations and steel blue denoting negative correlations. Genetic correlation coefficients are shown within cells, and asterisks indicate statistical significance. (B) Genomic Structural Equation Model (Genomic SEM) defining the latent factor gResilience. The central latent construct captures shared genetic variance across the five GWAS summary statistics. Straight, single‐headed arrows indicate standardized factor loadings, with standard errors shown in parentheses. Curved, double‐headed arrows indicate residual variances not explained by the latent factor. Negative loadings for morbidity and frailty reflect their adverse direction relative to gResilience. (C) Manhattan plot showing the common‐factor GWAS results for gResilience. The x‐axis shows chromosomal position and the y‐axis shows −log10(p) for each SNP. Standardized estimates are shown in the Genomic SEM path diagram. gResilience represents a genomic latent factor derived from multiple aging‐ and longevity‐related traits. Morbidity reflects the hazard of first chronic disease onset estimated using a Cox proportional hazards model. Values in parentheses indicate standard errors.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g005.webp",
-          "local_url": "generated/assets/PMC13869239/fig-01.webp",
-          "asset_path": "generated/assets/PMC13869239/fig-01.webp",
-          "asset_bytes": 56100,
-          "asset_sha256": "c178c5eb5ecf9cf5c2b3f01e369e7333cc155265a23f4ed9c9a26073707887df",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "FIGURE 2",
-          "caption": "Comprehensive MTWAS profiling delineates the pan‐tissue landscape of gResilience. (A) Circular visualization of Multi‐Tissue Transcriptome‐Wide Association Study (MTWAS) results across 47 GTEx v8 tissues. The outer track displays gene‐level MTWAS Z ‐scores for individual gene–tissue associations, with colors indicating both direction and magnitude of association with gResilience: Strong positive ( Z > 5, dark orange), positive (0 < Z ≤ 5, light orange), negative (−5 ≤ Z < 0, light blue), and strong negative ( Z < −5, dark blue). The middle green ring shows the minimum Bonferroni‐adjusted MTWAS p value observed within each tissue. The innermost tan bar plot indicates the number of significant MTWAS genes identified in each tissue. (B) Miami plot showing the global distribution of gResilience‐associated MTWAS signals across tissues. Each point represents a gene–tissue association. The y ‐axis denotes the MTWAS Z ‐score, with positive associations shown in orange and negative associations shown in blue. Points with | Z | ≥ 4 were visually highlighted, and the top 15 gene–tissue associations ranked by absolute MTWAS Z ‐score, including HYKK, LPA, HTT, RNF123 and TMPRSS5, were annotated. Background gray zebra stripes distinguish different GTEx tissues. MTWAS analyses were performed using GTEx v8 expression prediction models. After quality control, 47 tissues with sample size > 100 were retained from the available GTEx v8 tissue resources. Significant MTWAS associations were defined as Bonferroni‐corrected TWAS p < 0.05, expression prediction model accuracy pred_r 2 > 0.01 and model prediction p value pred_pv < 0.05. Gene symbols for the most robust cross‐tissue signals are italicized.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g002.webp",
-          "local_url": "generated/assets/PMC13869239/fig-02.webp",
-          "asset_path": "generated/assets/PMC13869239/fig-02.webp",
-          "asset_bytes": 73226,
-          "asset_sha256": "f9955e01890af7216870d161abcc0f2db54efaba06e284981fb363f38fbd78fc",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "FIGURE 3",
-          "caption": "Integrative gene prioritization and directional effect analysis for gResilience. (A) Genome‐wide priority landscape of candidate genes ranked by Polygenic Priority Score (PoPS). Each point represents a gene, and the PoPS score reflects the extent to which its biological features resemble those of genes implicated by gResilience‐associated genetic signals. The left shaded region and dashed vertical line denote the top 1% priority threshold. High‐priority candidate genes identified by PoPS, including APOE, are highlighted. (B) Directional visualization of prioritized candidate genes. Genes were first classified as positive‐ or negative‐direction candidates according to the sign of the PoPS model response variable Y, and then ranked within each direction by PoPS score. Bars show signed PoPS scores, calculated as PoPS_Score × sign(Y), such that bar magnitude reflects biological priority and bar orientation reflects the direction of association with gResilience. Positive‐direction genes are shown in red and negative‐direction genes are shown in blue. Positive and negative groups were ranked separately, with the highest‐priority genes positioned at the two outer edges and progressively lower‐ranked genes descending toward the center. Numeric labels indicate absolute PoPS scores.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g003.webp",
-          "local_url": "generated/assets/PMC13869239/fig-03.webp",
-          "asset_path": "generated/assets/PMC13869239/fig-03.webp",
-          "asset_bytes": 25212,
-          "asset_sha256": "4332a5b7a94d72059bc1e430283259a17ae4a11d06956b3bd3b47b42892777dc",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "FIGURE 4",
-          "caption": "Transcriptomic alterations and functional enrichment analysis across fasting interventions. (A–C) Volcano plots showing differentially expressed genes under distinct fasting interventions. (A) Chronic intermittent fasting for 6 months. (B) Chronic intermittent fasting for 12 months. (C) Acute fasting for 26 h. Differentially expressed genes were defined using a uniform threshold of nominal p < 0.05 and |log 2 fold change| > 0.5 across all fasting comparisons. Dashed vertical lines denote |log 2 fold change| = 0.5, and dashed horizontal lines denote nominal p = 0.05. Red dots indicate upregulated genes, blue dots indicate downregulated genes and gray dots indicate genes that did not meet the DEG criteria. (D–F) Bar plots showing Gene Ontology Biological Process enrichment analysis of DEGs from (D), chronic intermittent fasting for 6 months, (E), chronic intermittent fasting for 12 months and (F), acute fasting for 26 h. Bar length indicates the number of DEGs enriched in each pathway, and the color gradient represents the adjusted p value.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g007.webp",
-          "local_url": "generated/assets/PMC13869239/fig-04.webp",
-          "asset_path": "generated/assets/PMC13869239/fig-04.webp",
-          "asset_bytes": 39158,
-          "asset_sha256": "ef0f1396bda012d8ee3563a5ae40ca28ac4fda6773e131a42105d59dec96a846",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "FIGURE 5",
-          "caption": "Synergistic genetic and transcriptomic landscape reveals tissue‐specific targets of the fasting–gResilience axis. (A) Integrative landscape mapping fasting‐induced transcriptomic changes against genetically predicted effects on gResilience. The x ‐axis represents the fasting‐induced transcriptomic effect size, measured as log 2 fold change, and the y ‐axis shows the MTWAS Z ‐score from the gResilience analysis. The direction of the MTWAS Z ‐score was aligned such that positive values indicate genetically predicted higher expression associated with higher gResilience, whereas negative values indicate genetically predicted higher expression associated with lower gResilience. Genes are color‐coded according to directional concordance between fasting response and genetic association. Red points denote synergistic targets for which fasting upregulates genes genetically associated with higher gResilience, such as ADH1B and SEMA3F. Blue points denote synergistic targets for which fasting downregulates genes genetically associated with lower gResilience, such as ZNRF3 and SLC22A3. Brown points indicate directionally discordant genes, for which fasting‐induced transcriptional changes oppose the genetically predicted direction of gResilience association. (B) Cross‐tissue matrix of prioritized fasting–gResilience candidate genes. The heatmap shows GTEx tissue categories in which prioritized genes exhibited significant gResilience MTWAS associations. Rows represent prioritized genes and columns represent human tissue categories collapsed from GTEx tissue labels for visualization. Colored tiles indicate significant gene–tissue associations, with colors matching the directional concordance categories defined in (A). Light gray tiles indicate no significant MTWAS association for that gene–tissue pair. This cross‐tissue profiling distinguishes broadly pleiotropic gResilience MTWAS signals, such as SLC22A3 across multiple tissue categories, from more tissue‐restricted associations, such as FADS3 in brain and liver tissues.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g006.webp",
-          "local_url": "generated/assets/PMC13869239/fig-05.webp",
-          "asset_path": "generated/assets/PMC13869239/fig-05.webp",
-          "asset_bytes": 33180,
-          "asset_sha256": "a0f225f5b4de3075334e4a87c790d55b2a88c06a23bddb616d5783a32faf8466",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "FIGURE 6",
-          "caption": "Regional colocalization of the ADH1B protein signal and gResilience across three independent proteogenomic resources. (A–C) Regional association plots comparing gResilience GWAS signals (top, cyan‐blue) and ADH1B cis‐pQTL signals (bottom, coral red) at the ADH1B locus using data from the UK Biobank Pharma Proteomics Project (A), deCODE Genetics (B), and the Fenland study (C). The functional coding variant rs1229984 is highlighted in deep crimson, with the vertical dashed line indicating its genomic position. The posterior probability for a shared causal variant (PP.H4) is indicated for each proteogenomic resource. Genomic positions are based on GRCh37.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13869239.1/ACEL-25-e70884-g001.webp",
-          "local_url": "generated/assets/PMC13869239/fig-06.webp",
-          "asset_path": "generated/assets/PMC13869239/fig-06.webp",
-          "asset_bytes": 62942,
-          "asset_sha256": "932494be983fe00e43703cd1937ac06a51cf96d15ab7a4beeb86400c9253c895",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        }
-      ],
-      "supplements": [
-        {
-          "label": "Supplementary file 1",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869239/bin/ACEL-25-e70884-s002.docx",
-          "description": "Data S1: acel70884‐sup‐0001‐Supinfo1.docx."
-        },
-        {
-          "label": "Supplementary file 2",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869239/bin/ACEL-25-e70884-s001.xlsx",
-          "description": "Data S2: acel70884‐sup‐0002‐DataS1.xlsx."
-        },
-        {
-          "label": "Supplementary file 3",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869239/bin/ACEL-25-e70884-s003.docx",
-          "description": "Supplementary Figure 1: Quantile–quantile plot of the gResilience common‐factor GWAS. Supplementary Figure 2: Phenome‐wide MR profile of gResilience. Supplementary Figure 3: Spatially resolved genomic mapping and tissue‐specific enrichment of genetic resilience (gResilience) in mouse embryonic tissues. Supplementary Figure 4: Multi‐dimensional characterization of transcriptional regulatory landscapes underlying human longevity resilience. Supplementary Figure 5: Cell‐type‐specific transcriptomic landscape of gResilience identified by scPrediXcan."
-        }
-      ],
-      "fulltext_ok": true,
-      "asset_errors": [],
-      "assets_required": true,
-      "metrics": {
-        "impact_factor": "7.7",
-        "jcr": "SCI Q1",
-        "jcr_quartile": "Q1",
-        "jcr_q1": true,
-        "status": "matched",
-        "source": "EasyScholar",
-        "retrieved_at": "2026-11-28T08:57:33Z"
-      },
-      "journal_display": "Aging cell（IF 7.7；JCR SCI Q1）",
-      "updated_at": "2026-12-15T20:27:01Z",
-      "ai_status": "success_retried",
-      "ai_error": "",
-      "publishable": true,
-      "gate_reasons": [],
-      "status": "published"
-    }
-  ],
+  "processed": [],
   "pending_candidates": []
 }

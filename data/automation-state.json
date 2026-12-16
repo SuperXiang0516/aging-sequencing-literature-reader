@@ -6769,14 +6769,14 @@
       "retrieved_at": "2026-12-15T20:24:31Z"
     }
   },
-  "updated_at": "2026-12-15T20:27:53Z",
+  "updated_at": "2026-12-16T12:32:18Z",
   "last_run": {
     "status": "success",
-    "selected": 1,
-    "published": 1,
-    "candidates": 1,
-    "raw_candidates": 71,
-    "score_rejected": 3,
+    "selected": 0,
+    "published": 0,
+    "candidates": 0,
+    "raw_candidates": 70,
+    "score_rejected": 2,
     "scope_rejected": 65,
     "recovery_used": true,
     "q1_rejected": 5,
@@ -6784,6 +6784,6 @@
     "search_error": "",
     "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-15T20:27:53Z"
+    "finished_at": "2026-12-16T12:32:18Z"
   }
 }
