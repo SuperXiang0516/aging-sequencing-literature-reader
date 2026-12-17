@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:32:18Z",
+  "generated_at": "2026-12-17T07:22:47Z",
   "last_run": {
-    "status": "success",
+    "status": "fallback_ncbi",
     "selected": 0,
     "published": 0,
     "candidates": 0,
-    "raw_candidates": 70,
-    "score_rejected": 2,
-    "scope_rejected": 65,
-    "recovery_used": true,
-    "q1_rejected": 5,
+    "raw_candidates": 40,
+    "score_rejected": 0,
+    "scope_rejected": 40,
+    "recovery_used": false,
+    "q1_rejected": 0,
     "skipped_without_pmcid": 0,
-    "search_error": "",
+    "search_error": "Europe PMC HTTP 503: HTTP Error 503:",
     "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-16T12:32:18Z"
+    "finished_at": "2026-12-17T07:22:47Z"
   },
   "processed": [],
   "pending_candidates": []
