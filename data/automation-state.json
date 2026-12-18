@@ -5861,6 +5861,262 @@
       "publishable": true,
       "gate_reasons": [],
       "status": "published"
+    },
+    "doi:10.1080/19768354.2026.2769645": {
+      "id": "doi:10.1080/19768354.2026.2769645",
+      "title": "Integrated blood methylome-transcriptome profiling identifies candidate shared and phenotype-specific signatures associated with pulmonary vascular enlargement and aortic bulging in dogs.",
+      "authors": [
+        "Kim S",
+        "Lee J",
+        "Hwang TS",
+        "Ko H",
+        "Kim J"
+      ],
+      "journal": "Animal cells and systems",
+      "year": "2027",
+      "doi": "10.1080/19768354.2026.2769645",
+      "pmcid": "PMC13872705",
+      "pmid": "43195983",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1080/19768354.2026.2769645",
+        "https://europepmc.org/articles/PMC13872705",
+        "https://europepmc.org/articles/PMC13872705?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 9,
+      "relevance_evidence": [
+        "multiomics: transcriptom, methylom",
+        "disease_bridge: cardiovascular"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1.",
+          "caption": "Study design of vascular phenotype analysis. Dogs were grouped according to radiographically defined vascular phenotypes, and PVE and AB groups were independently compared with the control group.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0001_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0001_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0001_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-01.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-01.webp",
+          "asset_bytes": 56914,
+          "asset_sha256": "a5a72f287ed0368f6932b367b84124169dda72878547ab361df9c80711ba5a30",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2.",
+          "caption": "Integrated epigenetic and transcriptomic features associated with pulmonary vascular enlargement (PVE). (A) EWAS Manhattan plot for PVE vs. control. (B) Distribution of hyper- and hypomethylated CpG sites among all tested CpG sites and Bonferroni-significant DMCs. (C) Genes annotated to DMCs with large methylation differences, including VAV3 and WNT5B. (D) Transcriptome-wide differential expression results. (E) Numbers of upregulated and downregulated nominal DEGs. (F) GO enrichment analysis of upregulated nominal DEGs.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0002_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0002_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0002_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-02.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-02.webp",
+          "asset_bytes": 129112,
+          "asset_sha256": "ee22c55a00c3d9bfe44f332abab732492001e4ddf39dc2f40ddba3e42ce54ae7",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3.",
+          "caption": "Integrated epigenetic and transcriptomic features associated with aortic bulging (AB). (A) EWAS Manhattan plot for AB versus control. (B) Distribution of hyper- and hypomethylated CpG sites among all tested CpG sites and Bonferroni-significant DMCs. (C) Genes annotated to DMCs with large methylation differences, including GPC6 and CHSY3. (D) Transcriptome-wide differential expression results. (E) Numbers of upregulated and downregulated nominal DEGs. (F) KEGG enrichment analysis of downregulated nominal DEGs.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0003_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0003_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0003_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-03.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-03.webp",
+          "asset_bytes": 115824,
+          "asset_sha256": "8134f9ded6d775a81a6d18653fad0a1a7cc7bc042691ef068e5b9583cd50faea",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4.",
+          "caption": "Comparative pathway-level signatures between pulmonary vascular enlargement (PVE) and aortic bulging (AB). Comparison of significantly enriched pathways associated with DNA methylation changes in PVE and AB. Focal adhesion, Rap1 signaling, cGMP-PKG signaling, Calcium signaling, and Gap junction were significantly enriched in both groups. Wnt signaling was significantly enriched in PVE, while IgSF CAM signaling was significantly enriched in AB.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0004_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0004_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0004_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-04.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-04.webp",
+          "asset_bytes": 67888,
+          "asset_sha256": "07c7cde39334803b01de70aa3de4a197dfcf21badd8c087a131024b8075744f8",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "3.6",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-18T06:44:43Z"
+      },
+      "journal_display": "Animal cells and systems（IF 3.6；JCR SCI Q1）",
+      "updated_at": "2026-12-18T06:48:04Z",
+      "article": {
+        "title_zh": "整合血液甲基化组-转录组分析识别犬肺动脉血管扩张与主动脉膨出的候选共享及表型特异性特征",
+        "lead": "本研究对79只犬的血液样本进行全基因组亚硫酸氢盐测序（whole-genome bisulfite sequencing, WGBS）和RNA测序（RNA-seq），比较肺动脉血管扩张（pulmonary vascular enlargement, PVE）组（n=6）和主动脉膨出（aortic bulging, AB）组（n=4）与对照组（n=69）的分子特征。结果显示，PVE以细胞周期相关基因的转录变化为特征，而AB以蛋白聚糖和糖胺聚糖相关基因的甲基化变化为特征，并伴随核糖体相关基因上调及细胞黏附和相关细胞信号通路的关联。",
+        "background": "在患有心血管疾病的犬中，X线影像可观察到肺血管和主动脉的改变，但这些影像学表型背后的分子变化仍不清楚。DNA甲基化和基因表达是调控血管重塑的重要表观遗传与转录机制，但此前缺乏针对犬PVE和AB的整合血液甲基化组-转录组研究。本研究利用WGBS和RNA-seq数据，旨在识别与这两种血管影像表型相关的差异甲基化CpG位点（differentially methylated CpG, DMC）和差异表达基因（differentially expressed gene, DEG），并比较其功能通路特征。",
+        "research_question": "犬PVE和AB这两种影像学定义的血管表型是否各自具有特异的血液DNA甲基化改变和转录组改变，以及两者是否存在共享的甲基化相关通路特征？",
+        "study_design": "研究纳入79只就诊于庆尚国立大学兽医教学医院的犬，所有犬均有WGBS和RNA-seq数据。根据X线影像表现，10只犬被归为病例组，其中6只为PVE组（3只记录为肺血管扩张，3只为轻度或中度主肺动脉膨出），4只为AB组（3只为轻度主动脉弓膨出，1只为轻度主动脉膨出），两组无重叠。其余69只无上述影像学表现的犬作为对照组，PVE组和AB组分别独立与对照组比较。",
+        "methods": "研究经庆尚国立大学机构动物护理与使用委员会批准（GNU-220713-D0082），并获得犬主知情同意。从颈静脉采集全血，EDTA抗凝管样本用于血液学分析和基因组DNA提取，血清分离管用于生化分析；PAXgene Blood RNA Tubes采集的血液用于RNA提取。基因组DNA用Exgene Blood SV mini kit提取，经Qubit荧光计和Infinite F200微孔板读数仪评估浓度与纯度，琼脂糖凝胶电泳评估完整性；总RNA用PAXgene Blood RNA Kit提取，经Qubit、Infinite F200和4,200 TapeStation系统评估质量，合格样本用于建库。WGBS文库由Macrogen Inc.使用xGen Methyl-Seq Library Prep Kit和EZ DNA Methylation-Gold Kit构建，在Illumina NovaSeq X Plus平台进行151 bp双端测序。测序数据用Trim Galore v0.6.7去除接头和低质量碱基（质量阈值20，最大错误率0.1，最小接头重叠1 bp，接头序列AGATCGGAAGAGC），用Bismark v0.22.3以定向双端模式比对至犬参考基因组ROS_Cfam_1.0（GCF_014441545.1），最小比对分数为L,0,−0.2，最大插入片段500 bp；用Picard MarkDuplicates v2.23.9标记重复，用MethylDackel（–mergeContext）提取CpG甲基化计数并合并互补胞嘧啶的甲基化调用，排除重复标记读段。每个CpG位点的甲基化水平为甲基化读段数除以甲基化与未甲基化读段总数。PVE和AB比较分别进行CpG过滤：无覆盖或读段深度低于5视为缺失；保留在相应病例组所有犬中均非缺失且全部样本总体缺失率≤5%的位点，过滤后PVE和AB分析分别纳入5,677,730和5,753,162个CpG位点。差异甲基化分析采用Bonferroni校正P<0.05定义DMC；功能富集分析使用FDR校正P<0.05的CpG相关基因及名义P<0.05且|logFC|>1的蛋白编码RNA-seq候选基因。数据可得性方面，补充表1–3、补充图及补充材料可在线获取（https://doi.org/10.1080/19768354.2026.2769645）。",
+        "results": "在PVE组与对照组的比较中，共分析5,677,730个CpG位点，鉴定出218个Bonferroni校正P<0.05的DMC，其中209个高甲基化、9个低甲基化；83个（38.1%）位于转录本体内，7个（3.2%）位于转录本上下游1 kb内，128个（58.7%）位于这些区域之外，共注释到76个唯一基因。18个DMC的中位beta值绝对差异≥0.100，均位于转录本体内，涉及STK32B、VAV3、CALM3、HIVEP2、MYT1L、LHFPL6、CDH18、SRPK2、ARHGEF3、WNT5B、ADAMTS18、MYO5B、RAB30、KLKB1、AK7、DGKB、OR51V20和EPB41L2等基因，其中VAV3（Δ中位beta=0.182）、ARHGEF3（Δ中位beta=0.132）和WNT5B（Δ中位beta=0.128）被选作进一步讨论。RNA-seq分析17,017个基因，仅ACTN2经多重检验校正后仍显著上调（logFC=3.54，校正P=0.022）；蛋白编码基因中440个满足名义P<0.05且|logFC|>1，包括363个上调和77个下调基因，有基因符号的359个中302个上调、57个下调。Bonferroni显著DMC相关基因与RNA-seq候选基因集均包含CNTNAP5和LHFPL6，其中CNTNAP5甲基化和RNA表达均升高，LHFPL6甲基化升高但RNA表达降低。功能富集显示，PVE上调RNA基因在染色体分离、纤毛组装和细胞分裂等条目显著富集（FDR<0.05），细胞周期通路显著富集（FDR=0.000967），Fanconi贫血和马达蛋白通路名义P<0.05；下调基因中非经典Wnt信号、TGF-β受体信号和激活素受体信号负调控等条目名义P<0.05但多重校正后不显著，且无KEGG通路达到显著。PVE甲基化相关基因在细胞黏附和细胞-细胞黏附条目显著富集（FDR<0.05），cGMP-PKG信号、黏着斑、Rap1信号、间隙连接、Wnt信号和钙信号通路显著富集；细胞迁移和肌动球蛋白结构组织名义P<0.05但多重校正后不显著。在AB组与对照组的比较中，共分析5,753,162个CpG位点，鉴定出70个Bonferroni校正P<0.05的DMC，其中65个高甲基化、5个低甲基化；31个（44.3%）位于转录本体内，1个（1.4%）位于转录本上下游1 kb内，38个（54.3%）位于这些区域之外，共注释到28个唯一基因。18个DMC的中位beta值绝对差异≥0.100，均位于转录本体内，涉及GPC6、CHSY3、CSMD1、SLC25A21、ANK3、MMP20、BLTP3B、LRCH1、C8orf76、NKAIN2、ITGA2、LUZP2、NCKAP5、RASGEF1B、CHSY1、KIAA0825、CD160和THSD7A等基因，其中GPC6（Δ中位beta=−0.696）、CHSY3（Δ中位beta=−0.676）和CHSY1（Δ中位beta=0.118）被选作进一步讨论。RNA-seq分析17,607个基因，两个基因经多重检验校正后仍显著：GLNB2上调（logFC=5.71，校正P=0.009），ZBTB9下调（logFC=−4.83，校正P=0.009）；蛋白编码基因中1,316个满足名义P<0.05且|logFC|>1，包括389个上调和927个下调基因，有基因符号的1,167个中328个上调、839个下调。Bonferroni显著DMC相关基因与RNA-seq候选基因集均包含SLC25A21，其甲基化和RNA表达均升高。AB甲基化相关基因中，细胞黏附、黏着斑、Rap1信号、cGMP-PKG信号、钙信号和间隙连接在PVE和AB中均显著富集，Wnt信号在PVE中显著富集，而IgSF CAM信号在AB中显著富集；AB上调基因中核糖体通路显著富集，下调基因中胰岛素受体、黏着斑和整合素信号等通路富集。",
+        "limitations": "本研究样本量较小，PVE组仅6只、AB组仅4只，且病例组与对照组样本量高度不平衡，可能影响差异甲基化和差异表达分析的统计效能与稳定性。病例表型基于X线影像定义，PVE组包含肺血管扩张和主肺动脉膨出，AB组包含主动脉弓膨出和主动脉膨出，表型内部存在异质性。血液样本反映的是外周血甲基化组和转录组，不能直接等同于肺血管或主动脉局部的分子改变。此外，RNA-seq中经多重检验校正后仍显著的基因很少，多数功能富集结果基于名义显著基因，需谨慎解释。",
+        "takeaways": "本研究整合血液WGBS和RNA-seq数据，发现PVE以细胞周期相关基因的转录变化为特征，AB以蛋白聚糖和糖胺聚糖相关基因（如GPC6、CHSY3）的甲基化变化为特征，并伴随核糖体相关基因上调。两种表型共享细胞黏附、黏着斑、Rap1信号、cGMP-PKG信号、钙信号和间隙连接等甲基化相关通路，而Wnt信号在PVE中特异、IgSF CAM信号在AB中特异。这些候选分子特征为理解犬肺血管和主动脉影像学改变的分子机制提供了线索，但样本量小且为血液样本，结论需在更大样本和局部组织中验证。",
+        "figure_notes": [
+          {
+            "label": "Figure 1",
+            "caption_zh": "血管表型分析的研究设计。根据X线影像定义的血管表型对犬进行分组，PVE组和AB组分别独立与对照组比较。",
+            "what_question": "研究如何根据影像学表型对犬进行分组并设计比较？",
+            "how_to_read": "该图为研究设计示意图，展示79只犬按X线影像表现分为PVE组（n=6）、AB组（n=4）和对照组（n=69），PVE和AB分别与对照组比较。",
+            "panel_reading": [
+              {
+                "panel": "整体设计",
+                "experiment": "根据X线影像表现对79只犬进行分组，所有犬均有WGBS和RNA-seq数据。",
+                "comparison": "PVE组（n=6）和AB组（n=4）分别独立与对照组（n=69）比较，两组无重叠。",
+                "result": "PVE组包括3只肺血管扩张和3只轻度或中度主肺动脉膨出；AB组包括3只轻度主动脉弓膨出和1只轻度主动脉膨出。",
+                "statistics": "正文未报告该设计图的统计量。"
+              }
+            ],
+            "interpretation": "该图明确了研究的分组逻辑和比较策略，即两种血管表型分别与同一对照组进行独立比较。",
+            "evidence": "正文Methods和Results中关于分组及样本量的描述，以及Table 1的个体信息。",
+            "boundary": "该图仅展示研究设计，不提供分子结果；分组基于影像学表现，表型内部存在异质性。"
+          },
+          {
+            "label": "Figure 2",
+            "caption_zh": "与肺动脉血管扩张（PVE）相关的整合表观遗传和转录组特征。（A）PVE vs. 对照的EWAS曼哈顿图；（B）所有检测CpG位点和Bonferroni显著DMC中高甲基化与低甲基化CpG位点的分布；（C）注释到甲基化差异较大DMC的基因，包括VAV3和WNT5B；（D）全转录组差异表达结果；（E）名义DEG的上调和下调数量；（F）上调名义DEG的GO富集分析。",
+            "what_question": "PVE组与对照组相比存在哪些DNA甲基化改变和基因表达改变，其功能富集特征如何？",
+            "how_to_read": "按A至F顺序阅读：A为EWAS曼哈顿图，横轴为1至38号染色体，纵轴为−log10 P值，虚线为显著性线；B为饼图比较全部CpG与Bonferroni显著CpG的高/低甲基化比例；C为VAV3和WNT5B的甲基化beta值箱线图；D为火山图，横轴为log2 fold change，纵轴为−log10 P值；E为DEG数量柱状图；F为上调基因GO富集点图，点大小为基因数，颜色为−log10 P值。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对PVE组（n=6）和对照组（n=69）的5,677,730个CpG位点进行EWAS分析。",
+                "comparison": "PVE组 vs. 对照组。",
+                "result": "曼哈顿图突出显示注释到VAV3、WNT5B等基因的CpG位点位于显著性虚线之上。",
+                "statistics": "共218个DMC达到Bonferroni校正P<0.05。"
+              },
+              {
+                "panel": "B",
+                "experiment": "比较全部检测CpG位点与Bonferroni显著DMC中高甲基化和低甲基化的比例。",
+                "comparison": "全部CpG位点 vs. Bonferroni显著DMC。",
+                "result": "Bonferroni显著DMC中209个高甲基化、9个低甲基化。",
+                "statistics": "Bonferroni校正P<0.05。"
+              },
+              {
+                "panel": "C",
+                "experiment": "展示VAV3和WNT5B的甲基化beta值分布。",
+                "comparison": "PVE组 vs. 对照组。",
+                "result": "VAV3和WNT5B在PVE组中甲基化beta值高于对照组；VAV3的Δ中位beta=0.182，WNT5B的Δ中位beta=0.128。",
+                "statistics": "正文未报告箱线图的具体统计检验量。"
+              },
+              {
+                "panel": "D",
+                "experiment": "对17,017个基因进行全转录组差异表达分析。",
+                "comparison": "PVE组 vs. 对照组。",
+                "result": "火山图标记上调和下调基因；仅ACTN2经多重检验校正后显著上调（logFC=3.54，校正P=0.022）。",
+                "statistics": "校正P=0.022（ACTN2）。"
+              },
+              {
+                "panel": "E",
+                "experiment": "统计名义DEG数量。",
+                "comparison": "PVE组 vs. 对照组。",
+                "result": "440个蛋白编码基因满足名义P<0.05且|logFC|>1，其中363个上调、77个下调。",
+                "statistics": "名义P<0.05且|logFC|>1。"
+              },
+              {
+                "panel": "F",
+                "experiment": "对上调名义DEG进行GO富集分析。",
+                "comparison": "PVE组上调基因的GO条目富集。",
+                "result": "染色体分离、纤毛组装和细胞分裂等条目显著富集（FDR<0.05），细胞周期通路显著富集（FDR=0.000967）。",
+                "statistics": "FDR<0.05；细胞周期通路FDR=0.000967。"
+              }
+            ],
+            "interpretation": "PVE组以高甲基化为主，VAV3和WNT5B等细胞骨架和细胞迁移相关基因甲基化升高，转录组以上调基因的细胞周期相关通路富集为特征。",
+            "evidence": "正文Results中PVE甲基化和表达分析结果，以及Figure 2图注。",
+            "boundary": "RNA-seq中仅ACTN2经多重检验校正后显著，功能富集主要基于名义显著基因；样本量小，结论需验证。"
+          },
+          {
+            "label": "Figure 3",
+            "caption_zh": "与主动脉膨出（AB）相关的整合表观遗传和转录组特征。（A）AB vs. 对照的EWAS曼哈顿图；（B）所有检测CpG位点和Bonferroni显著DMC中高甲基化与低甲基化CpG位点的分布；（C）注释到甲基化差异较大DMC的基因，包括GPC6和CHSY3；（D）全转录组差异表达结果；（E）名义DEG的上调和下调数量；（F）下调名义DEG的KEGG富集分析。",
+            "what_question": "AB组与对照组相比存在哪些DNA甲基化改变和基因表达改变，其功能富集特征如何？",
+            "how_to_read": "按A至F顺序阅读：A为EWAS曼哈顿图，横轴为1至38号染色体，纵轴为−log10 P值；B为饼图比较全部CpG与Bonferroni显著CpG的高/低甲基化比例；C为GPC6和CHSY3的甲基化beta值箱线图；D为火山图；E为DEG数量柱状图；F为下调基因KEGG富集点图，点大小为基因数，颜色为−log10 P值。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对AB组（n=4）和对照组（n=69）的5,753,162个CpG位点进行EWAS分析。",
+                "comparison": "AB组 vs. 对照组。",
+                "result": "曼哈顿图突出显示若干注释到基因的CpG位点位于显著性虚线之上。",
+                "statistics": "共70个DMC达到Bonferroni校正P<0.05。"
+              },
+              {
+                "panel": "B",
+                "experiment": "比较全部检测CpG位点与Bonferroni显著DMC中高甲基化和低甲基化的比例。",
+                "comparison": "全部CpG位点 vs. Bonferroni显著DMC。",
+                "result": "Bonferroni显著DMC中65个高甲基化、5个低甲基化。",
+                "statistics": "Bonferroni校正P<0.05。"
+              },
+              {
+                "panel": "C",
+                "experiment": "展示GPC6和CHSY3的甲基化beta值分布。",
+                "comparison": "AB组 vs. 对照组。",
+                "result": "GPC6和CHSY3在对照组中甲基化beta值高于AB组；GPC6的Δ中位beta=−0.696，CHSY3的Δ中位beta=−0.676。",
+                "statistics": "正文未报告箱线图的具体统计检验量。"
+              },
+              {
+                "panel": "D",
+                "experiment": "对17,607个基因进行全转录组差异表达分析。",
+                "comparison": "AB组 vs. 对照组。",
+                "result": "火山图标记上调和下调基因；GLNB2上调（logFC=5.71，校正P=0.009），ZBTB9下调（logFC=−4.83，校正P=0.009）。",
+                "statistics": "校正P=0.009（GLNB2和ZBTB9）。"
+              },
+              {
+                "panel": "E",
+                "experiment": "统计名义DEG数量。",
+                "comparison": "AB组 vs. 对照组。",
+                "result": "1,316个蛋白编码基因满足名义P<0.05且|logFC|>1，其中389个上调、927个下调。",
+                "statistics": "名义P<0.05且|logFC|>1。"
+              },
+              {
+                "panel": "F",
+                "experiment": "对下调名义DEG进行KEGG通路富集分析。",
+                "comparison": "AB组下调基因的KEGG通路富集。",
+                "result": "胰岛素受体、黏着斑和整合素信号等通路在下调基因中富集。",
+                "statistics": "正文未报告该面板的具体FDR或P值。"
+              }
+            ],
+            "interpretation": "AB组以高甲基化为主，GPC6和CHSY3等蛋白聚糖和糖胺聚糖相关基因甲基化降低，转录组以下调基因的黏着斑和整合素信号等通路富集为特征。",
+            "evidence": "正文Results中AB甲基化和表达分析结果，以及Figure 3图注。",
+            "boundary": "RNA-seq中仅GLNB2和ZBTB9经多重检验校正后显著，功能富集主要基于名义显著基因；样本量小，结论需验证。"
+          },
+          {
+            "label": "Figure 4",
+            "caption_zh": "肺动脉血管扩张（PVE）与主动脉膨出（AB）的通路水平特征比较。比较PVE和AB中DNA甲基化改变相关的显著富集通路：黏着斑、Rap1信号、cGMP-PKG信号、钙信号和间隙连接在两组中均显著富集；Wnt信号在PVE中显著富集，而IgSF CAM信号在AB中显著富集。",
+            "what_question": "PVE和AB在DNA甲基化相关通路、上调基因和下调基因水平上是否存在共享和特异的通路特征？",
+            "how_to_read": "该点图纵轴为生物学通路和GO条目，横轴为三种数据类型（Methylation、RNA-UP、RNA-DOWN），每种数据类型分为PVE和AB两列；蓝色点代表PVE，橙色点代表AB，点大小随−log10 P值增大；图中部标注Shared，上部和下部分别标注PVE-specific和AB-specific。",
+            "panel_reading": [
+              {
+                "panel": "整体比较",
+                "experiment": "比较PVE和AB中DNA甲基化相关基因、上调基因和下调基因的通路富集结果。",
+                "comparison": "PVE vs. AB，涵盖Methylation、RNA-UP和RNA-DOWN三种数据类型。",
+                "result": "黏着斑、Rap1信号、cGMP-PKG信号、钙信号和间隙连接在PVE和AB的甲基化相关基因中均显著富集；Wnt信号在PVE中显著富集，IgSF CAM信号在AB中显著富集。",
+                "statistics": "正文未报告该比较图的具体统计量；点大小代表−log10 P值。"
+              }
+            ],
+            "interpretation": "PVE和AB共享细胞黏附及相关信号通路的甲基化特征，同时各自具有特异的通路富集，提示两种血管表型既有共同机制也有表型特异性分子特征。",
+            "evidence": "正文Results中功能分析部分及Figure 4图注。",
+            "boundary": "该图基于甲基化相关基因和名义显著RNA基因的通路富集，样本量小，通路富集的生物学意义需进一步验证。"
+          }
+        ]
+      },
+      "ai_status": "success_retried",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
     }
   },
   "attempted": {
@@ -6309,6 +6565,38 @@
       "status": "published",
       "attempts": 1,
       "updated_at": "2026-12-15T20:27:01Z",
+      "gate_reasons": []
+    },
+    "doi:10.1002/jev2.70411": {
+      "status": "manual_review",
+      "attempts": 1,
+      "updated_at": "2026-12-18T06:45:36Z",
+      "gate_reasons": [
+        "AI 字段缺失：title_zh",
+        "AI 字段缺失：lead",
+        "AI 字段缺失：background",
+        "AI 字段缺失：research_question",
+        "AI 字段缺失：study_design",
+        "AI 字段缺失：methods",
+        "AI 字段缺失：results",
+        "AI 字段缺失：limitations",
+        "AI 字段缺失：takeaways",
+        "AI 字段缺失：figure_notes",
+        "AI 内容过短：lead",
+        "AI 内容过短：background",
+        "AI 内容过短：research_question",
+        "AI 内容过短：study_design",
+        "AI 内容过短：methods",
+        "AI 内容过短：results",
+        "AI 内容过短：limitations",
+        "AI 内容过短：takeaways",
+        "AI 图组解读不是数组"
+      ]
+    },
+    "doi:10.1080/19768354.2026.2769645": {
+      "status": "published",
+      "attempts": 1,
+      "updated_at": "2026-12-18T06:48:04Z",
       "gate_reasons": []
     }
   },
@@ -6767,23 +7055,41 @@
       "status": "matched",
       "source": "EasyScholar",
       "retrieved_at": "2026-12-15T20:24:31Z"
+    },
+    "journal of extracellular vesicles": {
+      "impact_factor": "21.7",
+      "jcr": "SCI Q1",
+      "jcr_quartile": "Q1",
+      "jcr_q1": true,
+      "status": "matched",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-18T06:44:42Z"
+    },
+    "animal cells and systems": {
+      "impact_factor": "3.6",
+      "jcr": "SCI Q1",
+      "jcr_quartile": "Q1",
+      "jcr_q1": true,
+      "status": "matched",
+      "source": "EasyScholar",
+      "retrieved_at": "2026-12-18T06:44:43Z"
     }
   },
-  "updated_at": "2026-12-17T07:22:47Z",
+  "updated_at": "2026-12-18T06:49:00Z",
   "last_run": {
-    "status": "fallback_ncbi",
-    "selected": 0,
-    "published": 0,
-    "candidates": 0,
-    "raw_candidates": 40,
-    "score_rejected": 0,
-    "scope_rejected": 40,
-    "recovery_used": false,
-    "q1_rejected": 0,
+    "status": "success",
+    "selected": 2,
+    "published": 1,
+    "candidates": 2,
+    "raw_candidates": 71,
+    "score_rejected": 4,
+    "scope_rejected": 66,
+    "recovery_used": true,
+    "q1_rejected": 3,
     "skipped_without_pmcid": 0,
-    "search_error": "Europe PMC HTTP 503: HTTP Error 503:",
-    "preserved_articles": 15,
+    "search_error": "",
+    "preserved_articles": 16,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-17T07:22:47Z"
+    "finished_at": "2026-12-18T06:49:00Z"
   }
 }

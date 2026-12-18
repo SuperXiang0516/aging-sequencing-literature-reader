@@ -1,22 +1,293 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:22:47Z",
+  "generated_at": "2026-12-18T06:49:00Z",
   "last_run": {
-    "status": "fallback_ncbi",
-    "selected": 0,
-    "published": 0,
-    "candidates": 0,
-    "raw_candidates": 40,
-    "score_rejected": 0,
-    "scope_rejected": 40,
-    "recovery_used": false,
-    "q1_rejected": 0,
+    "status": "success",
+    "selected": 2,
+    "published": 1,
+    "candidates": 2,
+    "raw_candidates": 71,
+    "score_rejected": 4,
+    "scope_rejected": 66,
+    "recovery_used": true,
+    "q1_rejected": 3,
     "skipped_without_pmcid": 0,
-    "search_error": "Europe PMC HTTP 503: HTTP Error 503:",
-    "preserved_articles": 15,
+    "search_error": "",
+    "preserved_articles": 16,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-17T07:22:47Z"
+    "finished_at": "2026-12-18T06:49:00Z"
   },
-  "processed": [],
+  "processed": [
+    {
+      "id": "doi:10.1002/jev2.70411",
+      "title": "Extracellular Vesicle-Associated circRNAs Restore Mitochondrial Cristae and Mitigate Cellular Senescence via the CREB1-m-AAA-OPA1 Axis.",
+      "authors": [
+        "Wen C",
+        "Yan S",
+        "Huang Z",
+        "Yuan Y",
+        "Zhang D",
+        "Toh WS",
+        "Jiang Y",
+        "Yin H"
+      ],
+      "journal": "Journal of extracellular vesicles",
+      "year": "2026",
+      "doi": "10.1002/jev2.70411",
+      "pmcid": "PMC13873295",
+      "pmid": "43192098",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1002/jev2.70411",
+        "https://europepmc.org/articles/PMC13873295",
+        "https://europepmc.org/articles/PMC13873295?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 10,
+      "relevance_evidence": [
+        "aging: aging, senescence",
+        "multiomics: proteom"
+      ],
+      "figures": [
+        {
+          "label": "FIGURE 1",
+          "caption": "Young AEVs mitigate aging‐associated phenotypes in old mice. A. Workflow of AEVs isolation from mice. B. Particle size distribution of AEVs measured by Nanoparticle Tracking Analysis. C. Transmission electron microscopy (TEM) images showing AEVs morphology. (Scale bar: 100 nm) D. Detection of EV marker proteins by proteomics analysis of AEVs. ( n = 3) E. Experimental design for young AEV treatment of old mice. Twenty‐month‐old mice received 7 intravenous (i.v.) injections of young AEVs every alternate day over 14 days. Old control group received an equal volume of PBS following the same schedule. At day 14 post‐treatment, general metabolism, locomotor activity, and spatial cognition were evaluated; tissues were collected at day 21 post‐treatment. F. Representative images of mice from young control, old control, and AEV‐treated groups, highlighting differences in hair loss and overall appearance. G‐I. Metabolic parameters, including O 2 consumption, CO 2 production, and heat generation. J. Rotarod performance, measured as the latency to fall on an accelerating rod (ranging from 4 to 40 rpm). K. Treadmill test, recorded as the frequency of electric shocks over a 25‐min session (10 minutes at a speed of 10 m/min, followed by acceleration from 10 m/min to 18 m/min over 15 min). L. Grip strength measurement. M. Y ‐maze test assessing spatial cognition. Spontaneous alternation was quantified, and representative heatmaps depicts activity paths of the mice. N. Immunohistochemical staining of β‐amyloid in the hippocampus. Representative images. Red arrows indicate β‐amyloid accumulation. (Scale bar: 100 µm) O. RT‐qPCR analysis of aging‐associated genes ( Cdkn2a, Cdkn1a, Lmnb1, Il6 ) in heart, liver, spleen, lung, kidney, cortex, hippocampus, and hypothalamus, normalized to expression levels of β‐Actin. P. Immunofluorescence staining of γH2A.X in heart, liver, spleen, lung, kidney, cortex, hippocampus and hypothalamus of mice. Representative images. (Scale bar: 50 µm) All data are expressed as mean ± S.D. ( n = 6 mice/group). *, **, *** denote p < 0.05, p < 0.01, and p < 0.001, respectively.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g006.webp",
+          "local_url": "generated/assets/PMC13873295/fig-01.webp",
+          "asset_path": "generated/assets/PMC13873295/fig-01.webp",
+          "asset_bytes": 73458,
+          "asset_sha256": "e7d53b7d52d903ccdff90424ce1c2ba597cd309434970457f2d108f722069fae",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 2",
+          "caption": "Young AEVs restore mitochondrial cristae integrity by modulating AFG3L1/AFG3L2‐mediated OPA1 processing. A. Schematic of the experimental workflow in senescent AML‐12 cells. B. Representative immunofluorescence images showing γH2A.X staining in AML‐12 cells. (Scale bar: 100 µm) C. Relative mRNA expression levels of Cdkn2a, Cdkn1a, Lmnb1, and Il6 in AML‐12 cells, normalized to β‐Actin levels ( n = 3/group). D. Representative images of SA‐β‐gal staining in AML‐12 cells. (Scale bar: 100 µm) E. Volcano plot showing differentially expressed proteins in senescent cells treated with AEVs compared with PBS‐treated senescent cell control. ( n = 4/group) F. Heatmap of differentially expressed proteins in senescent AML‐12 cells following AEV treatment relative to senescent cell control. ( n = 4/group) G. Top 10 GO terms enriched for biological process, cellular component, and molecular function among all differentially expressed proteins. H. Protein‐protein interaction network of enriched differentially expressed mitochondrial proteins in senescent cells treated with AEVs. I. Sankey‐dot plot showing mitochondrial proteins enriched in the mitochondrial organization process. J. Representative western blot images of AFG3L1, AFG3L2, OPA1, and β‐ACTIN in normal or senescent AML‐12 cells treated with PBS or AEVs. K. Relative mRNA expression of Afg3l1 and Afg3l2 in AML‐12 and HT22 cells with siNC or si Afg3l1 / Afg3l2, in the presence or absence of AEVs, normalized to β‐Actin ( n = 3/group). L. Representative western blot images of OPA1 in AML‐12 and HT22 cells transfected with siNC or si Afg3l1 / Afg3l2, with or without AEV treatment. β‐ACTIN served as a loading control. M. Representative TEM images of mitochondria in AML‐12 cells. (Scale bar: 200 nm) N. ATP content in AML‐12 cells ( n = 3/group). O. OCR analysis of AML‐12 cells. Following measurement of basal OCR, oligomycin, FCCP, and rotenone/antimycin A were sequentially injected, and changes in OCR were continuously recorded. OCR values were normalized to cell numbers ( n = 3/group). All data are presented as mean ± S.D. *, **, *** denote p < 0.05, p < 0.01, and p < 0.001, respectively.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g005.webp",
+          "local_url": "generated/assets/PMC13873295/fig-02.webp",
+          "asset_path": "generated/assets/PMC13873295/fig-02.webp",
+          "asset_bytes": 56288,
+          "asset_sha256": "c14f7a17f8e356dff2495fe8e6e3f810089c53c99dde62b34684d08628ebce55",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 3",
+          "caption": "CREB1 regulates Afg3l1/Afg3l2 transcription and mediates young AEV‐induced mitochondrial restoration. A. Relative mRNA expression levels of Afg3l1 and Afg3l2 in normal or senescent AML‐12 cells treated with PBS or AEVs, normalized to β‐Actin levels ( n = 3/group). B, C. Relative luciferase activity determination in HEK293T cells following transfection with the indicated plasmids ( n = 5/group). D, E. ChIP‐qPCR analysis of Afg3l1 and Afg3l2 promoter regions using 3 independent primer pairs following immunoprecipitation with CREB1 or IgG antibodies in AML‐12 and HT22 cells. Data are normalized to input DNA and presented as a percentage of input or fold enrichment relative to IgG controls ( n = 3/group). F. mRNA expression of Creb1, Afg3l1 and Afg3l2 in AML‐12 and HT22 cells transfected with siNC or si Creb1, normalized to β‐Actin ( n = 3/group). G. mRNA expression of Creb1 in normal and senescent AML‐12 cells treated with PBS or AEVs, normalized to β‐Actin ( n = 6/group). H. Representative western blot images showing CREB1 protein levels in normal and senescent AML‐12 cells treated with PBS or AEVs. β‐ACTIN served as a loading control. I. Schematic overview of experimental procedures performed in primary cells isolated from old mice. J. Representative images of SA‐β‐gal staining in primary hepatocytes (Scale bar: 100 µm) and hippocampal neurons (Scale bar: 25 µm) treated with PBS or young AEVs. K. Representative TEM images of mitochondria in primary hepatocytes and hippocampal neurons treated with PBS or young AEVs. The red arrows indicate structurally disrupted mitochondria. (Scale bar: 200 nm) L, M. Cellular ATP levels in primary hepatocytes and hippocampal neurons following PBS or AEVs treatment ( n = 3/group). N, O. Representative western blot images of OPA1, AFG3L1, AFG3L2, CREB1, pCREB1 and β‐ACTIN in primary hepatocytes and hippocampal neurons treated with PBS or AEVs. All data are presented as mean ± S.D. *, **, *** denote p < 0.05, p < 0.01, and p < 0.001; ns, not significant.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g004.webp",
+          "local_url": "generated/assets/PMC13873295/fig-03.webp",
+          "asset_path": "generated/assets/PMC13873295/fig-03.webp",
+          "asset_bytes": 52350,
+          "asset_sha256": "58968dc7012fbb1c2d90848ec2b563113229ce8e9c80b9fee75ed1efba31461e",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 4",
+          "caption": "Young AEVs restore mitochondrial integrity via the CREB1–AFG3L1/AFG3L2–OPA1 axis in old mouse tissues. A. Representative TEM images showing mitochondrial ultrastructure in the heart, liver, spleen, lung, kidney, cortex, hippocampus and hypothalamus. (Scale bar: 500 nm) B. ATP levels in the heart, liver, spleen, lung, kidney, cortex, hippocampus, and hypothalamus. ( n = 6/group). Data are presented as mean ± S.D. * and ** denote p < 0.05 and p < 0.01, respectively. C. Western blot analysis of OPA1, AFG3L1, AFG3L2, CREB1, pCREB1, and β‐ACTIN in liver and hippocampus tissues.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g007.webp",
+          "local_url": "generated/assets/PMC13873295/fig-04.webp",
+          "asset_path": "generated/assets/PMC13873295/fig-04.webp",
+          "asset_bytes": 60648,
+          "asset_sha256": "e648c741c03012f1f3f16c5d9ff1723965d389e2be49b1a24be2054bf1eb8e4c",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 5",
+          "caption": "circRNA profiling of AEVs and construction of the Creb1 ‐targeting ceRNA network. A. Hierarchical clustering of circRNA expression in young and old AEVs. ( n = 4/group) B. PCA analysis of circRNAs in young and old AEVs. ( n = 4/group) C. Volcano plot showing differentially expressed circRNAs between young and old AEVs. ( n = 4/group) D. Workflow summarizing bioinformatic analysis of circRNAs enriched in young AEVs. E. Clustering of ceRNA regulatory networks predicted to be modulated by young AEV‐enriched circRNAs. F. Dot plot of GO enrichment for genes regulated by circRNAs within the mitochondria‐ and energy metabolism‐related ceRNA network cluster. G. Heatmap of top 50 differential expressed circRNAs in young versus old AEVs (FC > 2.0, p < 0.05, n = 4/group). H. Predicted ceRNA regulatory network targeting Creb1.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g002.webp",
+          "local_url": "generated/assets/PMC13873295/fig-05.webp",
+          "asset_path": "generated/assets/PMC13873295/fig-05.webp",
+          "asset_bytes": 61364,
+          "asset_sha256": "2aa88e0a106f3e3b4884dbf3e3a0afd7d2b4720d010f35cdcf35bc8257fd6946",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 6",
+          "caption": "Validation of circRNA‐mediated mitochondrial restoration and senescence reversal. A. Heatmap showing the abundance of mmu_circ_42101, mmu_circ_017277, mmu_circ_41276, and mmu_circ_40200 across heart, liver, spleen, lung, kidney, cortex, hippocampus and hypothalamus in mice, normalized to β‐Actin levels. ( n = 4/group) B. Predicted binding sites between mmu_circ_41276 and mmu‐miR‐7670‐3p. C. Predicted binding sites between mmu‐miR‐7670‐3p and 3′‐UTR of Creb1 mRNA. D. Representative images of SA‐β‐gal staining in primary hepatocytes (Scale bar: 100 µm) and hippocampal neurons (Scale bar: 25 µm) transfected with pLV‐vector or pLV‐circ_41276. E. Relative mRNA expression of Cdkn1a and Cdkn2a in primary hepatocytes and hippocampal neurons following transfection with pLV‐vector or pLV‐circ_41276, normalized to β‐Actin levels ( n = 3/group). * and ** denote p < 0.05 and p < 0.01, respectively. F. Representative TEM images of mitochondria in primary hepatocytes (Scale bar: 500 nm) and hippocampal neurons (Scale bar: 200 nm) transfected with pLV‐vector or pLV‐circ_41276. Red arrows indicate disrupted mitochondrial cristae. G. Schematic illustrating the proposed mechanism by which young AEV‐delivered circRNAs alleviate miRNA‐mediated Creb1 repression, activating the CREB1–AFG3L1/AFG3L2–OPA1 axis to restore mitochondrial cristae and mitigate cellular senescence. Schematic illustration was created using BioRender.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13873295.1/JEV2-15-e70411-g001.webp",
+          "local_url": "generated/assets/PMC13873295/fig-06.webp",
+          "asset_path": "generated/assets/PMC13873295/fig-06.webp",
+          "asset_bytes": 72066,
+          "asset_sha256": "ed8536ae7a97825fd82a3ed84ea0d2473412f4814a1707c570f782d10a542feb",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "supplements": [
+        {
+          "label": "Supplementary file 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873295/bin/JEV2-15-e70411-s001.docx",
+          "description": "Supporting Information : jev270411‐sup‐0001‐SuppMat.docx"
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "21.7",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-18T06:44:42Z"
+      },
+      "journal_display": "Journal of extracellular vesicles（IF 21.7；JCR SCI Q1）",
+      "updated_at": "2026-12-18T06:45:36Z",
+      "ai_status": "llm_schema_incomplete:title_zh,lead,background,research_question,study_design,methods,results,limitations,takeaways,figure_notes",
+      "ai_error": "llm_schema_incomplete:title_zh,lead,background,research_question,study_design,methods,results,limitations,takeaways,figure_notes",
+      "publishable": false,
+      "gate_reasons": [
+        "AI 字段缺失：title_zh",
+        "AI 字段缺失：lead",
+        "AI 字段缺失：background",
+        "AI 字段缺失：research_question",
+        "AI 字段缺失：study_design",
+        "AI 字段缺失：methods",
+        "AI 字段缺失：results",
+        "AI 字段缺失：limitations",
+        "AI 字段缺失：takeaways",
+        "AI 字段缺失：figure_notes",
+        "AI 内容过短：lead",
+        "AI 内容过短：background",
+        "AI 内容过短：research_question",
+        "AI 内容过短：study_design",
+        "AI 内容过短：methods",
+        "AI 内容过短：results",
+        "AI 内容过短：limitations",
+        "AI 内容过短：takeaways",
+        "AI 图组解读不是数组"
+      ],
+      "status": "manual_review"
+    },
+    {
+      "id": "doi:10.1080/19768354.2026.2769645",
+      "title": "Integrated blood methylome-transcriptome profiling identifies candidate shared and phenotype-specific signatures associated with pulmonary vascular enlargement and aortic bulging in dogs.",
+      "authors": [
+        "Kim S",
+        "Lee J",
+        "Hwang TS",
+        "Ko H",
+        "Kim J"
+      ],
+      "journal": "Animal cells and systems",
+      "year": "2027",
+      "doi": "10.1080/19768354.2026.2769645",
+      "pmcid": "PMC13872705",
+      "pmid": "43195983",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1080/19768354.2026.2769645",
+        "https://europepmc.org/articles/PMC13872705",
+        "https://europepmc.org/articles/PMC13872705?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 9,
+      "relevance_evidence": [
+        "multiomics: transcriptom, methylom",
+        "disease_bridge: cardiovascular"
+      ],
+      "figures": [
+        {
+          "label": "Figure 1.",
+          "caption": "Study design of vascular phenotype analysis. Dogs were grouped according to radiographically defined vascular phenotypes, and PVE and AB groups were independently compared with the control group.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0001_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0001_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0001_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-01.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-01.webp",
+          "asset_bytes": 56914,
+          "asset_sha256": "a5a72f287ed0368f6932b367b84124169dda72878547ab361df9c80711ba5a30",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2.",
+          "caption": "Integrated epigenetic and transcriptomic features associated with pulmonary vascular enlargement (PVE). (A) EWAS Manhattan plot for PVE vs. control. (B) Distribution of hyper- and hypomethylated CpG sites among all tested CpG sites and Bonferroni-significant DMCs. (C) Genes annotated to DMCs with large methylation differences, including VAV3 and WNT5B. (D) Transcriptome-wide differential expression results. (E) Numbers of upregulated and downregulated nominal DEGs. (F) GO enrichment analysis of upregulated nominal DEGs.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0002_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0002_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0002_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-02.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-02.webp",
+          "asset_bytes": 129112,
+          "asset_sha256": "ee22c55a00c3d9bfe44f332abab732492001e4ddf39dc2f40ddba3e42ce54ae7",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3.",
+          "caption": "Integrated epigenetic and transcriptomic features associated with aortic bulging (AB). (A) EWAS Manhattan plot for AB versus control. (B) Distribution of hyper- and hypomethylated CpG sites among all tested CpG sites and Bonferroni-significant DMCs. (C) Genes annotated to DMCs with large methylation differences, including GPC6 and CHSY3. (D) Transcriptome-wide differential expression results. (E) Numbers of upregulated and downregulated nominal DEGs. (F) KEGG enrichment analysis of downregulated nominal DEGs.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0003_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0003_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0003_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-03.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-03.webp",
+          "asset_bytes": 115824,
+          "asset_sha256": "8134f9ded6d775a81a6d18653fad0a1a7cc7bc042691ef068e5b9583cd50faea",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4.",
+          "caption": "Comparative pathway-level signatures between pulmonary vascular enlargement (PVE) and aortic bulging (AB). Comparison of significantly enriched pathways associated with DNA methylation changes in PVE and AB. Focal adhesion, Rap1 signaling, cGMP-PKG signaling, Calcium signaling, and Gap junction were significantly enriched in both groups. Wnt signaling was significantly enriched in PVE, while IgSF CAM signaling was significantly enriched in AB.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0004_OC.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0004_OC.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13872705.1/TACS_A_2769645_F0004_OC.webp",
+          "local_url": "generated/assets/PMC13872705/fig-04.webp",
+          "asset_path": "generated/assets/PMC13872705/fig-04.webp",
+          "asset_bytes": 67888,
+          "asset_sha256": "07c7cde39334803b01de70aa3de4a197dfcf21badd8c087a131024b8075744f8",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "supplements": [
+        {
+          "label": "Supplementary file 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13872705/bin/TACS_A_2769645_SM3975.xlsx",
+          "description": "Supplementary Table.xlsx"
+        },
+        {
+          "label": "Supplementary file 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13872705/bin/TACS_A_2769645_SM3974.docx",
+          "description": "Supplementary Figure.docx"
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "3.6",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-18T06:44:43Z"
+      },
+      "journal_display": "Animal cells and systems（IF 3.6；JCR SCI Q1）",
+      "updated_at": "2026-12-18T06:48:04Z",
+      "ai_status": "success_retried",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    }
+  ],
   "pending_candidates": []
 }
