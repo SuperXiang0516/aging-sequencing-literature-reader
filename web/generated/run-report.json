@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T06:29:50Z",
+  "generated_at": "2026-12-20T06:34:08Z",
   "last_run": {
-    "status": "success",
+    "status": "fallback_ncbi",
     "selected": 0,
     "published": 0,
     "candidates": 0,
-    "raw_candidates": 71,
-    "score_rejected": 3,
-    "scope_rejected": 66,
-    "recovery_used": true,
-    "q1_rejected": 5,
+    "raw_candidates": 40,
+    "score_rejected": 0,
+    "scope_rejected": 40,
+    "recovery_used": false,
+    "q1_rejected": 0,
     "skipped_without_pmcid": 0,
-    "search_error": "",
+    "search_error": "Europe PMC HTTP 503: HTTP Error 503: Service Temporarily Unavailable",
     "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-19T06:29:50Z"
+    "finished_at": "2026-12-20T06:34:08Z"
   },
   "processed": [],
   "pending_candidates": []
