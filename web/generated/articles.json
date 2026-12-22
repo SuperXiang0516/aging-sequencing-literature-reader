@@ -1,7 +1,332 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:22:28Z",
+  "generated_at": "2026-12-22T07:39:48Z",
   "articles": [
+    {
+      "id": "doi:10.1016/j.fochx.2026.104936",
+      "title": "Integrated LC-MS/MS metabolomics characterizes processing-associated chemical transformations in fresh, black, and Laba garlic.",
+      "authors": [
+        "Wei Y",
+        "Zeng Z",
+        "Zhou L",
+        "Zhang P",
+        "Wang W",
+        "Zhuo Y",
+        "Liu M",
+        "Lv L",
+        "Huang C",
+        "Gao Y",
+        "Zhu YZ",
+        "Bian X"
+      ],
+      "journal": "Food chemistry: X",
+      "year": "2027",
+      "doi": "10.1016/j.fochx.2026.104936",
+      "pmcid": "PMC13882482",
+      "pmid": "43214113",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1016/j.fochx.2026.104936",
+        "https://europepmc.org/articles/PMC13882482",
+        "https://europepmc.org/articles/PMC13882482?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 10,
+      "relevance_evidence": [
+        "aging: aging",
+        "multiomics: metabolom"
+      ],
+      "figures": [
+        {
+          "label": "Fig. 1",
+          "caption": "Contents of major chemical constituents in fresh garlic, black garlic, and Laba garlic. (A) Total sulfur-containing compound content; (B) Total flavonoid content; (C) Total polysaccharides content.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr1.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr1.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr1.webp",
+          "local_url": "generated/assets/PMC13882482/fig-01.webp",
+          "asset_path": "generated/assets/PMC13882482/fig-01.webp",
+          "asset_bytes": 31882,
+          "asset_sha256": "64b6c0ae28388962859bb8a8a22858e2ed998e14d65852f36e8aa0e8c516e589",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig. 2",
+          "caption": "Feature-based molecular networking analysis of metabolites in FG, BG, and LG.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr2.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr2.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr2.webp",
+          "local_url": "generated/assets/PMC13882482/fig-02.webp",
+          "asset_path": "generated/assets/PMC13882482/fig-02.webp",
+          "asset_bytes": 130412,
+          "asset_sha256": "d767651d1aef3ac45ca9ba7bf477a724f46145718a08f136d049e3b7fb1a76be",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig. 3",
+          "caption": "Exploratory multivariate analysis of metabolite profiles in FG, BG, and LG. (A) PCA-X score plot showing the overall distribution of samples; (B) PLS-DA score plot showing class separation in the fitted supervised model; (C) Top 30 features ranked by VIP values from the PLS-DA model.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr3.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr3.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr3.webp",
+          "local_url": "generated/assets/PMC13882482/fig-03.webp",
+          "asset_path": "generated/assets/PMC13882482/fig-03.webp",
+          "asset_bytes": 68636,
+          "asset_sha256": "68a4a657056f86d1221a10e65bfa3a1f66fec7e7a4c58f2c596311a8db00a805",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig. 4",
+          "caption": "Heatmap analyses of differential metabolites among FG, BG, and LG. (A) Hierarchical clustering heatmap showing the overall accumulation patterns of annotated metabolites in FG, BG, and LG; (B) Heatmap showing representative metabolites enriched in FG; (C) Heatmap showing representative metabolites enriched in BG; (D) Heatmap showing representative metabolites enriched in LG.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr4.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr4.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr4.webp",
+          "local_url": "generated/assets/PMC13882482/fig-04.webp",
+          "asset_path": "generated/assets/PMC13882482/fig-04.webp",
+          "asset_bytes": 260514,
+          "asset_sha256": "c0d7b2df2c99f0867dcc218e89a68e5710c1df53448d4861d70f5a249911b0c8",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig. 5",
+          "caption": "Volcano plot analysis and shared metabolite distribution among FG, BG, and LG. (A) Volcano plot of differential metabolites between FG and BG; (B) Volcano plot of differential metabolites between BG and LG; (C) Volcano plot of differential metabolites between LG and FG. (D) Venn diagram showing the shared and unique metabolites among FG, BG, and LG.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr5.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr5.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr5.webp",
+          "local_url": "generated/assets/PMC13882482/fig-05.webp",
+          "asset_path": "generated/assets/PMC13882482/fig-05.webp",
+          "asset_bytes": 54432,
+          "asset_sha256": "f14f4f2330ec759b26b28edd53e183068dd6d5b224badffaf892243e3bb6f500",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Fig. 6",
+          "caption": "Proposed processing associated chemical transformation patterns during garlic processing.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr6.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr6.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr6.webp",
+          "local_url": "generated/assets/PMC13882482/fig-06.webp",
+          "asset_path": "generated/assets/PMC13882482/fig-06.webp",
+          "asset_bytes": 92168,
+          "asset_sha256": "b162a83a5a7eec36d0871b3ae4f475445ce5f7481810d58060c55342eb6df720",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "9.2",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-12-22T07:37:51Z"
+      },
+      "journal_display": "Food chemistry: X（IF 9.2；JCR SCI Q1）",
+      "updated_at": "2026-12-22T07:38:28Z",
+      "article": {
+        "title_zh": "整合LC-MS/MS代谢组学揭示鲜蒜、黑蒜与腊八蒜加工相关化学转化",
+        "lead": "该研究以紫皮独头蒜为原料，结合靶向比色定量与整合LC-MS/MS非靶向代谢组学策略，系统比较了鲜蒜（fresh garlic, FG）、黑蒜（black garlic, BG）和腊八蒜（Laba garlic, LG）的代谢物谱。研究共注释129种代谢物，涵盖有机硫化合物、氨基酸及其衍生物、黄酮类以及呋喃和糠醛衍生物。多变量分析显示三种加工方式对应截然不同的代谢物轮廓，热老化与酸性腌制分别驱动了不同的化学转化路径。",
+        "background": "大蒜可被加工为黑蒜和腊八蒜，但两种加工过程背后的化学转化机制尚未被充分阐明。大蒜的化学组成以高反应性有机硫化合物为主，加工过程中易发生氧化、重排、环化和缩合反应，产生大量常规数据库未收录的转化产物。传统基于精确质量匹配公共谱库的注释策略对这类加工衍生代谢物覆盖度低、结构置信度有限。因此，需要整合计算注释工具与分子网络策略来系统刻画加工相关的代谢物变化。",
+        "research_question": "热老化（黑蒜加工）与酸性腌制（腊八蒜加工）分别如何重塑大蒜的代谢物谱，二者在有机硫化合物、黄酮类和多糖等主要成分及整体代谢组层面存在哪些差异？整合SIRIUS、网络注释传播（network annotation propagation, NAP）和基于特征的分子网络（feature-based molecular networking, FBMN）能否提高加工衍生代谢物的注释覆盖度与结构置信度？",
+        "study_design": "研究以紫皮独头蒜为统一原料，设置鲜蒜（FG）、黑蒜（BG）和腊八蒜（LG）三组，并额外制备不含蒜的空白腌制液及接触蒜后的腌制液用于LC-MS/MS分析。首先采用比色法测定三组的总硫化合物、总黄酮和总多糖含量，每组测定均做三次重复。随后对三组样品进行冻干、研磨和多步甲醇梯度提取，每个样品组从同一匀浆粉末中取三份100 mg独立提取，进行LC-MS/MS非靶向代谢组学分析。原始数据经MS-DIAL处理后导入GNPS平台开展分子网络分析，并结合SIRIUS分子式预测与NAP候选结构传播进行分层注释。",
+        "methods": "原料为市售紫皮独头蒜，选取外观完整、无机械损伤、无霉变、无发芽的蒜头；米醋总酸度为4.5–6.0 g/100 mL，白砂糖购自当地超市，甲醇、乙腈和甲酸为色谱级，超纯水由Milli-Q系统制备。鲜蒜样品在0–4 °C储存至少7天以降低采后变异，使用前去除外层杂质和蒜皮，彻底清洗并完全干燥，每瓣底部修剪约1–2 mm以保证后续加工一致性，定义为FG组。黑蒜按文献方法制备：选取300 g无发芽、外观良好的蒜，保留1–2层内皮，2–8 °C储存4天后置于密闭容器，容器底部放置饱和NaCl溶液以维持恒定高湿环境且不与蒜样直接接触，密封后于70–80 °C孵育7天完成热处理，冷却至室温维持2天后取出得到BG成品。腊八蒜按文献方法制备：300 g预处理蒜瓣置于预先灭菌并彻底干燥的无油无水玻璃容器，加入500 mL总酸度4.5–6.0 g/100 mL的米醋作为腌制液，加入15 g白砂糖（约为腌制液质量的2%–5%），蒜瓣完全浸没，于20 °C以上避光腌制约7天至蒜瓣变为鲜绿色，达到目标颜色后立即转入0–4 °C储存以减缓进一步成分变化，定义为LG组；同时制备含500 mL米醋和15 g白砂糖但不含蒜的空白腌制液，在相同条件下避光20 °C以上放置7天，空白液与接触蒜后的腌制液均收集用于LC-MS/MS分析。总硫化合物采用碘铂酸盐比色法测定：1.00 g蒜样与8 mL 70%乙醇混合，沸水浴提取5 min，冷却后匀浆并用70%乙醇定容至10 mL，14,000 rpm离心15 min取上清；碘铂酸盐试剂由六氯铂酸溶液与0.33 mol/L KI溶液混合、室温反应12 h后用1 mol/L冰醋酸定容并避光保存；以谷胱甘肽（glutathione, GSH）为标准品配制0–27.5 μg/mL梯度标准液，495 nm测定吸光度建立标准曲线；取40 μL或60 μL样品提取液氮吹干燥后复溶于2 mL 0.2 mol/L pH 7.0磷酸缓冲液，加入1 mL碘铂酸盐试剂混匀室温反应，495 nm测定并计算总硫化合物含量。总黄酮采用亚硝酸钠–硝酸铝–氢氧化钠比色法测定：准确称取0.50 g冻干蒜粉，用25.0 mL 60%乙醇室温超声提取30 min，8000–10,000 rpm离心10 min取上清；取2.0 mL提取液于25 mL容量瓶，蒸馏水稀释至6.0 mL，加1.0 mL 5%亚硝酸钠溶液反应6 min，加1.0 mL 10%硝酸铝溶液反应6 min，加10.0 mL氢氧化钠溶液并用蒸馏水定容至25 mL，室温静置15 min后于510 nm测定吸光度；以儿茶素为标准品建立标准曲线，结果以儿茶素当量（catechin equivalents, CE）表示，单位为mg CE/g DW，所有测定做三次重复。总多糖采用苯酚–硫酸法测定：以葡萄糖为标准品配制5、12.5、25、50、100和200 μg/mL系列标准液，样品提取液适当稀释；取400 μL葡萄糖标准液或稀释样品液，加200 μL 5%苯酚溶液涡旋混匀，沿管壁快速加入1.0 mL浓硫酸，室温静置5 min后混匀，沸水浴加热15 min，冷却后取180 μL反应液于96孔板，490 nm测定吸光度；以葡萄糖浓度为横坐标、吸光度为纵坐标建立标准曲线，结果以葡萄糖当量（glucose equivalents, GE）表示，单位为mg GE/g，所有样品做三次重复。代谢组学样品提取：FG、BG和LG样品冻干并研磨成粉，每个样品组从同一匀浆粉末中取三份100 mg独立提取；先加1 mL纯甲醇超声提取30 min，15,000 rpm离心10 min收集上清于1.5 mL微量离心管，随后依次向残渣中加入1 mL 80%甲醇、1 mL 50%甲醇、1 mL 30%甲醇和1 mL水进行逐步提取（正文该段在此处截断，后续提取与上机参数正文未报告）。数据分析方面，LC-MS/MS原始数据经MS-DIAL进行峰提取、保留时间对齐、特征解卷积和归一化，随后导入GNPS平台进行分子网络分析；直接匹配GNPS谱库仅注释到有限数量的分子特征，因此进一步引入SIRIUS分子式预测和NAP辅助候选结构传播以提高结构覆盖度，并结合FBMN将MS/MS特征组织为结构相关的分子家族。数据可得性正文未报告。",
+        "results": "总有机硫化合物含量在三组间差异明显，BG最高（35.66 mg/g），LG次之（24.80 mg/g），FG最低（18.94 mg/g），提示热老化和醋腌制均实质性改变了蒜的硫代谢组而非单纯造成含硫成分降解或损失。作者解释BG中总有机硫升高可能源于高温高湿长期老化过程中不稳定硫中间体分解并转化为更稳定的含硫衍生物（如水溶性硫化合物S-烯丙基半胱氨酸和γ-谷氨酰肽、环状硫杂环及其他次级含硫化合物），同时热破坏细胞结构促进胞内硫前体释放、提高溶剂提取性；LG的升高则与酸性环境逐步破坏细胞膜和液泡完整性、使硫前体与蒜氨酸酶接触并提高某些含硫化合物溶解度和提取效率有关。总黄酮含量同样以BG最高（0.787 mg CE/g），LG次之（0.294 mg CE/g），FG最低（0.105 mg CE/g）；作者认为BG的升高反映热破坏细胞壁和胞内膜促进黄酮释放、热解裂解酯键或糖苷键使结合态酚类转为更易提取的游离形式、加工中水分蒸发使可溶性代谢物按干重浓缩，以及新生成化合物干扰等多重机制，而非从头生物合成，LG的适度升高则与酸诱导的果胶等多糖部分水解、细胞壁完整性减弱、溶剂渗透和胞内酚类提取效率提高有关。总多糖含量呈相反趋势，FG最高（241.1 mg/g），LG和BG分别降至136.5 mg/g和106.0 mg/g；作者指出腌制中酸催化糖苷键水解产生寡糖和低分子糖，同时组织通透性增加使可溶性碳水化合物扩散进入醋液，而热老化加速多糖解聚为还原糖，后者经美拉德反应生成Amadori重排产物、活性二羰基中间体和5-羟甲基糠醛（5-hydroxymethylfurfural, 5-HMF）等脱水产物，并进一步聚合缩合形成高分子量类黑精，赋予黑蒜特征性深色和抗氧化性。在代谢组学层面，研究共注释129种代谢物，包括有机硫化合物、氨基酸及其衍生物、黄酮类以及呋喃和糠醛衍生物；多变量分析显示三种加工方式对应可区分的代谢物轮廓，FG保留相对较高水平的含硫前体，BG积累与美拉德化学、碳水化合物降解和含硫化合物转化相关的代谢物，LG则优先积累与变绿相关的含硫代谢物和酚类衍生物。作者强调热老化与酸性腌制通过根本不同的生化途径重塑大蒜硫代谢组：热处理有利于长期化学转化形成的稳定硫衍生物积累，酸性腌制主要促进硫前体激活及后续酶促转化，这些差异可能贡献于BG和LG各自的特征风味、香气和生物活性。",
+        "limitations": "正文未报告LC-MS/MS的具体色谱与质谱采集参数、提取流程的完整后续步骤以及数据可得性声明，方法部分在样品提取段落处截断。研究仅使用单一紫皮独头蒜原料和单一加工批次，未报告生物学重复的独立加工批次数量，三份100 mg提取来自同一匀浆粉末，属于技术重复而非独立生物学重复。总硫、总黄酮和总多糖均为比色法测定，可能受到加工新生成化合物的干扰，作者在解释BG黄酮升高时也明确提及干扰可能性。代谢组学注释依赖SIRIUS、NAP和FBMN的计算预测与谱库匹配，加工衍生代谢物的结构确证仍需标准品或核磁共振等正交方法验证，作者亦指出这些加工相关化学特征有待未来验证。此外，研究为描述性关联分析，未开展因果验证实验，也未报告加工过程中间时间点的动态变化。",
+        "takeaways": "热老化与酸性腌制以不同机制重塑大蒜代谢组：BG总有机硫（35.66 mg/g）和总黄酮（0.787 mg CE/g）最高，与热破坏细胞结构、稳定硫衍生物形成、结合态酚类释放及干重浓缩相关；LG总有机硫（24.80 mg/g）和总黄酮（0.294 mg CE/g）居中，与酸促进硫前体酶促转化和细胞壁部分水解提高提取效率相关；FG总多糖最高（241.1 mg/g），LG（136.5 mg/g）和BG（106.0 mg/g）依次降低，反映酸水解与浸出以及热解聚参与美拉德反应的不同程度。整合SIRIUS、NAP和FBMN的分层注释策略在GNPS直接谱库匹配覆盖有限的情况下，共注释129种代谢物并实现了加工衍生代谢物的系统刻画。这些加工相关化学特征为后续质量相关应用的特征验证提供了基础。",
+        "figure_notes": [
+          {
+            "label": "Fig. 1",
+            "caption_zh": "鲜蒜、黑蒜和腊八蒜中主要化学成分含量：（A）总含硫化合物含量；（B）总黄酮含量；（C）总多糖含量。",
+            "what_question": "三种加工方式如何影响大蒜的总含硫化合物、总黄酮和总多糖含量？",
+            "how_to_read": "按A、B、C三个面板依次阅读，分别对应总硫、总黄酮和总多糖三项比色定量指标，比较FG、BG、LG三组的含量高低。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "碘铂酸盐比色法测定FG、BG、LG的总含硫化合物含量，以GSH为标准品，495 nm测定吸光度。",
+                "comparison": "比较FG、BG、LG三组总含硫化合物含量。",
+                "result": "BG最高（35.66 mg/g），LG次之（24.80 mg/g），FG最低（18.94 mg/g）。",
+                "statistics": "正文未报告该面板的统计检验方法与P值。"
+              },
+              {
+                "panel": "B",
+                "experiment": "亚硝酸钠–硝酸铝–氢氧化钠比色法测定FG、BG、LG的总黄酮含量，以儿茶素为标准品，510 nm测定吸光度，结果以mg CE/g DW表示，三次重复。",
+                "comparison": "比较FG、BG、LG三组总黄酮含量。",
+                "result": "BG最高（0.787 mg CE/g），LG次之（0.294 mg CE/g），FG最低（0.105 mg CE/g）。",
+                "statistics": "正文未报告该面板的统计检验方法与P值。"
+              },
+              {
+                "panel": "C",
+                "experiment": "苯酚–硫酸法测定FG、BG、LG的总多糖含量，以葡萄糖为标准品，490 nm测定吸光度，结果以mg GE/g表示，三次重复。",
+                "comparison": "比较FG、BG、LG三组总多糖含量。",
+                "result": "FG最高（241.1 mg/g），LG降至136.5 mg/g，BG降至106.0 mg/g。",
+                "statistics": "正文未报告该面板的统计检验方法与P值。"
+              }
+            ],
+            "interpretation": "总硫和总黄酮在加工后升高且以BG最高，而总多糖在加工后降低且以BG最低，说明热老化与酸性腌制对大蒜不同类别成分的影响方向不同，多糖是加工后最敏感的大分子。",
+            "evidence": "正文3.1.1–3.1.3节报告的三组定量数值及作者对热破坏细胞结构、稳定硫衍生物形成、结合态酚类释放、干重浓缩、酸水解与浸出、热解聚参与美拉德反应等机制的解释。",
+            "boundary": "比色法结果可能受加工新生成化合物干扰，且为单一原料和单一加工批次的测定，不能据此推断动态变化过程或因果机制。"
+          },
+          {
+            "label": "Fig. 2",
+            "caption_zh": "FG、BG和LG中代谢物的基于特征的分子网络分析。",
+            "what_question": "三种大蒜样品的代谢物在分子网络中如何按结构相关性组织，加工衍生代谢物能否被归入结构相关的分子家族？",
+            "how_to_read": "该图为FBMN分子网络图，节点代表MS/MS特征，边代表谱图相似性，需结合正文对GNPS直接谱库匹配覆盖有限以及SIRIUS和NAP辅助注释的描述来理解网络的注释层次。",
+            "panel_reading": [
+              {
+                "panel": "全图",
+                "experiment": "LC-MS/MS数据经MS-DIAL进行峰提取、保留时间对齐、特征解卷积和归一化后导入GNPS平台开展FBMN分析，并结合SIRIUS分子式预测和NAP候选结构传播进行分层注释。",
+                "comparison": "比较FG、BG、LG三组代谢物特征在分子网络中的分布与结构家族归属。",
+                "result": "正文报告直接匹配GNPS谱库仅注释到有限数量的分子特征，引入SIRIUS和NAP后提高了结构覆盖度，使化学相关代谢物在网络中相互连接；具体节点数、边数和各家族组成正文未报告。",
+                "statistics": "正文未报告该图的网络统计量（如节点数、边数、聚类数）。"
+              }
+            ],
+            "interpretation": "FBMN将MS/MS特征组织为结构相关的分子家族，使加工衍生代谢物能够以家族为单位被集体解读，弥补了常规谱库匹配对加工产物覆盖不足的缺陷。",
+            "evidence": "正文3.2节对整合注释工作流的描述以及Fig. 2图注。",
+            "boundary": "网络中的结构归属基于谱图相似性和计算预测，未经标准品确证；图中具体家族组成和注释数量正文未报告。"
+          },
+          {
+            "label": "Fig. 3",
+            "caption_zh": "FG、BG和LG代谢物谱的探索性多变量分析：（A）PCA-X得分图显示样本总体分布；（B）PLS-DA得分图显示拟合监督模型中的类别分离；（C）按PLS-DA模型VIP值排序的前30个特征。",
+            "what_question": "三种大蒜样品的代谢物谱在无监督和有监督多变量分析中是否可区分，哪些特征对类别分离贡献最大？",
+            "how_to_read": "先看A面板PCA-X得分图中三组样本的总体分布与聚集情况，再看B面板PLS-DA得分图中监督模型的类别分离程度，最后看C面板按VIP值排序的前30个特征以识别对分离贡献最大的代谢物特征。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "基于LC-MS/MS代谢物谱对FG、BG、LG样本进行PCA-X分析。",
+                "comparison": "比较FG、BG、LG三组样本在PCA-X得分图中的总体分布。",
+                "result": "正文报告多变量分析显示三种加工方式对应可区分的代谢物轮廓；具体主成分解释率和样本坐标正文未报告。",
+                "statistics": "正文未报告PCA-X的解释方差比例和统计量。"
+              },
+              {
+                "panel": "B",
+                "experiment": "基于代谢物谱对FG、BG、LG样本进行PLS-DA分析。",
+                "comparison": "比较FG、BG、LG三组在拟合监督模型中的类别分离情况。",
+                "result": "正文报告三种加工方式对应可区分的代谢物轮廓；具体模型参数和分离程度正文未报告。",
+                "statistics": "正文未报告PLS-DA的R2、Q2等模型验证参数。"
+              },
+              {
+                "panel": "C",
+                "experiment": "按PLS-DA模型的VIP值对特征排序，展示前30个特征。",
+                "comparison": "比较各特征VIP值的高低以识别对类别分离贡献最大的特征。",
+                "result": "正文未报告前30个特征的具体名称和VIP数值。",
+                "statistics": "正文未报告VIP阈值及具体VIP值。"
+              }
+            ],
+            "interpretation": "PCA-X和PLS-DA共同支持FG、BG、LG三组代谢物谱存在加工相关的整体差异，VIP排序特征为后续差异代谢物分析提供了候选。",
+            "evidence": "正文3.2节关于多变量分析显示三种加工方式对应可区分代谢物轮廓的表述及Fig. 3图注。",
+            "boundary": "正文未报告主成分解释率、模型验证参数和VIP具体数值，且每组仅三份来自同一匀浆粉末的提取，监督模型的稳健性需谨慎解读。"
+          },
+          {
+            "label": "Fig. 4",
+            "caption_zh": "FG、BG和LG间差异代谢物的热图分析：（A）层次聚类热图显示已注释代谢物在三组中的总体积累模式；（B）显示FG中富集的代表性代谢物热图；（C）显示BG中富集的代表性代谢物热图；（D）显示LG中富集的代表性代谢物热图。",
+            "what_question": "已注释代谢物在三种大蒜样品中的总体积累模式如何，各组分别富集哪些代表性代谢物？",
+            "how_to_read": "先看A面板层次聚类热图把握已注释代谢物在三组间的总体积累模式，再依次看B、C、D面板分别识别FG、BG、LG中富集的代表性代谢物。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "对已注释代谢物在FG、BG、LG三组中的积累水平进行层次聚类热图分析。",
+                "comparison": "比较已注释代谢物在FG、BG、LG三组间的总体积累模式。",
+                "result": "正文报告FG保留相对较高水平的含硫前体，BG积累与美拉德化学、碳水化合物降解和含硫化合物转化相关的代谢物，LG优先积累与变绿相关的含硫代谢物和酚类衍生物；具体聚类结构和代谢物名称正文未报告。",
+                "statistics": "正文未报告该热图的聚类方法、距离度量和显著性统计量。"
+              },
+              {
+                "panel": "B",
+                "experiment": "展示FG中富集的代表性代谢物热图。",
+                "comparison": "比较FG富集代谢物在三组间的相对水平。",
+                "result": "正文报告FG保留相对较高水平的含硫前体；具体代谢物名称和数值正文未报告。",
+                "statistics": "正文未报告该面板的统计量。"
+              },
+              {
+                "panel": "C",
+                "experiment": "展示BG中富集的代表性代谢物热图。",
+                "comparison": "比较BG富集代谢物在三组间的相对水平。",
+                "result": "正文报告BG积累与美拉德化学、碳水化合物降解和含硫化合物转化相关的代谢物；具体代谢物名称和数值正文未报告。",
+                "statistics": "正文未报告该面板的统计量。"
+              },
+              {
+                "panel": "D",
+                "experiment": "展示LG中富集的代表性代谢物热图。",
+                "comparison": "比较LG富集代谢物在三组间的相对水平。",
+                "result": "正文报告LG优先积累与变绿相关的含硫代谢物和酚类衍生物；具体代谢物名称和数值正文未报告。",
+                "statistics": "正文未报告该面板的统计量。"
+              }
+            ],
+            "interpretation": "热图结果与总成分定量和多变量分析一致，表明三种加工方式各自对应特征性的代谢物富集模式，支持热老化与酸性腌制驱动不同化学转化路径的结论。",
+            "evidence": "正文3.2节关于三组代谢物轮廓差异的表述及Fig. 4图注。",
+            "boundary": "正文未报告热图的具体代谢物名称、聚类参数和统计量，富集模式为相对水平描述，不能据此推断绝对含量或因果机制。"
+          },
+          {
+            "label": "Fig. 5",
+            "caption_zh": "FG、BG和LG间差异代谢物的火山图分析及共享代谢物分布：（A）FG与BG间差异代谢物火山图；（B）BG与LG间差异代谢物火山图；（C）LG与FG间差异代谢物火山图；（D）显示FG、BG和LG间共享和特有代谢物的韦恩图。",
+            "what_question": "两两比较中哪些代谢物显著差异，三组之间共享和特有的代谢物分布如何？",
+            "how_to_read": "先依次看A、B、C三个火山图了解FG与BG、BG与LG、LG与FG两两比较中的差异代谢物分布，再看D面板韦恩图了解三组共享和特有的代谢物数量。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "FG与BG间差异代谢物的火山图分析。",
+                "comparison": "比较FG与BG之间的代谢物差异。",
+                "result": "正文未报告该比较的具体差异代谢物名称、数量和倍数变化。",
+                "statistics": "正文未报告该火山图的差异筛选阈值（如倍数变化和P值阈值）。"
+              },
+              {
+                "panel": "B",
+                "experiment": "BG与LG间差异代谢物的火山图分析。",
+                "comparison": "比较BG与LG之间的代谢物差异。",
+                "result": "正文未报告该比较的具体差异代谢物名称、数量和倍数变化。",
+                "statistics": "正文未报告该火山图的差异筛选阈值。"
+              },
+              {
+                "panel": "C",
+                "experiment": "LG与FG间差异代谢物的火山图分析。",
+                "comparison": "比较LG与FG之间的代谢物差异。",
+                "result": "正文未报告该比较的具体差异代谢物名称、数量和倍数变化。",
+                "statistics": "正文未报告该火山图的差异筛选阈值。"
+              },
+              {
+                "panel": "D",
+                "experiment": "韦恩图分析FG、BG和LG间共享和特有的代谢物。",
+                "comparison": "比较三组间共享和特有代谢物的分布。",
+                "result": "正文未报告各组共享和特有代谢物的具体数量。",
+                "statistics": "正文未报告该面板的统计量。"
+              }
+            ],
+            "interpretation": "火山图和韦恩图用于刻画两两比较中的差异代谢物及三组间的共享与特有分布，为加工相关化学转化模式提供差异代谢物层面的证据。",
+            "evidence": "Fig. 5图注及正文3.2节关于三种加工方式对应可区分代谢物轮廓的表述。",
+            "boundary": "正文未报告差异筛选阈值、具体差异代谢物名称和韦恩图数量，因此无法从正文判断差异代谢物的具体构成和统计显著性。"
+          },
+          {
+            "label": "Fig. 6",
+            "caption_zh": "大蒜加工过程中提出的加工相关化学转化模式。",
+            "what_question": "热老化和酸性腌制分别通过哪些化学转化路径改变大蒜的代谢物组成？",
+            "how_to_read": "该图为提出的加工相关化学转化模式示意图，需结合正文3.1节对总硫、总黄酮和总多糖变化的机制解释以及3.2节代谢组学结果来理解各转化路径。",
+            "panel_reading": [
+              {
+                "panel": "全图",
+                "experiment": "基于总成分定量和LC-MS/MS代谢组学结果，提出大蒜加工过程中加工相关的化学转化模式。",
+                "comparison": "比较热老化（BG）与酸性腌制（LG）两条加工路径的化学转化差异。",
+                "result": "正文报告热老化有利于长期化学转化形成的稳定硫衍生物积累，并伴随碳水化合物降解、美拉德化学和类黑精形成；酸性腌制主要促进硫前体激活及后续酶促转化，并伴随多糖酸水解和浸出；图中具体转化步骤和代谢物名称正文未报告。",
+                "statistics": "正文未报告该图的统计量。"
+              }
+            ],
+            "interpretation": "该模式图整合了总成分定量与代谢组学证据，提出热老化和酸性腌制通过不同化学转化路径重塑大蒜代谢组，为后续质量相关应用的特征验证提供框架。",
+            "evidence": "正文3.1.1–3.1.3节的机制解释、3.2节代谢组学结果及Fig. 6图注。",
+            "boundary": "该图为基于观察性数据提出的转化模式，未经标准品确证或因果实验验证，作者亦指出加工相关化学特征有待未来验证。"
+          }
+        ]
+      },
+      "ai_status": "success_retried",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
     {
       "id": "doi:10.1111/pce.70968",
       "title": "Inflorescence Photosynthesis Determines Resource Allocation, Seed Production and Senescence in an Agricultural Weed.",
