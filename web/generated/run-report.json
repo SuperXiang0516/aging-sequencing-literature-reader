@@ -1,164 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:39:48Z",
+  "generated_at": "2026-12-23T07:20:50Z",
   "last_run": {
     "status": "success",
-    "selected": 1,
-    "published": 1,
-    "candidates": 1,
+    "selected": 0,
+    "published": 0,
+    "candidates": 0,
     "raw_candidates": 71,
-    "score_rejected": 3,
-    "scope_rejected": 67,
+    "score_rejected": 2,
+    "scope_rejected": 68,
     "recovery_used": true,
     "q1_rejected": 3,
     "skipped_without_pmcid": 0,
     "search_error": "",
-    "preserved_articles": 16,
+    "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-22T07:39:48Z"
+    "finished_at": "2026-12-23T07:20:50Z"
   },
-  "processed": [
-    {
-      "id": "doi:10.1016/j.fochx.2026.104936",
-      "title": "Integrated LC-MS/MS metabolomics characterizes processing-associated chemical transformations in fresh, black, and Laba garlic.",
-      "authors": [
-        "Wei Y",
-        "Zeng Z",
-        "Zhou L",
-        "Zhang P",
-        "Wang W",
-        "Zhuo Y",
-        "Liu M",
-        "Lv L",
-        "Huang C",
-        "Gao Y",
-        "Zhu YZ",
-        "Bian X"
-      ],
-      "journal": "Food chemistry: X",
-      "year": "2027",
-      "doi": "10.1016/j.fochx.2026.104936",
-      "pmcid": "PMC13882482",
-      "pmid": "43214113",
-      "citation_count": 0,
-      "fulltext_urls": [
-        "https://doi.org/10.1016/j.fochx.2026.104936",
-        "https://europepmc.org/articles/PMC13882482",
-        "https://europepmc.org/articles/PMC13882482?pdf=render"
-      ],
-      "source": "Europe PMC",
-      "relevance_score": 10,
-      "relevance_evidence": [
-        "aging: aging",
-        "multiomics: metabolom"
-      ],
-      "figures": [
-        {
-          "label": "Fig. 1",
-          "caption": "Contents of major chemical constituents in fresh garlic, black garlic, and Laba garlic. (A) Total sulfur-containing compound content; (B) Total flavonoid content; (C) Total polysaccharides content.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr1.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr1.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr1.webp",
-          "local_url": "generated/assets/PMC13882482/fig-01.webp",
-          "asset_path": "generated/assets/PMC13882482/fig-01.webp",
-          "asset_bytes": 31882,
-          "asset_sha256": "64b6c0ae28388962859bb8a8a22858e2ed998e14d65852f36e8aa0e8c516e589",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "Fig. 2",
-          "caption": "Feature-based molecular networking analysis of metabolites in FG, BG, and LG.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr2.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr2.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr2.webp",
-          "local_url": "generated/assets/PMC13882482/fig-02.webp",
-          "asset_path": "generated/assets/PMC13882482/fig-02.webp",
-          "asset_bytes": 130412,
-          "asset_sha256": "d767651d1aef3ac45ca9ba7bf477a724f46145718a08f136d049e3b7fb1a76be",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "Fig. 3",
-          "caption": "Exploratory multivariate analysis of metabolite profiles in FG, BG, and LG. (A) PCA-X score plot showing the overall distribution of samples; (B) PLS-DA score plot showing class separation in the fitted supervised model; (C) Top 30 features ranked by VIP values from the PLS-DA model.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr3.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr3.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr3.webp",
-          "local_url": "generated/assets/PMC13882482/fig-03.webp",
-          "asset_path": "generated/assets/PMC13882482/fig-03.webp",
-          "asset_bytes": 68636,
-          "asset_sha256": "68a4a657056f86d1221a10e65bfa3a1f66fec7e7a4c58f2c596311a8db00a805",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "Fig. 4",
-          "caption": "Heatmap analyses of differential metabolites among FG, BG, and LG. (A) Hierarchical clustering heatmap showing the overall accumulation patterns of annotated metabolites in FG, BG, and LG; (B) Heatmap showing representative metabolites enriched in FG; (C) Heatmap showing representative metabolites enriched in BG; (D) Heatmap showing representative metabolites enriched in LG.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr4.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr4.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr4.webp",
-          "local_url": "generated/assets/PMC13882482/fig-04.webp",
-          "asset_path": "generated/assets/PMC13882482/fig-04.webp",
-          "asset_bytes": 260514,
-          "asset_sha256": "c0d7b2df2c99f0867dcc218e89a68e5710c1df53448d4861d70f5a249911b0c8",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "Fig. 5",
-          "caption": "Volcano plot analysis and shared metabolite distribution among FG, BG, and LG. (A) Volcano plot of differential metabolites between FG and BG; (B) Volcano plot of differential metabolites between BG and LG; (C) Volcano plot of differential metabolites between LG and FG. (D) Venn diagram showing the shared and unique metabolites among FG, BG, and LG.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr5.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr5.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr5.webp",
-          "local_url": "generated/assets/PMC13882482/fig-05.webp",
-          "asset_path": "generated/assets/PMC13882482/fig-05.webp",
-          "asset_bytes": 54432,
-          "asset_sha256": "f14f4f2330ec759b26b28edd53e183068dd6d5b224badffaf892243e3bb6f500",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        },
-        {
-          "label": "Fig. 6",
-          "caption": "Proposed processing associated chemical transformation patterns during garlic processing.",
-          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr6.webp",
-          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr6.webp",
-          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13882482.1/gr6.webp",
-          "local_url": "generated/assets/PMC13882482/fig-06.webp",
-          "asset_path": "generated/assets/PMC13882482/fig-06.webp",
-          "asset_bytes": 92168,
-          "asset_sha256": "b162a83a5a7eec36d0871b3ae4f475445ce5f7481810d58060c55342eb6df720",
-          "asset_status": "downloaded",
-          "asset_error": ""
-        }
-      ],
-      "supplements": [
-        {
-          "label": "Supplementary file 1",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882482/bin/mmc1.docx",
-          "description": "Supplementary material"
-        }
-      ],
-      "fulltext_ok": true,
-      "asset_errors": [],
-      "assets_required": true,
-      "metrics": {
-        "impact_factor": "9.2",
-        "jcr": "SCI Q1",
-        "jcr_quartile": "Q1",
-        "jcr_q1": true,
-        "status": "matched",
-        "source": "EasyScholar",
-        "retrieved_at": "2026-12-22T07:37:51Z"
-      },
-      "journal_display": "Food chemistry: X（IF 9.2；JCR SCI Q1）",
-      "updated_at": "2026-12-22T07:38:28Z",
-      "ai_status": "success_retried",
-      "ai_error": "",
-      "publishable": true,
-      "gate_reasons": [],
-      "status": "published"
-    }
-  ],
+  "processed": [],
   "pending_candidates": []
 }
