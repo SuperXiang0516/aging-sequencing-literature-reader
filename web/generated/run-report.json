@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:29:42Z",
+  "generated_at": "2026-12-25T07:45:01Z",
   "last_run": {
     "status": "success",
     "selected": 0,
     "published": 0,
     "candidates": 0,
     "raw_candidates": 71,
-    "score_rejected": 1,
-    "scope_rejected": 69,
+    "score_rejected": 2,
+    "scope_rejected": 68,
     "recovery_used": true,
-    "q1_rejected": 2,
+    "q1_rejected": 3,
     "skipped_without_pmcid": 0,
     "search_error": "",
     "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-24T07:29:42Z"
+    "finished_at": "2026-12-25T07:45:01Z"
   },
   "processed": [],
   "pending_candidates": []
