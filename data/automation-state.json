@@ -6861,7 +6861,7 @@
       "retrieved_at": "2026-12-25T07:45:01Z"
     }
   },
-  "updated_at": "2026-12-31T08:00:08Z",
+  "updated_at": "2027-01-01T08:31:34Z",
   "last_run": {
     "status": "success",
     "selected": 0,
@@ -6876,6 +6876,6 @@
     "search_error": "",
     "preserved_articles": 15,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2026-12-31T08:00:08Z"
+    "finished_at": "2027-01-01T08:31:34Z"
   }
 }
