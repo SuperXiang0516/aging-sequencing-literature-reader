@@ -1,7 +1,529 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:31:34Z",
+  "generated_at": "2027-01-02T07:54:23Z",
   "articles": [
+    {
+      "id": "doi:10.1111/acel.70829",
+      "title": "RNA Splicing Remodels the Senescent Human Endothelial Cell Transcriptome.",
+      "authors": [
+        "Banskota N",
+        "Donega S",
+        "Neri F",
+        "Rossi M",
+        "Tsitsipatis D",
+        "Piao Y",
+        "Desprez PY",
+        "Candia J",
+        "Gorospe M",
+        "De S",
+        "Schilling B",
+        "Campisi J",
+        "Ferrucci L"
+      ],
+      "journal": "Aging cell",
+      "year": "2027",
+      "doi": "10.1111/acel.70829",
+      "pmcid": "PMC13927168",
+      "pmid": "43259001",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1111/acel.70829",
+        "https://europepmc.org/articles/PMC13927168",
+        "https://europepmc.org/articles/PMC13927168?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 17,
+      "relevance_evidence": [
+        "aging: senescence",
+        "sequencing: long-read, nanopore, pacbio",
+        "multiomics: transcriptom"
+      ],
+      "figures": [
+        {
+          "label": "FIGURE 1",
+          "caption": "Experimental design and performance benchmarking of hybrid RNA‐sequencing strategies. (A) Schematic of the study workflow. Human lung microvascular endothelial cells (HMVEC‐L) from four biological donors were induced to undergo senescence by exposure to 15 Gy ionizing radiation (IR) or were mock‐treated (Quiescent, Qui). RNA was collected on days 10 and 14 following IR. The Discovery Cohort used a three‐platform hybrid strategy (Illumina + Nanopore GridION + PacBio Iso‐Seq), whereas the Validation Cohort used a two‐platform hybrid strategy (Illumina + Nanopore PromethION). (B) RT‐qPCR (reverse transcription followed by quantitative polymerase chain reaction) analysis of the levels of senescence‐associated transcripts. Total RNA was extracted and reverse‐transcribed to cDNA, and the relative mRNA expression levels (log 2 fold change) were quantified for canonical senescence and SASP‐associated genes across conditions (Qui, IR10, IR14). The levels of each mRNA were normalized to the levels of ACTB mRNA. Statistical significance is indicated by asterisks (* p < 0.05; *** p < 0.001; **** p < 0.0001). (C) Assessment of splicing isoform detection sensitivity and accuracy. Scatter plots show the number of known isoforms detected using guided (top) and de novo (bottom) methods as a function of precision (percentage of full‐splice matches, FSM). Symbols denote sequencing platforms; colors distinguish short‐read (orange) and long‐read (blue) data: Illumina (triangles), GridION (diamonds), PacBio (inverted triangles), PromethION (stars), and hybrid assemblies (square for Discovery and Validation). (D) Principal Component Analysis (PCA) of global transcriptomic profiles for the Discovery (top) and Validation (bottom) cohorts. Colors indicate condition (blue: Qui; yellow: IR10; red: IR14), and shapes indicate donor identity (circle: D2; triangle: D4; square: D5; diamond: D6). Percent variance explained by PC1 and PC2 is shown on the axes.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g005.webp",
+          "local_url": "generated/assets/PMC13927168/fig-01.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-01.webp",
+          "asset_bytes": 85872,
+          "asset_sha256": "c8544d4b2614e31926fcc9940447eeaa5772c890e62436b244cbdce494c7c9f3",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 2",
+          "caption": "Transcriptomic landscape of senescence at Day 14 (IR14). (A) Scatter plot comparing the log2 fold‐changes (log2FC) of differentially abundant RNAs in the Discovery cohort ( y ‐axis) versus the Validation cohort ( x ‐axis) for the IR14 versus Quiescent (Qui) comparison. Transcripts more abundant in senescence are shown in red, while transcripts less abundant are shown in blue. Twenty transcripts (9 increasing and 11 decreasing) that were significantly differentially abundant in both cohorts are labeled. Labeled transcripts were selected based on the magnitude of their log2FC and therefore do not necessarily represent the most statistically significant transcripts. (B) Heatmap showing the 10 most strongly upregulated (red) and 10 most strongly downregulated (blue) protein‐coding transcripts in IR14 relative to Qui and IR10 in the discovery cohort. All transcripts shown were significantly differentially abundant in both the Discovery and Validation cohorts. Expression levels are scaled per RNA, and rows are hierarchically clustered. (C,D) Dot plots of Over‐Representation Analysis (ORA) for (C) less represented and (D) more represented pathways in IR14. Dot size, gene count; color intensity, statistical significance (adjusted p ‐value).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g003.webp",
+          "local_url": "generated/assets/PMC13927168/fig-02.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-02.webp",
+          "asset_bytes": 122484,
+          "asset_sha256": "da40837f85c115d65fdf12ff2548f56cff9aa186699e81ae028c5de641c74c3f",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 3",
+          "caption": "Analysis of splice isoforms associated with senescence‐related mRNAs using RT‐qPCR analysis. (A) Hybrid RNA‐seq–derived normalized expression for F8 transcript isoforms (left) and corresponding RT‐qPCR analysis to establish fold‐change measurements in quiescent cells (Qui), and in cells on days 10 (IR10) or 14 (IR14) after exposure to ionizing radiation (right). Colors denote individual transcript isoforms, with ENST identifiers shown in the legend. Statistical significance is indicated. (B) Hybrid RNA‐seq normalized expression (left) and RT‐qPCR‐derived fold‐change values (right) for DLC1 transcript isoforms across Qui, IR10, and IR14. Isoforms are distinguished by color and labeled with their ENST identifiers. (C) Hybrid RNA‐seq normalized expression (left) and RT‐qPCR‐derived fold‐change values (right) for ARHGEF3 transcript isoforms across Qui, IR10, and IR14. Colors correspond to individual ENST‐annotated isoforms. The black dashed line shows total gene expression, summed across isoforms for each condition. Statistical significance for RT‐qPCR‐based comparisons is shown above bars (two‐tailed t ‐test).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g009.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g009.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g009.webp",
+          "local_url": "generated/assets/PMC13927168/fig-03.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-03.webp",
+          "asset_bytes": 81908,
+          "asset_sha256": "52fbab8cec5d9583a0d770ceb6d3cd17fde86cc5728b8b7f86ab1b3843cf441f",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 4",
+          "caption": "Isoform‐specific expression of established senescence‐associated mRNAs. Exon–intron schematics for all isoforms are presented beneath each panel, with colors matching the expression traces. (A) Hybrid RNA‐seq–derived normalized expression for MMP1 mRNA isoforms in quiescent (Qui) and irradiated day 14 (IR14) conditions. Multiple isoforms are shown, with corresponding exon–intron structures displayed below. (B) Hybrid RNA‐seq normalized expression for CDKN1A mRNA isoforms in Qui and IR14, each represented by a distinct color. (C) Hybrid RNA‐seq normalized expression for SERPINE2 mRNA isoforms in Qui and IR14. (D) Hybrid RNA‐seq normalized expression for ANLN mRNA isoforms in Qui and IR14. (E) Hybrid RNA‐seq normalized expression for PTTG1 mRNA isoforms in Qui and IR14. (F) Hybrid RNA‐seq normalized expression for BIRC5 mRNA isoforms in Qui and IR14. The black dashed line shows total gene expression, summed across isoforms for each condition.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g002.webp",
+          "local_url": "generated/assets/PMC13927168/fig-04.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-04.webp",
+          "asset_bytes": 61912,
+          "asset_sha256": "24730f1419d5f92d673177385d8d933ee4b1e81dd069304a23c1b77d0fb0f36e",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 5",
+          "caption": "Subcellular compartmentalization of splicing variance in senescence. Boxplots showing the Splicing Score (mean standardized isoform expression) in quiescent (Qui), irradiated day 10 (IR10), and irradiated day 14 (IR14) conditions. Colors indicate experimental conditions (Qui: blue; IR10: yellow; IR14: red). Shapes denote individual donor measurements. Statistical significance is indicated. (A) Lysosome. (B) Golgi. (C) Secreted proteins. (D) Endoplasmic reticulum. (E) Nucleus. (F) Endomembrane. (G) Mitochondria. (H) Cytoplasm.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g006.webp",
+          "local_url": "generated/assets/PMC13927168/fig-05.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-05.webp",
+          "asset_bytes": 64910,
+          "asset_sha256": "654abdf6f2d4a43f0a6b6e8c4922d752a51bafc03871f2db4c881d97afa81ef8",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 6",
+          "caption": "Differential isoform usage (DIU) and splice junction validation for CDKN2A. Exon–intron structures for both isoforms are displayed using the same color scheme across all panels. (A) Differential isoform usage for CDKN2A in quiescent (Qui) cells and cells rendered senescent by exposure to ionizing radiation and harvested on day 14 (IR14), as estimated by hybrid RNA‐seq analysis. Two isoforms are shown, each represented by a distinct color. Symbols show donor means (circle = D2, triangle = D4, square = D5, diamond = D6). (B) RT‐qPCR‐based quantification of the same isoforms across Qui, IR10, and IR14, with colors matching panel A. Statistical significance values are displayed above the bars. Simplified exon–intron schematics for both isoforms are shown to the right of the panel. (C) Sashimi plot showing splice junction read support for the two CDKN2A isoforms. Junction arcs are scaled by read count, illustrating isoform‐specific splicing patterns derived from aligned BAM files. Track colors identify quiescent controls (Qui) and samples 14 days after irradiation (IR14).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g008.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g008.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g008.webp",
+          "local_url": "generated/assets/PMC13927168/fig-06.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-06.webp",
+          "asset_bytes": 45694,
+          "asset_sha256": "0d9093e9943610ea50d3eb11fdb7a6e7b02b5eed2fe002ca4ac690566e599209",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 7",
+          "caption": "Alternative splicing analysis. (A) Heatmap of alternative splicing events stratified by event type. For each event type, the two most increasing and two most decreasing events are shown, identified by differential percent spliced‐in (dPSI). (B) Forest plot of alternative splicing RNA abundance scores. For each event type, all detected RNAs were extracted, CPM‐ and log‐normalized and converted to z ‐scores. The score represents the average z ‐score. Asterisks mark the IR14 versus Qui effect after adjustment for donor and experiment (* p ≤ 0.05, ** p ≤ 0.01, *** p ≤ 0.001). (C) Lollipop plot showing the top five most alternatively spliced RNAs. Color represents the direction of RNA abundance. X ‐axis (or diameter) represents the number of events. (D) Scatter plot comparing the correlation between RNA abundance and percentage spliced in (PSI) in the discovery cohort ( x ‐axis) versus the validation cohort ( y ‐axis). The Pearson correlation represents the agreement between these two sets of correlations. Magenta marks positive expression‐splicing correlations in both cohorts, green marks negative correlations in both, and grey marks opposite signs. (E) Correlation between RNA abundance and PSI at the SRSF3 locus.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g007.webp",
+          "local_url": "generated/assets/PMC13927168/fig-07.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-07.webp",
+          "asset_bytes": 95034,
+          "asset_sha256": "7f01f1d27d6fb699e0c6db81faba590367154dc584b4bcd50a1410ccd7e0a4df",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 8",
+          "caption": "Repeat Element Composition and Expression Patterns in Quiescent and Senescent Cells. (A) Boxplots showing the length distribution (log scale) of repeat elements detected within full‐splice‐match (FSM) isoforms. Each box represents a repeat family. (B) Pie chart showing the overall composition of repeat classes detected across all validated isoforms. (C) Boxplot showing normalized transposable element (TE) scores across donors in Quiescent (Qui), IR10, and IR14 conditions. Shapes represent individual donors (D2, D4, D5, D6). (D) Boxplots showing normalized TE scores for individual repeat families with at least 100 occurrences across isoforms in the Discovery cohort. Each panel displays Qui, IR10, and IR14 conditions, with total isoform counts indicated above each, and shapes represent individual donors, consistent with panel C. p ‐values for pairwise comparisons are shown above each set of boxplots.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g001.webp",
+          "local_url": "generated/assets/PMC13927168/fig-08.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-08.webp",
+          "asset_bytes": 104928,
+          "asset_sha256": "cbe6a1113a936ec5fd41cb15c532d1f380a1c70a4dacef64a567ef77f5959e02",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "7.7",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-28T08:57:33Z"
+      },
+      "journal_display": "Aging cell（IF 7.7；JCR SCI Q1）",
+      "updated_at": "2027-01-02T07:50:05Z",
+      "article": {
+        "title_zh": "RNA剪接重塑衰老人类内皮细胞转录组：一项多平台混合测序研究",
+        "lead": "该研究利用短读长与长读长混合RNA测序策略，系统刻画了电离辐射诱导的人肺微血管内皮细胞衰老过程中RNA剪接异构体的广泛重塑。研究发现衰老相关剪接变化并非随机分布，而是富集于细胞周期阻滞、分泌表型、细胞骨架与细胞器功能等核心通路，其中CDKN2A向编码p16的异构体偏好性剪接是强化生长阻滞的典型例证。作者提出，可变剪接是建立和维持衰老表型的关键调控层，有助于协调生长停滞、细胞结构重组与分泌能力增强。",
+        "background": "细胞衰老以持续性细胞周期阻滞和衰老相关分泌表型（senescence-associated secretory phenotype, SASP）为特征，其转录组变化已被广泛记录。然而，可变RNA剪接对衰老过程的贡献尚未被系统研究，部分原因在于短读长测序难以准确解析完整转录本结构。该研究针对这一空白，聚焦电离辐射（ionizing radiation, IR）诱导的人内皮细胞衰老模型，试图在异构体水平上全面描绘剪接重塑的图景。",
+        "research_question": "在IR诱导的人内皮细胞衰老过程中，RNA剪接异构体是否发生广泛且非随机的重塑？这些剪接变化是否优先涉及与衰老核心通路相关的mRNA，并可能通过异构体转换强化生长阻滞、重塑细胞结构与增强分泌能力？",
+        "study_design": "研究采用来自4名非吸烟、非糖尿病供者（40–65岁）的人肺微血管内皮细胞（human lung microvascular endothelial cells, HMVEC-L），以15 Gy IR诱导衰老，并以模拟处理的静息（quiescent, Qui）细胞为对照。RNA于IR后第10天（IR10）和第14天（IR14）收集，形成发现队列与验证队列两个独立队列。发现队列采用三平台混合策略（Illumina + Nanopore GridION + PacBio Iso-Seq），验证队列采用两平台混合策略（Illumina + Nanopore PromethION）。",
+        "methods": "细胞以25,000 cells/cm²接种并培养7天达到接触抑制，经15 Gy IR或模拟处理后，Qui细胞再培养3天，IR细胞培养10或14天；RNA收集前3天所有样本换用无氢化可的松的EGM-2 MV培养基以规避抗炎影响。衰老诱导通过SA-β-Gal染色（Abcam ab65351，Image Analyst MKII定量）和RT-qPCR（LightCycler 480，TaqMan检测，ACTB为内参，2^-ΔΔCt法）验证。RNA提取使用Qiagen RNeasy Mini试剂盒（58例）或TRIzol法（12例），共70例样本。Illumina短读长测序（166–288百万reads）在NCI完成，采用Total RNA-Seq建库、Ribo-Zero去除rRNA、NovaSeq 6000测序，fastqc v0.12.1质控、BBDuk去接头、STAR v2.7.11b比对hg38、StringTie2 v2.2.1用于比较。长读长测序在NIA完成，取75 ng总RNA，使用ONT cDNA-PCR试剂盒（GridION用SQK-PCS109，PromethION用SQK-PCS111），文库经Bioanalyzer和Qubit 3质检。发现队列36例样本另做GridION和PacBio Iso-Seq（含约2 kb大小富集步骤），验证队列34例样本另做PromethION（平均深度约8,000万reads/样本）。下游位点注释使用ENSEMBL v104 gtf数据库，异构体结构分类使用SQANTI3，并结合ENSEMBL注释与ESMFold预测评估编码潜力。",
+        "results": "衰老诱导经SA-β-Gal染色和RT-qPCR确认：CDKN1A（p21）、CDKN2A（p16）、CXCL10、IL1B、IL6、GDF15、ACTA2和ATL1 mRNA在IR后升高，LMNB1 mRNA在IR10和IR14均下调。长读长平台比较显示PacBio读长最长（平均3005 nt），其次PromethION（1494 nt）和GridION（725 nt）；多聚腺苷酸化信号基序分析支持3′端识别准确性，仅三平台混合策略恢复的AAUAAA频率落在预期约50%–60%范围。发现队列鉴定43,384个mRNA剪接异构体，验证队列独立鉴定45,326个；注释辅助组装下Illumina-only的FSM精确度最高，但混合策略FSM精确度>45%且保持可观的异构体回收；从头组装下混合策略优于仅长读长方法，而Illumina-only无法从头重建异构体。PCA显示IR10和IR14与Qui分离，验证队列分离更明显。跨队列验证中，34,225个异构体（86%）成功验证，其中FSM最多（19,253个），并确认286个新基因间区异构体和364个新反义转录本。",
+        "limitations": "正文未报告样本量在发现队列与验证队列之间的具体分配细节，也未提供各比较的完整统计检验列表。发现队列的PCA离散度较大，作者提示可能部分反映GridION数据带来的技术变异。研究仅使用4名供者的内皮细胞，且为IR诱导的体外衰老模型，结论向其他细胞类型、其他衰老诱导方式及体内环境的推广需谨慎。此外，正文未报告剪接变化对蛋白质功能影响的直接实验验证。",
+        "takeaways": "该研究建立了多平台混合RNA测序框架，证明短读长与长读长结合可在异构体水平可靠解析衰老相关剪接重塑。IR诱导的内皮细胞衰老伴随数千个差异丰度mRNA异构体，剪接变化优先涉及细胞周期阻滞、SASP、染色质与细胞骨架重塑、内质网/高尔基体/溶酶体及线粒体质量控制等通路。CDKN2A向编码p16的异构体偏好性剪接提供了剪接强化生长阻滞的直接例证，提示可变剪接是衰老表型建立与维持的重要调控层。",
+        "figure_notes": [
+          {
+            "label": "FIGURE 1",
+            "caption_zh": "图1展示实验设计与混合RNA测序策略的性能基准评估，包括研究流程示意、衰老相关转录本的RT-qPCR验证、剪接异构体检测灵敏度与精确度的散点比较，以及发现队列和验证队列全局转录组的主成分分析。",
+            "what_question": "该图回答两个问题：IR诱导的内皮细胞是否成功进入衰老状态，以及不同测序平台与混合组装策略在异构体检测精确度和回收能力上的表现如何。",
+            "how_to_read": "先读A了解队列与平台设计，再读B确认衰老标志物变化，随后读C比较各平台在注释辅助（上排）和从头（下排）组装下的FSM精确度与异构体数量，最后读D观察样本按条件和供者的分离情况。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "研究流程示意：4名供者的HMVEC-L经15 Gy IR或模拟处理，IR后第10和14天收集RNA，发现队列用Illumina+GridION+PacBio三平台，验证队列用Illumina+PromethION两平台。",
+                "comparison": "比较Qui、IR10、IR14三种条件及两个独立队列的测序策略差异。",
+                "result": "发现队列采用三平台混合策略，验证队列采用两平台混合策略。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "RT-qPCR检测衰老相关转录本水平，以ACTB mRNA归一化，计算log2 fold change。",
+                "comparison": "比较Qui、IR10、IR14条件下CDKN1A、CDKN2A、CXCL10、IL1B、IL6、GDF15、ACTA2、ATL1和LMNB1 mRNA的相对表达。",
+                "result": "CDKN1A、CDKN2A、CXCL10、IL1B、IL6、GDF15、ACTA2和ATL1 mRNA在IR后升高，LMNB1 mRNA在IR10和IR14均下调。",
+                "statistics": "显著性以星号标示（* p<0.05；*** p<0.001；**** p<0.0001），具体各基因数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "散点图评估剪接异构体检测灵敏度与精确度，上排为注释辅助（guided）方法，下排为从头（de novo）方法。",
+                "comparison": "比较Illumina、GridION、PacBio、PromethION及混合组装在已知异构体数量与FSM精确度上的表现。",
+                "result": "注释辅助下Illumina-only的FSM精确度最高，混合策略FSM精确度>45%且保持可观异构体回收；从头组装下混合策略优于仅长读长方法，Illumina-only无法从头重建异构体。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "D",
+                "experiment": "对发现队列（上）和验证队列（下）全局转录组做主成分分析。",
+                "comparison": "比较Qui、IR10、IR14条件及不同供者（D2、D4、D5、D6）的样本分布。",
+                "result": "IR10和IR14与Qui分离，验证队列分离比发现队列更明显，发现队列离散度较大。",
+                "statistics": "坐标轴显示PC1和PC2解释的方差百分比，具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "该图确立了衰老模型的有效性和混合测序策略的技术优势：衰老标志物协调变化支持衰老状态激活，而混合组装在保持精确度的同时具备从头重建未注释异构体的能力。",
+            "evidence": "SA-β-Gal染色（图S1）和RT-qPCR结果支持衰老诱导；散点图和PCA结果支持平台性能与样本分离的结论。",
+            "boundary": "图1C的精确度比较基于已知异构体，不能直接等同于对新异构体的发现能力；PCA分离程度受技术变异影响，不能单独作为生物学差异的定量证据。"
+          },
+          {
+            "label": "FIGURE 2",
+            "caption_zh": "图2描绘IR14衰老状态的转录组景观，包括发现队列与验证队列差异丰度RNA的log2 fold change散点比较、IR14相对Qui和IR10最显著上调与下调蛋白编码转录本的热图，以及IR14中代表性降低和升高通路的过表征分析点图。",
+            "what_question": "该图回答IR14衰老细胞中哪些RNA丰度发生跨队列可重复的变化，以及这些变化富集于哪些生物学通路。",
+            "how_to_read": "先读A观察两队列log2FC的一致性与标注转录本，再读B查看最显著上调/下调转录本在条件间的表达模式，最后读C和D分别解读降低和升高通路的富集情况。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "散点图比较IR14 versus Qui差异丰度RNA的log2FC在发现队列（y轴）与验证队列（x轴）之间的一致性。",
+                "comparison": "比较两队列中衰老相关升高（红）与降低（蓝）转录本的log2FC。",
+                "result": "标注了20个在两队列均显著差异丰度的转录本（9个升高、11个降低），标注依据为log2FC幅度而非统计显著性。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "B",
+                "experiment": "热图展示发现队列中IR14相对Qui和IR10最显著上调（红）和下调（蓝）的各10个蛋白编码转录本。",
+                "comparison": "比较IR14、Qui和IR10条件下的表达水平，表达值按RNA缩放并做行层次聚类。",
+                "result": "所示转录本均在发现队列和验证队列中显著差异丰度。",
+                "statistics": "正文未报告具体统计量。"
+              },
+              {
+                "panel": "C",
+                "experiment": "过表征分析（ORA）点图展示IR14中代表性降低的通路。",
+                "comparison": "比较各通路的基因计数与统计显著性。",
+                "result": "点大小表示基因计数，颜色强度表示校正p值，具体通路名称与数值正文未报告。",
+                "statistics": "校正p值以颜色强度表示，具体数值正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "过表征分析（ORA）点图展示IR14中代表性升高的通路。",
+                "comparison": "比较各通路的基因计数与统计显著性。",
+                "result": "点大小表示基因计数，颜色强度表示校正p值，具体通路名称与数值正文未报告。",
+                "statistics": "校正p值以颜色强度表示，具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "该图表明IR14衰老细胞存在跨队列可重复的转录组变化，且差异丰度RNA富集于特定生物学通路，为后续剪接分析提供了转录组背景。",
+            "evidence": "两队列log2FC散点的一致性和热图中跨队列显著差异丰度的转录本支持变化的可重复性；ORA点图支持通路富集。",
+            "boundary": "标注转录本依据log2FC幅度选择，不代表统计显著性最高的转录本；ORA结果仅提示通路关联，不能证明因果机制。"
+          },
+          {
+            "label": "FIGURE 3",
+            "caption_zh": "图3展示利用RT-qPCR验证与衰老相关mRNA的剪接异构体，包括F8、DLC1和ARHGEF3各转录本异构体在Qui、IR10和IR14条件下的混合RNA-seq归一化表达（左）与RT-qPCR倍数变化（右），异构体以颜色和ENST标识区分，黑色虚线表示各条件下跨异构体汇总的总基因表达。",
+            "what_question": "该图回答混合RNA-seq检测到的F8、DLC1和ARHGEF3异构体表达变化能否被RT-qPCR独立验证。",
+            "how_to_read": "对每个基因先读左侧混合RNA-seq归一化表达，再读右侧RT-qPCR倍数变化，比较各ENST异构体在Qui、IR10、IR14间的变化方向与幅度，并参照黑色虚线所示总基因表达。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "混合RNA-seq归一化表达（左）与RT-qPCR倍数变化（右）检测F8转录本异构体。",
+                "comparison": "比较Qui、IR10、IR14条件下各ENST标识异构体的表达。",
+                "result": "正文未报告具体异构体数值，仅说明展示了F8异构体的表达与验证结果。",
+                "statistics": "RT-qPCR比较的统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "混合RNA-seq归一化表达（左）与RT-qPCR倍数变化（右）检测DLC1转录本异构体。",
+                "comparison": "比较Qui、IR10、IR14条件下各ENST标识异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "RT-qPCR比较的统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "混合RNA-seq归一化表达（左）与RT-qPCR倍数变化（右）检测ARHGEF3转录本异构体，黑色虚线表示跨异构体汇总的总基因表达。",
+                "comparison": "比较Qui、IR10、IR14条件下各ENST标识异构体的表达及总基因表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "RT-qPCR比较采用双尾t检验，显著性标示于柱上方，具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "该图通过RT-qPCR对混合RNA-seq鉴定的异构体变化进行独立验证，支持测序结果的可靠性。",
+            "evidence": "RT-qPCR倍数变化与混合RNA-seq归一化表达在各异构体上的对应关系支持验证结论。",
+            "boundary": "正文未报告具体异构体数值和统计量，验证结论的定量强度无法从所给材料中评估；RT-qPCR验证仅覆盖部分基因。"
+          },
+          {
+            "label": "FIGURE 4",
+            "caption_zh": "图4展示已确立的衰老相关mRNA的异构体特异性表达，包括MMP1、CDKN1A、SERPINE2、ANLN、PTTG1和BIRC5在Qui与IR14条件下的混合RNA-seq归一化表达，各面板下方附有与表达轨迹颜色对应的外显子-内含子结构示意，黑色虚线表示跨异构体汇总的总基因表达。",
+            "what_question": "该图回答经典衰老相关基因在IR14衰老细胞中是否发生异构体特异性表达变化，而非仅总基因表达改变。",
+            "how_to_read": "对每个面板先读Qui与IR14条件下各颜色异构体的归一化表达，再对照下方外显子-内含子结构理解异构体差异，并参照黑色虚线所示总基因表达。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "混合RNA-seq检测MMP1 mRNA异构体在Qui和IR14条件下的归一化表达。",
+                "comparison": "比较Qui与IR14条件下多个MMP1异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "混合RNA-seq检测CDKN1A mRNA异构体在Qui和IR14条件下的归一化表达。",
+                "comparison": "比较Qui与IR14条件下各CDKN1A异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "混合RNA-seq检测SERPINE2 mRNA异构体在Qui和IR14条件下的归一化表达。",
+                "comparison": "比较Qui与IR14条件下各SERPINE2异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "混合RNA-seq检测ANLN mRNA异构体在Qui和IR14条件下的归一化表达。",
+                "comparison": "比较Qui与IR14条件下各ANLN异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "混合RNA-seq检测PTTG1 mRNA异构体在Qui和IR14条件下的归一化表达。",
+                "comparison": "比较Qui与IR14条件下各PTTG1异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "F",
+                "experiment": "混合RNA-seq检测BIRC5 mRNA异构体在Qui和IR14条件下的归一化表达。",
+                "comparison": "比较Qui与IR14条件下各BIRC5异构体的表达。",
+                "result": "正文未报告具体异构体数值。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图提示经典衰老相关基因在衰老过程中存在异构体特异性表达变化，说明总基因表达变化可能掩盖异构体层面的调控。",
+            "evidence": "各面板中不同颜色异构体在Qui与IR14间的表达差异及下方外显子-内含子结构支持异构体特异性表达。",
+            "boundary": "正文未报告具体异构体数值和统计量，无法评估各异构体变化的幅度与显著性；图示结果基于混合RNA-seq，未在此图提供独立验证。"
+          },
+          {
+            "label": "FIGURE 5",
+            "caption_zh": "图5展示衰老过程中剪接变异的亚细胞区室化分布，以箱线图呈现Qui、IR10和IR14条件下溶酶体、高尔基体、分泌蛋白、内质网、细胞核、内膜系统、线粒体和细胞质相关基因的剪接评分（平均标准化异构体表达），颜色表示实验条件，形状表示各供者测量值，并标示统计显著性。",
+            "what_question": "该图回答衰老相关剪接变异是否在不同亚细胞区室相关基因间呈现差异化分布。",
+            "how_to_read": "依次读A至H各面板，比较Qui（蓝）、IR10（黄）、IR14（红）条件下剪接评分的分布，注意形状代表不同供者测量值及显著性标示。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "箱线图展示溶酶体相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "箱线图展示高尔基体相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "箱线图展示分泌蛋白相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "箱线图展示内质网相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "箱线图展示细胞核相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "F",
+                "experiment": "箱线图展示内膜系统相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "G",
+                "experiment": "箱线图展示线粒体相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "H",
+                "experiment": "箱线图展示细胞质相关基因的剪接评分在Qui、IR10、IR14条件下的分布。",
+                "comparison": "比较三种条件下的剪接评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "统计显著性已标示，具体数值正文未报告。"
+              }
+            ],
+            "interpretation": "该图提示剪接变异在亚细胞区室相关基因间存在差异化分布，与SASP分泌需求增加及细胞器功能重塑的假设相一致。",
+            "evidence": "各面板中Qui、IR10、IR14条件下剪接评分的分布差异及显著性标示支持区室化剪接变异的结论。",
+            "boundary": "正文未报告具体数值和统计量，无法评估各区室间差异的幅度；剪接评分基于平均标准化异构体表达，不能直接等同于功能改变。"
+          },
+          {
+            "label": "FIGURE 6",
+            "caption_zh": "图6展示CDKN2A的差异异构体使用及剪接连接验证，包括Qui与IR14条件下混合RNA-seq估计的CDKN2A差异异构体使用（符号表示各供者均值）、RT-qPCR对同一异构体在Qui、IR10和IR14的定量（附简化外显子-内含子结构示意），以及展示两个CDKN2A异构体剪接连接读段支持的Sashimi图，连接弧按读段计数缩放。",
+            "what_question": "该图回答CDKN2A在衰老过程中是否发生向编码p16异构体的偏好性剪接转换，以及该转换能否被RT-qPCR和剪接连接读段支持。",
+            "how_to_read": "先读A观察Qui与IR14间两个异构体的使用差异及各供者均值，再读B查看RT-qPCR在Qui、IR10、IR14的定量与显著性，最后读C通过Sashimi图连接弧的读段支持验证异构体特异性剪接模式。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "混合RNA-seq估计CDKN2A在Qui和IR14条件下的差异异构体使用，展示两个异构体。",
+                "comparison": "比较Qui与IR14条件下两个CDKN2A异构体的使用，符号表示各供者均值（圆D2、三角D4、方D5、菱D6）。",
+                "result": "正文未报告具体数值，摘要指出CDKN2A偏好性剪接向编码p16的异构体。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "RT-qPCR定量同一CDKN2A异构体在Qui、IR10和IR14条件下的表达，颜色与A一致，右侧附简化外显子-内含子结构。",
+                "comparison": "比较Qui、IR10、IR14条件下两个异构体的表达。",
+                "result": "正文未报告具体数值。",
+                "statistics": "显著性值标示于柱上方，具体数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "Sashimi图展示两个CDKN2A异构体的剪接连接读段支持，连接弧按读段计数缩放，轨道颜色区分Qui和IR14。",
+                "comparison": "比较Qui与IR14样本中异构体特异性剪接连接的读段支持。",
+                "result": "正文未报告具体读段计数。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图提供了CDKN2A向编码p16异构体偏好性剪接的多层证据，支持剪接转换强化衰老相关生长阻滞的结论。",
+            "evidence": "混合RNA-seq的差异异构体使用、RT-qPCR定量和Sashimi图剪接连接读段支持共同支持该结论。",
+            "boundary": "正文未报告具体数值和统计量；该图仅展示CDKN2A一个基因，不能代表所有衰老相关剪接事件的普遍模式。"
+          },
+          {
+            "label": "FIGURE 7",
+            "caption_zh": "图7展示可变剪接分析结果，包括按事件类型分层、以差异剪入百分比（dPSI）排序的各类型两个最升高和两个最降低事件的热图，各事件类型RNA丰度评分（CPM与log标准化后转z分数，取平均z分数，星号标示校正供者和实验后的IR14 versus Qui效应）的森林图，展示前五个最常发生可变剪接RNA及其事件数与丰度方向的棒棒糖图，发现队列与验证队列中RNA丰度与剪入百分比（PSI）相关性一致性的散点图，以及SRSF3位点RNA丰度与PSI的相关性图。",
+            "what_question": "该图回答衰老过程中哪些类型的可变剪接事件发生方向性变化、哪些RNA最常发生可变剪接，以及RNA丰度与PSI的相关性是否在两个独立队列间可重复。",
+            "how_to_read": "先读A按事件类型观察dPSI最高和最低的事件，再读B比较各事件类型在IR14 versus Qui的RNA丰度评分效应及显著性，随后读C识别最常发生可变剪接的RNA，读D评估两队列相关性的一致性，最后读E查看SRSF3位点的具体相关性。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "热图展示按事件类型分层的可变剪接事件，每种类型显示dPSI最高的两个升高事件和两个降低事件。",
+                "comparison": "比较不同事件类型间dPSI的方向与幅度。",
+                "result": "正文未报告具体事件名称与dPSI数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "森林图展示各事件类型的可变剪接RNA丰度评分，所有检测RNA经CPM和log标准化后转z分数，评分为平均z分数。",
+                "comparison": "比较各事件类型在IR14 versus Qui的效应，校正供者和实验。",
+                "result": "星号标示显著性（* p≤0.05，** p≤0.01，*** p≤0.001），具体效应值正文未报告。",
+                "statistics": "校正供者和实验后的显著性以星号标示，具体数值正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "棒棒糖图展示前五个最常发生可变剪接的RNA，颜色表示RNA丰度方向，X轴或直径表示事件数。",
+                "comparison": "比较各RNA的事件数与丰度方向。",
+                "result": "正文未报告具体RNA名称与事件数。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "散点图比较发现队列（x轴）与验证队列（y轴）中RNA丰度与PSI相关性的相关性，Pearson相关表示两组相关性的吻合度。",
+                "comparison": "比较两队列中RNA丰度与PSI相关性的方向一致性，品红表示两队列均为正相关，绿色表示均为负相关，灰色表示方向相反。",
+                "result": "正文未报告具体相关系数。",
+                "statistics": "Pearson相关系数正文未报告。"
+              },
+              {
+                "panel": "E",
+                "experiment": "展示SRSF3位点RNA丰度与PSI的相关性。",
+                "comparison": "比较SRSF3位点RNA丰度与PSI的关系。",
+                "result": "正文未报告具体数值。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图从事件类型、RNA丰度评分、最常剪接RNA及跨队列相关性一致性多个角度刻画衰老相关可变剪接，提示剪接变化具有类型特异性和跨队列可重复性。",
+            "evidence": "热图、森林图、棒棒糖图和跨队列相关性散点图共同支持可变剪接事件的类型特异性与可重复性。",
+            "boundary": "正文未报告具体事件名称、dPSI、效应值和相关系数，无法评估各事件类型的定量差异；相关性分析不能证明RNA丰度与PSI之间的因果关系。"
+          },
+          {
+            "label": "FIGURE 8",
+            "caption_zh": "图8展示静息与衰老细胞中重复元件的组成与表达模式，包括全剪接匹配（FSM）异构体内检测到的重复元件长度分布箱线图（对数刻度，每个箱代表一个重复家族）、所有验证异构体中重复类别总体组成的饼图、各供者在Qui、IR10和IR14条件下标准化转座元件（TE）评分的箱线图（形状表示供者D2、D4、D5、D6），以及发现队列中至少出现100次的各重复家族的标准化TE评分箱线图（各面板显示Qui、IR10、IR14条件，上方标注总异构体计数）。",
+            "what_question": "该图回答衰老相关剪接异构体中重复元件的组成特征如何，以及转座元件评分是否随衰老条件变化。",
+            "how_to_read": "先读A了解FSM异构体内重复元件的长度分布，再读B查看重复类别总体组成，随后读C比较各供者在三种条件下的TE评分，最后读D查看各重复家族在三种条件下的TE评分及异构体计数。",
+            "panel_reading": [
+              {
+                "panel": "A",
+                "experiment": "箱线图展示FSM异构体内检测到的重复元件长度分布（对数刻度），每个箱代表一个重复家族。",
+                "comparison": "比较不同重复家族的长度分布。",
+                "result": "正文未报告具体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "B",
+                "experiment": "饼图展示所有验证异构体中重复类别的总体组成。",
+                "comparison": "比较各重复类别所占比例。",
+                "result": "正文未报告具体比例。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "C",
+                "experiment": "箱线图展示各供者在Qui、IR10和IR14条件下的标准化TE评分，形状表示供者D2、D4、D5、D6。",
+                "comparison": "比较三种条件下各供者的TE评分。",
+                "result": "正文未报告具体数值。",
+                "statistics": "正文未报告。"
+              },
+              {
+                "panel": "D",
+                "experiment": "箱线图展示发现队列中至少出现100次的各重复家族在Qui、IR10和IR14条件下的标准化TE评分，各面板上方标注总异构体计数。",
+                "comparison": "比较各重复家族在三种条件下的TE评分及异构体计数。",
+                "result": "正文未报告具体数值。",
+                "statistics": "正文未报告。"
+              }
+            ],
+            "interpretation": "该图提示衰老相关剪接异构体含有可检测的重复元件，且转座元件评分在静息与衰老条件间可能存在差异，为剪接与重复元件调控的关联提供线索。",
+            "evidence": "重复元件长度分布、类别组成饼图和TE评分箱线图共同支持重复元件在衰老相关异构体中的存在与表达模式。",
+            "boundary": "正文未报告具体数值和统计量，无法评估TE评分变化的幅度与显著性；重复元件检测基于FSM异构体，不能推广到所有异构体类别。"
+          }
+        ]
+      },
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
     {
       "id": "doi:10.1111/pce.70968",
       "title": "Inflorescence Photosynthesis Determines Resource Allocation, Seed Production and Senescence in an Agricultural Weed.",

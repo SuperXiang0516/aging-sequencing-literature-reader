@@ -1,22 +1,395 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:31:34Z",
+  "generated_at": "2027-01-02T07:54:23Z",
   "last_run": {
     "status": "success",
-    "selected": 0,
-    "published": 0,
-    "candidates": 0,
-    "raw_candidates": 72,
-    "score_rejected": 2,
-    "scope_rejected": 69,
+    "selected": 2,
+    "published": 1,
+    "candidates": 2,
+    "raw_candidates": 71,
+    "score_rejected": 1,
+    "scope_rejected": 67,
     "recovery_used": true,
-    "q1_rejected": 3,
+    "q1_rejected": 2,
     "skipped_without_pmcid": 0,
     "search_error": "",
-    "preserved_articles": 15,
+    "preserved_articles": 16,
     "asset_dir": "web/generated/assets",
-    "finished_at": "2027-01-01T08:31:34Z"
+    "finished_at": "2027-01-02T07:54:23Z"
   },
-  "processed": [],
+  "processed": [
+    {
+      "id": "doi:10.1111/acel.70829",
+      "title": "RNA Splicing Remodels the Senescent Human Endothelial Cell Transcriptome.",
+      "authors": [
+        "Banskota N",
+        "Donega S",
+        "Neri F",
+        "Rossi M",
+        "Tsitsipatis D",
+        "Piao Y",
+        "Desprez PY",
+        "Candia J",
+        "Gorospe M",
+        "De S",
+        "Schilling B",
+        "Campisi J",
+        "Ferrucci L"
+      ],
+      "journal": "Aging cell",
+      "year": "2027",
+      "doi": "10.1111/acel.70829",
+      "pmcid": "PMC13927168",
+      "pmid": "43259001",
+      "citation_count": 0,
+      "fulltext_urls": [
+        "https://doi.org/10.1111/acel.70829",
+        "https://europepmc.org/articles/PMC13927168",
+        "https://europepmc.org/articles/PMC13927168?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 17,
+      "relevance_evidence": [
+        "aging: senescence",
+        "sequencing: long-read, nanopore, pacbio",
+        "multiomics: transcriptom"
+      ],
+      "figures": [
+        {
+          "label": "FIGURE 1",
+          "caption": "Experimental design and performance benchmarking of hybrid RNA‐sequencing strategies. (A) Schematic of the study workflow. Human lung microvascular endothelial cells (HMVEC‐L) from four biological donors were induced to undergo senescence by exposure to 15 Gy ionizing radiation (IR) or were mock‐treated (Quiescent, Qui). RNA was collected on days 10 and 14 following IR. The Discovery Cohort used a three‐platform hybrid strategy (Illumina + Nanopore GridION + PacBio Iso‐Seq), whereas the Validation Cohort used a two‐platform hybrid strategy (Illumina + Nanopore PromethION). (B) RT‐qPCR (reverse transcription followed by quantitative polymerase chain reaction) analysis of the levels of senescence‐associated transcripts. Total RNA was extracted and reverse‐transcribed to cDNA, and the relative mRNA expression levels (log 2 fold change) were quantified for canonical senescence and SASP‐associated genes across conditions (Qui, IR10, IR14). The levels of each mRNA were normalized to the levels of ACTB mRNA. Statistical significance is indicated by asterisks (* p < 0.05; *** p < 0.001; **** p < 0.0001). (C) Assessment of splicing isoform detection sensitivity and accuracy. Scatter plots show the number of known isoforms detected using guided (top) and de novo (bottom) methods as a function of precision (percentage of full‐splice matches, FSM). Symbols denote sequencing platforms; colors distinguish short‐read (orange) and long‐read (blue) data: Illumina (triangles), GridION (diamonds), PacBio (inverted triangles), PromethION (stars), and hybrid assemblies (square for Discovery and Validation). (D) Principal Component Analysis (PCA) of global transcriptomic profiles for the Discovery (top) and Validation (bottom) cohorts. Colors indicate condition (blue: Qui; yellow: IR10; red: IR14), and shapes indicate donor identity (circle: D2; triangle: D4; square: D5; diamond: D6). Percent variance explained by PC1 and PC2 is shown on the axes.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g005.webp",
+          "local_url": "generated/assets/PMC13927168/fig-01.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-01.webp",
+          "asset_bytes": 85872,
+          "asset_sha256": "c8544d4b2614e31926fcc9940447eeaa5772c890e62436b244cbdce494c7c9f3",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 2",
+          "caption": "Transcriptomic landscape of senescence at Day 14 (IR14). (A) Scatter plot comparing the log2 fold‐changes (log2FC) of differentially abundant RNAs in the Discovery cohort ( y ‐axis) versus the Validation cohort ( x ‐axis) for the IR14 versus Quiescent (Qui) comparison. Transcripts more abundant in senescence are shown in red, while transcripts less abundant are shown in blue. Twenty transcripts (9 increasing and 11 decreasing) that were significantly differentially abundant in both cohorts are labeled. Labeled transcripts were selected based on the magnitude of their log2FC and therefore do not necessarily represent the most statistically significant transcripts. (B) Heatmap showing the 10 most strongly upregulated (red) and 10 most strongly downregulated (blue) protein‐coding transcripts in IR14 relative to Qui and IR10 in the discovery cohort. All transcripts shown were significantly differentially abundant in both the Discovery and Validation cohorts. Expression levels are scaled per RNA, and rows are hierarchically clustered. (C,D) Dot plots of Over‐Representation Analysis (ORA) for (C) less represented and (D) more represented pathways in IR14. Dot size, gene count; color intensity, statistical significance (adjusted p ‐value).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g003.webp",
+          "local_url": "generated/assets/PMC13927168/fig-02.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-02.webp",
+          "asset_bytes": 122484,
+          "asset_sha256": "da40837f85c115d65fdf12ff2548f56cff9aa186699e81ae028c5de641c74c3f",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 3",
+          "caption": "Analysis of splice isoforms associated with senescence‐related mRNAs using RT‐qPCR analysis. (A) Hybrid RNA‐seq–derived normalized expression for F8 transcript isoforms (left) and corresponding RT‐qPCR analysis to establish fold‐change measurements in quiescent cells (Qui), and in cells on days 10 (IR10) or 14 (IR14) after exposure to ionizing radiation (right). Colors denote individual transcript isoforms, with ENST identifiers shown in the legend. Statistical significance is indicated. (B) Hybrid RNA‐seq normalized expression (left) and RT‐qPCR‐derived fold‐change values (right) for DLC1 transcript isoforms across Qui, IR10, and IR14. Isoforms are distinguished by color and labeled with their ENST identifiers. (C) Hybrid RNA‐seq normalized expression (left) and RT‐qPCR‐derived fold‐change values (right) for ARHGEF3 transcript isoforms across Qui, IR10, and IR14. Colors correspond to individual ENST‐annotated isoforms. The black dashed line shows total gene expression, summed across isoforms for each condition. Statistical significance for RT‐qPCR‐based comparisons is shown above bars (two‐tailed t ‐test).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g009.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g009.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g009.webp",
+          "local_url": "generated/assets/PMC13927168/fig-03.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-03.webp",
+          "asset_bytes": 81908,
+          "asset_sha256": "52fbab8cec5d9583a0d770ceb6d3cd17fde86cc5728b8b7f86ab1b3843cf441f",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 4",
+          "caption": "Isoform‐specific expression of established senescence‐associated mRNAs. Exon–intron schematics for all isoforms are presented beneath each panel, with colors matching the expression traces. (A) Hybrid RNA‐seq–derived normalized expression for MMP1 mRNA isoforms in quiescent (Qui) and irradiated day 14 (IR14) conditions. Multiple isoforms are shown, with corresponding exon–intron structures displayed below. (B) Hybrid RNA‐seq normalized expression for CDKN1A mRNA isoforms in Qui and IR14, each represented by a distinct color. (C) Hybrid RNA‐seq normalized expression for SERPINE2 mRNA isoforms in Qui and IR14. (D) Hybrid RNA‐seq normalized expression for ANLN mRNA isoforms in Qui and IR14. (E) Hybrid RNA‐seq normalized expression for PTTG1 mRNA isoforms in Qui and IR14. (F) Hybrid RNA‐seq normalized expression for BIRC5 mRNA isoforms in Qui and IR14. The black dashed line shows total gene expression, summed across isoforms for each condition.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g002.webp",
+          "local_url": "generated/assets/PMC13927168/fig-04.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-04.webp",
+          "asset_bytes": 61912,
+          "asset_sha256": "24730f1419d5f92d673177385d8d933ee4b1e81dd069304a23c1b77d0fb0f36e",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 5",
+          "caption": "Subcellular compartmentalization of splicing variance in senescence. Boxplots showing the Splicing Score (mean standardized isoform expression) in quiescent (Qui), irradiated day 10 (IR10), and irradiated day 14 (IR14) conditions. Colors indicate experimental conditions (Qui: blue; IR10: yellow; IR14: red). Shapes denote individual donor measurements. Statistical significance is indicated. (A) Lysosome. (B) Golgi. (C) Secreted proteins. (D) Endoplasmic reticulum. (E) Nucleus. (F) Endomembrane. (G) Mitochondria. (H) Cytoplasm.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g006.webp",
+          "local_url": "generated/assets/PMC13927168/fig-05.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-05.webp",
+          "asset_bytes": 64910,
+          "asset_sha256": "654abdf6f2d4a43f0a6b6e8c4922d752a51bafc03871f2db4c881d97afa81ef8",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 6",
+          "caption": "Differential isoform usage (DIU) and splice junction validation for CDKN2A. Exon–intron structures for both isoforms are displayed using the same color scheme across all panels. (A) Differential isoform usage for CDKN2A in quiescent (Qui) cells and cells rendered senescent by exposure to ionizing radiation and harvested on day 14 (IR14), as estimated by hybrid RNA‐seq analysis. Two isoforms are shown, each represented by a distinct color. Symbols show donor means (circle = D2, triangle = D4, square = D5, diamond = D6). (B) RT‐qPCR‐based quantification of the same isoforms across Qui, IR10, and IR14, with colors matching panel A. Statistical significance values are displayed above the bars. Simplified exon–intron schematics for both isoforms are shown to the right of the panel. (C) Sashimi plot showing splice junction read support for the two CDKN2A isoforms. Junction arcs are scaled by read count, illustrating isoform‐specific splicing patterns derived from aligned BAM files. Track colors identify quiescent controls (Qui) and samples 14 days after irradiation (IR14).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g008.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g008.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g008.webp",
+          "local_url": "generated/assets/PMC13927168/fig-06.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-06.webp",
+          "asset_bytes": 45694,
+          "asset_sha256": "0d9093e9943610ea50d3eb11fdb7a6e7b02b5eed2fe002ca4ac690566e599209",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 7",
+          "caption": "Alternative splicing analysis. (A) Heatmap of alternative splicing events stratified by event type. For each event type, the two most increasing and two most decreasing events are shown, identified by differential percent spliced‐in (dPSI). (B) Forest plot of alternative splicing RNA abundance scores. For each event type, all detected RNAs were extracted, CPM‐ and log‐normalized and converted to z ‐scores. The score represents the average z ‐score. Asterisks mark the IR14 versus Qui effect after adjustment for donor and experiment (* p ≤ 0.05, ** p ≤ 0.01, *** p ≤ 0.001). (C) Lollipop plot showing the top five most alternatively spliced RNAs. Color represents the direction of RNA abundance. X ‐axis (or diameter) represents the number of events. (D) Scatter plot comparing the correlation between RNA abundance and percentage spliced in (PSI) in the discovery cohort ( x ‐axis) versus the validation cohort ( y ‐axis). The Pearson correlation represents the agreement between these two sets of correlations. Magenta marks positive expression‐splicing correlations in both cohorts, green marks negative correlations in both, and grey marks opposite signs. (E) Correlation between RNA abundance and PSI at the SRSF3 locus.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g007.webp",
+          "local_url": "generated/assets/PMC13927168/fig-07.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-07.webp",
+          "asset_bytes": 95034,
+          "asset_sha256": "7f01f1d27d6fb699e0c6db81faba590367154dc584b4bcd50a1410ccd7e0a4df",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "FIGURE 8",
+          "caption": "Repeat Element Composition and Expression Patterns in Quiescent and Senescent Cells. (A) Boxplots showing the length distribution (log scale) of repeat elements detected within full‐splice‐match (FSM) isoforms. Each box represents a repeat family. (B) Pie chart showing the overall composition of repeat classes detected across all validated isoforms. (C) Boxplot showing normalized transposable element (TE) scores across donors in Quiescent (Qui), IR10, and IR14 conditions. Shapes represent individual donors (D2, D4, D5, D6). (D) Boxplots showing normalized TE scores for individual repeat families with at least 100 occurrences across isoforms in the Discovery cohort. Each panel displays Qui, IR10, and IR14 conditions, with total isoform counts indicated above each, and shapes represent individual donors, consistent with panel C. p ‐values for pairwise comparisons are shown above each set of boxplots.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13927168.1/ACEL-26-e70829-g001.webp",
+          "local_url": "generated/assets/PMC13927168/fig-08.webp",
+          "asset_path": "generated/assets/PMC13927168/fig-08.webp",
+          "asset_bytes": 104928,
+          "asset_sha256": "cbe6a1113a936ec5fd41cb15c532d1f380a1c70a4dacef64a567ef77f5959e02",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "supplements": [
+        {
+          "label": "Supplementary file 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13927168/bin/ACEL-26-e70829-s002.xlsx",
+          "description": "Data S1: acel70829‐sup‐0001‐DataS1.xlsx."
+        },
+        {
+          "label": "Supplementary file 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13927168/bin/ACEL-26-e70829-s001.docx",
+          "description": "Data S2: acel70829‐sup‐0002‐supinfo01.docx."
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "7.7",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2026-11-28T08:57:33Z"
+      },
+      "journal_display": "Aging cell（IF 7.7；JCR SCI Q1）",
+      "updated_at": "2027-01-02T07:50:05Z",
+      "ai_status": "success_retried_gate_repair",
+      "ai_error": "",
+      "publishable": true,
+      "gate_reasons": [],
+      "status": "published"
+    },
+    {
+      "id": "doi:10.7150/thno.138959",
+      "title": "Ultrasound-activated dual-defensive nanoprotectant breaks the NAD<sup>+</sup> vicious cycle to suppress NLRP3-mediated pyroptosis in myocardial ischemia/reperfusion injury.",
+      "authors": [
+        "Xu M",
+        "Tang X",
+        "Li F",
+        "Zhu L",
+        "An H",
+        "Hou S",
+        "Liu Y",
+        "Ran H",
+        "Wang Z",
+        "Zhou Z",
+        "Jiang W",
+        "Ren J"
+      ],
+      "journal": "Theranostics",
+      "year": "2027",
+      "doi": "10.7150/thno.138959",
+      "pmcid": "PMC13814790",
+      "pmid": "43106793",
+      "citation_count": 1,
+      "fulltext_urls": [
+        "https://doi.org/10.7150/thno.138959",
+        "https://europepmc.org/articles/PMC13814790",
+        "https://europepmc.org/articles/PMC13814790?pdf=render"
+      ],
+      "source": "Europe PMC",
+      "relevance_score": 15,
+      "relevance_evidence": [
+        "aging: aging",
+        "multiomics: transcriptom",
+        "disease_bridge: cardiovascular"
+      ],
+      "figures": [
+        {
+          "label": "Scheme 1",
+          "caption": "Schematic illustration showing how IMTP Lip@HNP protects against myocardial ischemia/reperfusion (I/R) injury. (A) IMTP Lip@HNP is delivered specifically to the I/R-injured area and activated by ultrasound. (B) The therapy works through a mechanism where NAD + -mediated positive feedback combines with antioxidant treatment to strongly inhibit NLRP3 inflammasome-induced pyroptosis. (C) When combined with ultrasound, IMTP Lip@HNP treatment significantly improves cardiac function. The M-mode ultrasound and heart reconstruction images shown in this scheme were reused from Figure 7 B and 7 J for illustrative purposes to demonstrate the treatment outcomes.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g001.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g001.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g001.webp",
+          "local_url": "generated/assets/PMC13814790/fig-01.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-01.webp",
+          "asset_bytes": 179468,
+          "asset_sha256": "335c4f884ff9a89611ae03c24fabf127d59ad7a3d7ca994f09fd6830da438e7c",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 1",
+          "caption": "Integrated bioinformatic analysis of cardiomyocyte pyroptosis and structural characterization of IMTP Lip@HNP. (A) Identification of cell subpopulations by UMAP clustering. (B) Annotation of cell types based on canonical marker genes. (C) Pyroptosis scores of cardiomyocytes in control and I/R groups. (D) Schematic illustration of the synthesis of IMTP Lip@HNP. (E) TEM images of HMPB (scale bar: 100 nm). (F) SEM images of HMPB (scale bar: 100 nm). (G) TEM image of IMTP Lip@HNP (scale bar: 100 nm). (H) Elemental mapping of IMTP Lip@HNP (scale bar: 100 nm). (I) Nitrogen adsorption-desorption isotherms of HMPB. (J) The hydrodynamic sizes and (K) zeta potentials of HMPB, Lip@HNP and IMTP Lip@HNP (n = 3). (L) XRD patterns and (M) XPS spectrum of HMPB and IMTP Lip@HNP. XPS high-resolution spectrum of (N) Fe and (O) P in IMTP Lip@HNP. (P) The hydrodynamic sizes of IMTP Lip@HNP during 14-day observation (n = 3). Data are mean ± SD.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g002.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g002.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g002.webp",
+          "local_url": "generated/assets/PMC13814790/fig-02.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-02.webp",
+          "asset_bytes": 152044,
+          "asset_sha256": "9e29c60b55c20ab69aff37d81b7496be88067ee9da2963b79f17754347c1cea7",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 2",
+          "caption": "Multi-enzyme-like activities and in vitro antioxidant protection of IMTP Lip@HNP. (A) Controlled release of NMN from IMTP Lip@HNP triggered by US irradiation. (B) Concentration-dependent SOD-like activity of HMPB, IMTP Lip@HNP, and IMTP Lip@HNP + US. (C) Residual H 2 O 2 levels after different treatments with different concentrations. (D) Time-dependent CAT-like activity of the related groups. (E) The remaining •OH after different treatments was measured by TMB colorimetric reaction. EPR spectroscopy analysis of (F) •O 2 ⁻ and (G) •OH scavenging effects of HMPB, IMTP Lip@HNP, and IMTP Lip@HNP + US. (H) Schematic diagram of the experimental approach. (I) Cell viability of normal H9c2, OGD/R-injured H9c2, and RAW264.7 cells after incubation with IMTP Lip@HNP. (J) CLSM images and (K) flow cytometry results of OGD/R-injured cells after incubation with Lip@HNP or IMTP Lip@HNP for 1, 2, 4, and 6 h. Scale bar: 50 μm. (L) CLSM images of intracellular ROS levels stained with DCFH-DA after different treatments. Scale bar: 100 μm. (M) Flow cytometry analysis and (P) quantitative determination of intracellular ROS production under different treatments. (N) Flow cytometry analysis and (Q) quantitative determination of intracellular RDPP production under different treatments. (O) CLSM images of intracellular RDPP after different treatments. Scale bar: 100 μm. Data are mean ± SD, n = 3.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g003.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g003.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g003.webp",
+          "local_url": "generated/assets/PMC13814790/fig-03.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-03.webp",
+          "asset_bytes": 229706,
+          "asset_sha256": "4ae6db06c54472e728a4148ad77f4bdaac1fe3cd65897a878a0ec1a4857c45d5",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 3",
+          "caption": "IMTP Lip@HNP preserves mitochondrial function via NAD + promotion after OGD/R injury in vitro. (A) Schematic diagram of intracellular NAD + synthesis. CLSM images (B) and quantitative determination (D) of intracellular MitoSOX after different treatments. Scale bar: 100 μm. (C) Representative confocal images of JC-1 staining in H9c2 cells after OGD/R. Scale bar: 100 μm. Cellular levels of (E) MDA, (F) GSH and (G) ATP concentration after different treatments. (H) Mitochondrial membrane potential changes and elevation ratios (I) after different treatments determined by flow cytometry. CLSM images (J) and quantification (K) of CD38 IF staining after different treatments. Scale bar: 100 μm. (L) The levels of intracellular NAD + /NADH after different treatments. (M) Mitochondrial ultrastructure in cardiomyocytes (red arrow representing mitochondrial cristae). Scale bar: 1 μm. Data are mean ± SD, n = 3.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g004.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g004.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g004.webp",
+          "local_url": "generated/assets/PMC13814790/fig-04.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-04.webp",
+          "asset_bytes": 221334,
+          "asset_sha256": "5360d9c67a81535c50891fc2c345c828a37eb5bf9ad59fc3440d1c59f6eaeff3",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 4",
+          "caption": "IMTP Lip@HNP exerts antipyroptotic effects and regulates macrophage polarization after OGD/R injury in vitro. (A) Live/dead fluorescence microscopy imaging after different treatments. Scale bar: 200 μm. (B) The released content of LDH after different treatments. (C) Flow cytometric analysis of apoptosis and (D) quantification after different treatments. (E) Flow cytometric results of RAW264.7 macrophage polarization and corresponding (F-G) quantitative analysis after different treatments. (H) CLSM images and (I) quantification of CD206 IF staining after different treatments. Scale bar: 50 μm. Inflammatory factors secretion of (J) TGF-β, (K) TNF-α and (L) IL-1β after corresponding treatments. (M) SIRT2 co-immunoprecipitates with NLRP3 in H9c2 cells (n = 1). (N) Western blot of SIRT2, NLRP3, AMPK, p-AMPK, Caspase-1, GSDMD, GSDMD-N, and IL-1β expression at different groups. (O) Immunofluorescence staining of total GSDMD in OGD/R-injured H9c2 cells after different treatments. Scale bar: 50 μm. Data are mean ± SD, n = 3, except for the Co-IP assay (M).",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g005.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g005.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g005.webp",
+          "local_url": "generated/assets/PMC13814790/fig-05.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-05.webp",
+          "asset_bytes": 245640,
+          "asset_sha256": "baad74851fd98538f20cb4ca136773d5c7b592832876fff4ef3ef446534f6ee9",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 5",
+          "caption": "Targeting ability and ultrasound imaging performance of IMTP Lip@HNP in I/R rats. (A) In vitro B-mode and CEUS imaging of IMTP Lip@HNP NPs under US irradiation at different powers and durations. (B) Gray value analysis of B-mode imaging and (C) CEUS imaging. (D) In vivo US imaging procedure in I/R rats injected with IMTP Lip@HNP or Lip@HNP. (E) Representative ex vivo fluorescence images of I/R hearts obtained at different time points after intravenous delivery of DiR-labeled IMTP Lip@HNP or Lip@HNP NPs, with (G) quantitative evaluation of the fluorescence intensity. (F) US images and (H) quantitative analysis reveal enhanced signal intensity in I/R rats administered IMTP Lip@HNP NPs after US irradiation (0.8 W/cm², 4 min). Red arrows indicate the myocardial I/R injury region. Data are mean ± SD, n = 3.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g006.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g006.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g006.webp",
+          "local_url": "generated/assets/PMC13814790/fig-06.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-06.webp",
+          "asset_bytes": 167652,
+          "asset_sha256": "979a4a0f68400de4fe9456eda76f02afea305b3e2a40b3759174c7d66fbd83c9",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 6",
+          "caption": "In vivo therapeutic effects and underlying mechanisms of IMTP Lip@HNP NPs on acute myocardial I/R injury. (A) Schematic illustration of animal intervention. (B-D) Cardiac function assessed by echocardiography. (E) Representative images of myocardial tissues by DHE staining, CD38, cTnT, and TTC staining. DHE and cTnT staining, scale bar: 200 μm; CD38 staining, scale bar: 100 μm. Quantitative analysis of (F) DHE and (G) CD38 IF staining. The levels of (H) GSH, (I) LDH, (J) CK-MB, and (K) BNP in serum. (L-N) Levels of inflammatory cytokines (TGF-β, TNF-α, and IL-1β) in rats with I/R injury. (O) PCA of myocardial transcriptomes in I/R rats treated with PBS or IMTP Lip@HNP + US. (P) Volcano plot of differently expressed genes of myocardial tissue after treated with saline or IMTP Lip@HNP + US. (Q-R) GSEA enrichment plots of IMTP Lip@HNP + US versus the I/R control group. (S) qPCR validation of Atp5f1a, Sdha, Pkm, and Cebpb in heart tissue (n = 3). (T) Heatmap of mitochondrial respiratory chain and ATP synthase-related genes. (U) GO enrichment analysis of genes differentially expressed between groups. Data are mean ± SD, n = 5.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g007.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g007.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g007.webp",
+          "local_url": "generated/assets/PMC13814790/fig-07.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-07.webp",
+          "asset_bytes": 258588,
+          "asset_sha256": "77518ad28ad6c3d0e18496b67ee2faaefc1760767ae217b43207a519459d9def",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        },
+        {
+          "label": "Figure 7",
+          "caption": "In vivo therapeutic effects of IMTP Lip@HNP NPs on chronic myocardial I/R injury. (A) Schematic illustration of in vivo therapeutic strategy. (B) M-mode echocardiographic images from different groups on day 28 post-treatment. (C-E) Quantitative analysis of left ventricular cardiac function parameters, including LVEF, FS, and LVIDd on day 28 post-treatment. (F) Representative images of H&E and Masson’s trichrome staining of hearts on day 14 post-treatment. Scale bar: 200 μm. (G) Quantification of the myocardial fibrosis area. (H) WGA staining and (I) Quantitative analysis of myocardial tissues at 14 days post-treatment. Scale bar: 100 μm. (J) 3D LSFM imaging and 3D vascular reconstruction of hearts treated with PBS or IMTP Lip@HNP + US. Scale bar: 2000 μm. (K) Ventricular wall thickness measurement and (M) quantitative analysis in I/R and IMTP Lip@HNP + US groups. Scale bar: 1000 μm. (L) Local high-magnification vascular imaging of hearts. Scale bar: 200 μm. (N) Ultrastructure of myocardial mitochondria (red arrow representing mitochondrial cristae). Scale bar: 1 μm. Data are mean ± SD, n = 5.",
+          "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g008.webp",
+          "original_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g008.webp",
+          "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13814790.1/thnov17p0274g008.webp",
+          "local_url": "generated/assets/PMC13814790/fig-08.webp",
+          "asset_path": "generated/assets/PMC13814790/fig-08.webp",
+          "asset_bytes": 420128,
+          "asset_sha256": "90a151ac552bbfb1a818173e19de6d40475efc7cb9ff06529cfd0c4b9956ad65",
+          "asset_status": "downloaded",
+          "asset_error": ""
+        }
+      ],
+      "supplements": [
+        {
+          "label": "Supplementary file 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814790/bin/thnov17p0274s1.pdf",
+          "description": "Supplementary figures and table, video legends."
+        },
+        {
+          "label": "Supplementary file 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814790/bin/thnov17p0274s2.mp4",
+          "description": "Supplementary video 1."
+        },
+        {
+          "label": "Supplementary file 3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814790/bin/thnov17p0274s3.mp4",
+          "description": "Supplementary video 2."
+        }
+      ],
+      "fulltext_ok": true,
+      "asset_errors": [],
+      "assets_required": true,
+      "metrics": {
+        "impact_factor": "14.9",
+        "jcr": "SCI Q1",
+        "jcr_quartile": "Q1",
+        "jcr_q1": true,
+        "status": "matched",
+        "source": "EasyScholar",
+        "retrieved_at": "2027-01-02T07:49:51Z"
+      },
+      "journal_display": "Theranostics（IF 14.9；JCR SCI Q1）",
+      "updated_at": "2027-01-02T07:53:04Z",
+      "ai_status": "llm_schema_incomplete:title_zh,lead,background,research_question,study_design,methods,results,limitations,takeaways,figure_notes",
+      "ai_error": "llm_schema_incomplete:title_zh,lead,background,research_question,study_design,methods,results,limitations,takeaways,figure_notes",
+      "publishable": false,
+      "gate_reasons": [
+        "AI 字段缺失：title_zh",
+        "AI 字段缺失：lead",
+        "AI 字段缺失：background",
+        "AI 字段缺失：research_question",
+        "AI 字段缺失：study_design",
+        "AI 字段缺失：methods",
+        "AI 字段缺失：results",
+        "AI 字段缺失：limitations",
+        "AI 字段缺失：takeaways",
+        "AI 字段缺失：figure_notes",
+        "AI 内容过短：lead",
+        "AI 内容过短：background",
+        "AI 内容过短：research_question",
+        "AI 内容过短：study_design",
+        "AI 内容过短：methods",
+        "AI 内容过短：results",
+        "AI 内容过短：limitations",
+        "AI 内容过短：takeaways",
+        "AI 图组解读不是数组"
+      ],
+      "status": "manual_review"
+    }
+  ],
   "pending_candidates": []
 }
